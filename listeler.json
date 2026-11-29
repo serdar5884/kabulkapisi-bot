@@ -1,542 +1,1314 @@
 [
-  {
-    "ust": "Hadislerde geçen",
-    "baslik": "Peygamberimizin lanet ettiği 8 davranış",
-    "kapak": "Peygamberimizin lanet ettiği davranışlar",
-    "soru": "Hangileri?",
-    "acilis": "⚠️ Peygamber Efendimiz (s.a.v.) hangi davranışlara lanet etti? Hepsi sahih hadislerden, kaynaklarıyla.",
-    "yorum": "Rabbim bizi bunlardan uzak eylesin. Âmin yazmayı unutma 🤲",
-    "etiket": [
-      "#hadis",
-      "#peygamberefendimiz",
-      "#dinibilgiler"
-    ],
-    "dipnot": "Rabbim bizi bu davranışlardan uzak, rızasına uygun yaşayan kullarından eylesin. Âmin.",
-    "maddeler": [
-      [
-        "**Faiz** yiyene, yedirene, yazana ve şahitlik edene",
-        "Müslim, Müsâkât, 1598"
-      ],
-      [
-        "**Rüşvet** alana ve verene",
-        "Ebû Dâvûd, Akdiye, 3580; Tirmizî, Ahkâm, 1337"
-      ],
-      [
-        "**İçki** içene, sunana, satana, taşıyana",
-        "Ebû Dâvûd, Eşribe, 3674"
-      ],
-      [
-        "**Anne babasına** lanet edene",
-        "Müslim, Edâhî, 1978"
-      ],
-      [
-        "Kadınlara **benzemeye çalışan** erkeklere, erkeklere benzemeye çalışan kadınlara",
-        "Buhârî, Libâs, 5886"
-      ],
-      [
-        "**Dövme** yapana ve yaptırana",
-        "Buhârî, Libâs, 5931"
-      ],
-      [
-        "Canlı bir hayvanı **nişan tahtası** yapana",
-        "Buhârî, Zebâih, 5515; Müslim, Sayd, 1958"
-      ],
-      [
-        "Hayvanın **yüzünü dağlayana**",
-        "Müslim, Libâs, 2117"
-      ]
-    ]
-  },
-  {
-    "ust": "Cuma günü",
-    "baslik": "Cuma gününün 6 sünneti",
-    "kapak": "Cuma günü bunları unutma",
-    "soru": "Neler?",
-    "acilis": "🕌 Haftanın bayramı Cuma. Peygamberimiz (s.a.v.) bu günü nasıl değerlendirmemizi tavsiye etti?",
-    "yorum": "Hayırlı Cumalar 🤍 Sen hangisini yapıyorsun?",
-    "etiket": [
-      "#hayırlıcumalar",
-      "#cuma",
-      "#sünnet"
-    ],
-    "dipnot": "Rabbim Cumamızı bereketli, dualarımızı makbul eylesin. Âmin.",
-    "maddeler": [
-      [
-        "**Gusül** abdesti almak",
-        "Buhârî, Cum'a, 877"
-      ],
-      [
-        "**Temiz elbise** giyip güzel koku sürmek",
-        "Buhârî, Cum'a, 883"
-      ],
-      [
-        "Camiye **erken** gitmek",
-        "Buhârî, Cum'a, 929"
-      ],
-      [
-        "Hutbeyi **sessizce** dinlemek",
-        "Buhârî, Cum'a, 934"
-      ],
-      [
-        "Peygamberimize **çokça salavat** getirmek",
-        "Ebû Dâvûd, Salât, 1047"
-      ],
-      [
-        "Duanın kabul olduğu **saati** gözetmek",
-        "Buhârî, Cum'a, 935"
-      ]
-    ]
-  },
-  {
-    "ust": "Hadislerde geçen",
-    "baslik": "Helak eden 7 büyük günah",
-    "kapak": "İnsanı helak eden 7 günah",
-    "soru": "Nelerdir?",
-    "acilis": "⚠️ Peygamberimiz (s.a.v.) \"Helak edici yedi şeyden kaçının\" buyurdu. Peki nelerdir?",
-    "yorum": "Rabbim bizi bunlardan korusun. Âmin 🤲",
-    "etiket": [
-      "#büyükgünahlar",
-      "#hadis",
-      "#dinibilgiler"
-    ],
-    "dipnot": "Kaynak: Buhârî, Vesâyâ, 2766; Müslim, Îmân, 89. Rabbim bizi muhafaza eylesin.",
-    "maddeler": [
-      [
-        "Allah'a **şirk** koşmak",
-        "Buhârî, Vesâyâ, 2766"
-      ],
-      [
-        "**Sihir** yapmak",
-        "Buhârî, Vesâyâ, 2766"
-      ],
-      [
-        "Allah'ın haram kıldığı **cana haksız yere kıymak**",
-        "Buhârî, Vesâyâ, 2766"
-      ],
-      [
-        "**Faiz** yemek",
-        "Buhârî, Vesâyâ, 2766"
-      ],
-      [
-        "**Yetim malı** yemek",
-        "Buhârî, Vesâyâ, 2766"
-      ],
-      [
-        "Savaş günü **cepheden kaçmak**",
-        "Buhârî, Vesâyâ, 2766"
-      ],
-      [
-        "İffetli mümin kadınlara **zina iftirası** atmak",
-        "Buhârî, Vesâyâ, 2766"
-      ]
-    ]
-  },
-  {
-    "ust": "Kur'an'da geçen",
-    "baslik": "Peygamberlerin 7 duası",
-    "kapak": "Peygamberlerin dualarını biliyor musun",
-    "soru": "Hangileri?",
-    "acilis": "📖 Peygamberler darda kaldıklarında Allah'a nasıl dua ettiler? Kur'an'dan 7 dua, kaynaklarıyla.",
-    "yorum": "Sen en çok hangisini okuyorsun? Yorumlara yaz 👇",
-    "etiket": [
-      "#kuran",
-      "#peygamberlerinduası",
-      "#dua"
-    ],
-    "dipnot": "Rabbim peygamberlerinin dualarını kabul ettiği gibi bizim dualarımızı da kabul eylesin. Âmin.",
-    "maddeler": [
-      [
-        "**Hz. Âdem:** Rabbimiz! Kendimize yazık ettik; bizi bağışlamaz ve bize merhamet etmezsen kaybedenlerden oluruz.",
-        "A'râf Suresi, 23. ayet"
-      ],
-      [
-        "**Hz. Nûh:** Rabbim! Beni, anamı, babamı ve inanan erkek ve kadınları bağışla.",
-        "Nûh Suresi, 28. ayet"
-      ],
-      [
-        "**Hz. İbrahim:** Rabbim! Beni ve çocuklarımı namaz kılanlardan eyle; duamı kabul buyur.",
-        "İbrâhîm Suresi, 40. ayet"
-      ],
-      [
-        "**Hz. Mûsâ:** Rabbim! Doğrusu bana indireceğin hayra muhtacım.",
-        "Kasas Suresi, 24. ayet"
-      ],
-      [
-        "**Hz. Yûnus:** Senden başka ilah yoktur, Sen münezzehsin; ben haksızlık edenlerdenim.",
-        "Enbiyâ Suresi, 87. ayet"
-      ],
-      [
-        "**Hz. Eyyûb:** Başıma bir bela geldi; Sen merhametlilerin merhametlisisin.",
-        "Enbiyâ Suresi, 83. ayet"
-      ],
-      [
-        "**Hz. Zekeriyyâ:** Rabbim! Beni tek başıma bırakma; Sen varislerin en hayırlısısın.",
-        "Enbiyâ Suresi, 89. ayet"
-      ]
-    ]
-  },
-  {
-    "ust": "Kur'an'dan",
-    "baslik": "Ezberlenecek 6 Rabbenâ duası",
-    "kapak": "Her gün okunacak Rabbenâ duaları",
-    "soru": "Hangileri?",
-    "acilis": "🤲 Kur'an'daki \"Rabbenâ\" dualarından 6'sı, Diyanet mealiyle. Kaydet, namazdan sonra oku.",
-    "yorum": "Bu dualardan hangisini ezbere biliyorsun? 👇",
-    "etiket": [
-      "#rabbena",
-      "#kuran",
-      "#dua"
-    ],
-    "dipnot": "Diyanet meali. Rabbim dualarımızı kabul eylesin. Âmin.",
-    "maddeler": [
-      [
-        "Rabbimiz! Bize **dünyada iyiyi, ahirette de iyiyi** ver, bizi ateşin azabından koru.",
-        "Bakara Suresi, 201. ayet"
-      ],
-      [
-        "Rabbimiz! Bize **gücümüzün yetmeyeceği** şeyi taşıtma, bizi affet, bizi bağışla, bize acı.",
-        "Bakara Suresi, 286. ayet"
-      ],
-      [
-        "Rabbimiz! Bizi doğru yola erdirdikten sonra **kalplerimizi eğriltme.**",
-        "Âl-i İmrân Suresi, 8. ayet"
-      ],
-      [
-        "Rabbimiz! Günahlarımızı bağışla, kötülüklerimizi ört, **canımızı iyilerle beraber al.**",
-        "Âl-i İmrân Suresi, 193. ayet"
-      ],
-      [
-        "Rabbimiz! Bize **eşlerimizden ve çocuklarımızdan** gözümüzün aydınlığı olacak insanlar ihsan et.",
-        "Furkân Suresi, 74. ayet"
-      ],
-      [
-        "Rabbimiz! Bizi ve bizden önce inanmış kardeşlerimizi bağışla; **kalbimizde müminlere karşı kin** bırakma.",
-        "Haşr Suresi, 10. ayet"
-      ]
-    ]
-  },
-  {
-    "ust": "Ayet ve hadislerle",
-    "baslik": "Duanın 5 adabı",
-    "kapak": "Duan neden kabul olmuyor",
-    "soru": "Bunlara dikkat et",
-    "acilis": "🤲 Dua ederken nelere dikkat etmeli? Ayet ve sahih hadislerden duanın 5 adabı.",
-    "yorum": "Bunlardan hangisini bilmiyordun? Yorumlara yaz 👇",
-    "etiket": [
-      "#duanınadabı",
-      "#dua",
-      "#hadis"
-    ],
-    "dipnot": "Rabbim bizi dualarını kabul ettiği kullarından eylesin. Âmin.",
-    "maddeler": [
-      [
-        "Rabbine **gönülden ve gizlice** yalvar",
-        "A'râf Suresi, 55. ayet"
-      ],
-      [
-        "\"Dilersen ver\" deme, **kesin bir azimle** iste",
-        "Buhârî, Daavât, 6338"
-      ],
-      [
-        "**Acele etme;** \"Dua ettim de kabul olmadı\" deme",
-        "Buhârî, Daavât, 6340"
-      ],
-      [
-        "**Helal lokma** ye; Allah ancak temiz olanı kabul eder",
-        "Müslim, Zekât, 1015"
-      ],
-      [
-        "Din kardeşine **gıyabında dua et;** melek \"Sana da aynısı\" der",
-        "Müslim, Zikir, 2732"
-      ]
-    ]
-  },
-  {
-    "ust": "Yatmadan önce",
-    "baslik": "Peygamberimizin yatarken yaptığı 7 sünnet",
-    "kapak": "Yatmadan önce bunları yap",
-    "soru": "Neler?",
-    "acilis": "🌙 Peygamberimiz (s.a.v.) yatmadan önce neler yapardı? Bu gece sen de dene.",
-    "yorum": "Sen bunlardan hangisini yapıyorsun? Yorumlara yaz 👇",
-    "etiket": [
-      "#yatmadanönce",
-      "#sünnet",
-      "#geceduası"
-    ],
-    "dipnot": "Rabbim gecemizi huzurlu, sabahımızı hayırlı eylesin. Âmin.",
-    "maddeler": [
-      [
-        "Yatağı **silkelemek** ve besmele çekmek",
-        "Buhârî, Daavât, 6320"
-      ],
-      [
-        "**Abdestli** olarak yatmak",
-        "Buhârî, Vudû, 247"
-      ],
-      [
-        "**Sağ yan** üzerine yatmak",
-        "Buhârî, Vudû, 247"
-      ],
-      [
-        "**İhlâs, Felak ve Nâs** okuyup ellere üflemek, bedeni meshetmek",
-        "Buhârî, Fezâilü'l-Kur'ân, 5017"
-      ],
-      [
-        "**Âyetel Kürsî** okumak",
-        "Buhârî, Vekâle, 2311"
-      ],
-      [
-        "**Bakara suresinin son iki ayetini** okumak",
-        "Buhârî, Fezâilü'l-Kur'ân, 5009"
-      ],
-      [
-        "**33 Sübhânallah, 33 Elhamdülillah, 34 Allâhu ekber** demek",
-        "Buhârî, Nafakât, 5361"
-      ]
-    ]
-  },
-  {
-    "ust": "Sahih hadislere göre",
-    "baslik": "Reddedilmeyen 3 dua",
-    "kapak": "Asla geri çevrilmeyen dualar",
-    "soru": "Kimin duası?",
-    "acilis": "🤲 Peygamberimiz (s.a.v.) kabul olunacağında şüphe olmayan üç duayı haber verdi.",
-    "yorum": "Annene babana dua etmeyi unutma 🤍 Âmin yaz 👇",
-    "etiket": [
-      "#dua",
-      "#hadis",
-      "#duakabulü"
-    ],
-    "dipnot": "Kaynak: Tirmizî, Birr, 1905 (hasen). Rabbim mazlumların duasına bizi de kat. Âmin.",
-    "maddeler": [
-      [
-        "**Mazlumun** duası",
-        "Tirmizî, Birr, 1905"
-      ],
-      [
-        "**Yolcunun** duası",
-        "Tirmizî, Birr, 1905"
-      ],
-      [
-        "**Babanın evladı için** yaptığı dua",
-        "Tirmizî, Birr, 1905"
-      ]
-    ]
-  },
-  {
-    "ust": "Kur'an'dan",
-    "baslik": "Zor günlerde okunacak 6 ayet",
-    "kapak": "Zor zamanlarda bunları oku",
-    "soru": "Hangi ayetler?",
-    "acilis": "🤍 İçin daraldığında Rabbimiz ne diyor? Teselli veren 6 ayet, Diyanet mealiyle.",
-    "yorum": "Bugün en çok hangisine ihtiyacın vardı? 👇",
-    "etiket": [
-      "#ayet",
-      "#kuran",
-      "#teselli"
-    ],
-    "dipnot": "Diyanet meali. Rabbim her darlığın ardından genişlik versin. Âmin.",
-    "maddeler": [
-      [
-        "Allah, muhakkak ki **sabredenlerle beraberdir.**",
-        "Bakara Suresi, 153. ayet"
-      ],
-      [
-        "Elbette **güçlükle beraber** şüphesiz bir **kolaylık** vardır.",
-        "İnşirâh Suresi, 5. ayet"
-      ],
-      [
-        "Allah, **güçlükten sonra kolaylık** verir.",
-        "Talâk Suresi, 7. ayet"
-      ],
-      [
-        "Yalnız **sabredenlere, ecirleri sonsuz** olarak ödenecektir.",
-        "Zümer Suresi, 10. ayet"
-      ],
-      [
-        "**Allah'ın rahmetinden** ümidinizi kesmeyin.",
-        "Yûsuf Suresi, 87. ayet"
-      ],
-      [
-        "Allah'ın bize yazdığından başkası başımıza gelmez; **inananlar Allah'a güvensin.**",
-        "Tevbe Suresi, 51. ayet"
-      ]
-    ]
-  },
-  {
-    "ust": "Hadislerde geçen",
-    "baslik": "Cennete götüren 8 amel",
-    "kapak": "Cennete götüren ameller",
-    "soru": "Hangileri?",
-    "acilis": "🌿 Peygamberimiz (s.a.v.) cennetin yolunu kolaylaştıran amelleri haber verdi. Kaydet, hayatına kat.",
-    "yorum": "Rabbim hepimizi cennetiyle müjdelesin. Âmin 🤲",
-    "etiket": [
-      "#cennet",
-      "#hadis",
-      "#salihamel"
-    ],
-    "dipnot": "Rabbim hepimizi Firdevs cennetiyle şereflendirsin. Âmin.",
-    "maddeler": [
-      [
-        "**Selamı** yaymak",
-        "Tirmizî, Kıyâmet, 2485; İbn Mâce, Et'ime, 3251"
-      ],
-      [
-        "**Yemek** yedirmek",
-        "Tirmizî, Kıyâmet, 2485"
-      ],
-      [
-        "**Akrabayı** gözetmek",
-        "Tirmizî, Kıyâmet, 2485"
-      ],
-      [
-        "İnsanlar uyurken **gece namazı** kılmak",
-        "Tirmizî, Kıyâmet, 2485"
-      ],
-      [
-        "**İlim** öğrenmek için yola çıkmak",
-        "Müslim, Zikir, 2699"
-      ],
-      [
-        "**Yetime** sahip çıkmak",
-        "Buhârî, Edeb, 6005"
-      ],
-      [
-        "**Dilini ve iffetini** korumak",
-        "Buhârî, Rikâk, 6474"
-      ],
-      [
-        "Abdestten sonra **kelime-i şehadet** getirmek",
-        "Müslim, Tahâret, 234"
-      ]
-    ]
-  },
-  {
-    "ust": "Kur'an'a göre",
-    "baslik": "Anne babaya karşı 6 edep",
-    "kapak": "Anne babana bunu yapma",
-    "soru": "Kur'an ne diyor?",
-    "acilis": "🤍 Kur'an anne babaya nasıl davranmamızı istiyor? Ayetleriyle 6 edep.",
-    "yorum": "Anne babası için dua etmek isteyen Âmin yazsın 🤲",
-    "etiket": [
-      "#annebaba",
-      "#ayet",
-      "#kuran"
-    ],
-    "dipnot": "Rabbim! Küçükken beni yetiştirdikleri gibi sen de onlara merhamet et. (İsrâ, 24)",
-    "maddeler": [
-      [
-        "Onlara **\"öf\" bile** dememek",
-        "İsrâ Suresi, 23. ayet"
-      ],
-      [
-        "Onları **azarlamamak**",
-        "İsrâ Suresi, 23. ayet"
-      ],
-      [
-        "Onlara **güzel ve tatlı söz** söylemek",
-        "İsrâ Suresi, 23. ayet"
-      ],
-      [
-        "Onlara **alçak gönüllülük** kanadını germek",
-        "İsrâ Suresi, 24. ayet"
-      ],
-      [
-        "Onlar için **dua** etmek",
-        "İsrâ Suresi, 24. ayet"
-      ],
-      [
-        "Onlara **şükretmek**, dünyada iyi geçinmek",
-        "Lokmân Suresi, 14-15. ayetler"
-      ]
-    ]
-  },
-  {
-    "ust": "Sahih hadislere göre",
-    "baslik": "Duanın kabul olduğu 6 an",
-    "kapak": "Duanın kabul olduğu anlar",
-    "soru": "Hangileri?",
-    "acilis": "🤲 Duaların geri çevrilmediği anlar var. Peygamberimiz (s.a.v.) bunları tek tek haber verdi.",
-    "yorum": "Bu anlarda duana bizi de kat. Âmin yazmayı unutma 🤲",
-    "etiket": [
-      "#duavakti",
-      "#dua",
-      "#hadis"
-    ],
-    "dipnot": "Bu vakitlerde dua ederken bizi de unutma. Âmin.",
-    "maddeler": [
-      [
-        "**Gecenin son üçte biri**",
-        "Buhârî, Teheccüd, 1145"
-      ],
-      [
-        "**Secde** hâli",
-        "Müslim, Salât, 482"
-      ],
-      [
-        "**Ezan ile kamet** arası",
-        "Ebû Dâvûd, Salât, 521; Tirmizî, Salât, 212"
-      ],
-      [
-        "**Cuma günü** içindeki bir saat",
-        "Buhârî, Cum'a, 935"
-      ],
-      [
-        "**Yolcunun, mazlumun ve babanın** evladına duası",
-        "Tirmizî, Birr, 1905"
-      ],
-      [
-        "Din kardeşine **gıyabında** yapılan dua",
-        "Müslim, Zikir, 2732"
-      ]
-    ]
-  },
-  {
-    "ust": "Hadislerde geçen",
-    "baslik": "Kıyametin 8 alameti",
-    "kapak": "Kıyametin alametleri",
-    "soru": "Hangileri?",
-    "acilis": "⏳ Peygamberimiz (s.a.v.) kıyamet yaklaşırken görülecek alametleri haber verdi. Bugün kaçını görüyoruz?",
-    "yorum": "Sence bunların kaçı bugün görülüyor? Yorumlara yaz 👇",
-    "etiket": [
-      "#kıyametalametleri",
-      "#hadis",
-      "#dinibilgiler"
-    ],
-    "dipnot": "Rabbim bizi son nefeste imanla ölen kullarından eylesin. Âmin.",
-    "maddeler": [
-      [
-        "**İlmin kalkması**, cehaletin artması",
-        "Buhârî, İlim, 80"
-      ],
-      [
-        "**Emanetin** ehli olmayana verilmesi",
-        "Buhârî, İlim, 59"
-      ],
-      [
-        "Yalınayak çobanların **yüksek bina** yarışına girmesi",
-        "Müslim, Îmân, 8"
-      ],
-      [
-        "**Zamanın** kısalması, öldürmenin çoğalması",
-        "Buhârî, Fiten, 7121"
-      ],
-      [
-        "**İçkinin** ve zinanın yayılması",
-        "Buhârî, İlim, 80"
-      ],
-      [
-        "**Deccâl**'ın çıkması",
-        "Müslim, Fiten, 2901"
-      ],
-      [
-        "**Ye'cûc ve Me'cûc**'ün çıkması",
-        "Müslim, Fiten, 2901"
-      ],
-      [
-        "**Güneşin batıdan** doğması",
-        "Buhârî, Rikâk, 6506; Müslim, Fiten, 2901"
-      ]
-    ]
-  }
+ {
+  "ust": "Hadislerde geçen",
+  "baslik": "Peygamberimizin lanet ettiği 8 davranış",
+  "kapak": "Peygamberimizin lanet ettiği davranışlar",
+  "soru": "Hangileri?",
+  "acilis": "⚠️ Peygamber Efendimiz (s.a.v.) hangi davranışlara lanet etti? Hepsi sahih hadislerden, kaynaklarıyla.",
+  "yorum": "Rabbim bizi bunlardan uzak eylesin. Âmin yazmayı unutma 🤲",
+  "etiket": [
+   "#hadis",
+   "#peygamberefendimiz",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim bizi bu davranışlardan uzak, rızasına uygun yaşayan kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "**Faiz** yiyene, yedirene, yazana ve şahitlik edene",
+    "Müslim, Müsâkât, 1598"
+   ],
+   [
+    "**Rüşvet** alana ve verene",
+    "Ebû Dâvûd, Akdiye, 3580; Tirmizî, Ahkâm, 1337"
+   ],
+   [
+    "**İçki** içene, sunana, satana, taşıyana",
+    "Ebû Dâvûd, Eşribe, 3674"
+   ],
+   [
+    "**Anne babasına** lanet edene",
+    "Müslim, Edâhî, 1978"
+   ],
+   [
+    "Kadınlara **benzemeye çalışan** erkeklere, erkeklere benzemeye çalışan kadınlara",
+    "Buhârî, Libâs, 5886"
+   ],
+   [
+    "**Dövme** yapana ve yaptırana",
+    "Buhârî, Libâs, 5931"
+   ],
+   [
+    "Canlı bir hayvanı **nişan tahtası** yapana",
+    "Buhârî, Zebâih, 5515; Müslim, Sayd, 1958"
+   ],
+   [
+    "Hayvanın **yüzünü dağlayana**",
+    "Müslim, Libâs, 2117"
+   ]
+  ]
+ },
+ {
+  "ust": "Cuma günü",
+  "baslik": "Cuma gününün 6 sünneti",
+  "kapak": "Cuma günü bunları unutma",
+  "soru": "Neler?",
+  "acilis": "🕌 Haftanın bayramı Cuma. Peygamberimiz (s.a.v.) bu günü nasıl değerlendirmemizi tavsiye etti?",
+  "yorum": "Hayırlı Cumalar 🤍 Sen hangisini yapıyorsun?",
+  "etiket": [
+   "#hayırlıcumalar",
+   "#cuma",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim Cumamızı bereketli, dualarımızı makbul eylesin. Âmin.",
+  "maddeler": [
+   [
+    "**Gusül** abdesti almak",
+    "Buhârî, Cum'a, 877"
+   ],
+   [
+    "**Temiz elbise** giyip güzel koku sürmek",
+    "Buhârî, Cum'a, 883"
+   ],
+   [
+    "Camiye **erken** gitmek",
+    "Buhârî, Cum'a, 929"
+   ],
+   [
+    "Hutbeyi **sessizce** dinlemek",
+    "Buhârî, Cum'a, 934"
+   ],
+   [
+    "Peygamberimize **çokça salavat** getirmek",
+    "Ebû Dâvûd, Salât, 1047"
+   ],
+   [
+    "Duanın kabul olduğu **saati** gözetmek",
+    "Buhârî, Cum'a, 935"
+   ]
+  ]
+ },
+ {
+  "ust": "Hadislerde geçen",
+  "baslik": "Helak eden 7 büyük günah",
+  "kapak": "İnsanı helak eden 7 günah",
+  "soru": "Nelerdir?",
+  "acilis": "⚠️ Peygamberimiz (s.a.v.) \"Helak edici yedi şeyden kaçının\" buyurdu. Peki nelerdir?",
+  "yorum": "Rabbim bizi bunlardan korusun. Âmin 🤲",
+  "etiket": [
+   "#büyükgünahlar",
+   "#hadis",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Kaynak: Buhârî, Vesâyâ, 2766; Müslim, Îmân, 89. Rabbim bizi muhafaza eylesin.",
+  "maddeler": [
+   [
+    "Allah'a **şirk** koşmak",
+    "Buhârî, Vesâyâ, 2766"
+   ],
+   [
+    "**Sihir** yapmak",
+    "Buhârî, Vesâyâ, 2766"
+   ],
+   [
+    "Allah'ın haram kıldığı **cana haksız yere kıymak**",
+    "Buhârî, Vesâyâ, 2766"
+   ],
+   [
+    "**Faiz** yemek",
+    "Buhârî, Vesâyâ, 2766"
+   ],
+   [
+    "**Yetim malı** yemek",
+    "Buhârî, Vesâyâ, 2766"
+   ],
+   [
+    "Savaş günü **cepheden kaçmak**",
+    "Buhârî, Vesâyâ, 2766"
+   ],
+   [
+    "İffetli mümin kadınlara **zina iftirası** atmak",
+    "Buhârî, Vesâyâ, 2766"
+   ]
+  ]
+ },
+ {
+  "ust": "Kur'an'da geçen",
+  "baslik": "Peygamberlerin 7 duası",
+  "kapak": "Peygamberlerin dualarını biliyor musun",
+  "soru": "Hangileri?",
+  "acilis": "📖 Peygamberler darda kaldıklarında Allah'a nasıl dua ettiler? Kur'an'dan 7 dua, kaynaklarıyla.",
+  "yorum": "Sen en çok hangisini okuyorsun? Yorumlara yaz 👇",
+  "etiket": [
+   "#kuran",
+   "#peygamberlerinduası",
+   "#dua"
+  ],
+  "dipnot": "Rabbim peygamberlerinin dualarını kabul ettiği gibi bizim dualarımızı da kabul eylesin. Âmin.",
+  "maddeler": [
+   [
+    "**Hz. Âdem:** Rabbimiz! Kendimize yazık ettik; bizi bağışlamaz ve bize merhamet etmezsen kaybedenlerden oluruz.",
+    "A'râf Suresi, 23. ayet"
+   ],
+   [
+    "**Hz. Nûh:** Rabbim! Beni, anamı, babamı ve inanan erkek ve kadınları bağışla.",
+    "Nûh Suresi, 28. ayet"
+   ],
+   [
+    "**Hz. İbrahim:** Rabbim! Beni ve çocuklarımı namaz kılanlardan eyle; duamı kabul buyur.",
+    "İbrâhîm Suresi, 40. ayet"
+   ],
+   [
+    "**Hz. Mûsâ:** Rabbim! Doğrusu bana indireceğin hayra muhtacım.",
+    "Kasas Suresi, 24. ayet"
+   ],
+   [
+    "**Hz. Yûnus:** Senden başka ilah yoktur, Sen münezzehsin; ben haksızlık edenlerdenim.",
+    "Enbiyâ Suresi, 87. ayet"
+   ],
+   [
+    "**Hz. Eyyûb:** Başıma bir bela geldi; Sen merhametlilerin merhametlisisin.",
+    "Enbiyâ Suresi, 83. ayet"
+   ],
+   [
+    "**Hz. Zekeriyyâ:** Rabbim! Beni tek başıma bırakma; Sen varislerin en hayırlısısın.",
+    "Enbiyâ Suresi, 89. ayet"
+   ]
+  ]
+ },
+ {
+  "ust": "Kur'an'dan",
+  "baslik": "Ezberlenecek 6 Rabbenâ duası",
+  "kapak": "Her gün okunacak Rabbenâ duaları",
+  "soru": "Hangileri?",
+  "acilis": "🤲 Kur'an'daki \"Rabbenâ\" dualarından 6'sı, Diyanet mealiyle. Kaydet, namazdan sonra oku.",
+  "yorum": "Bu dualardan hangisini ezbere biliyorsun? 👇",
+  "etiket": [
+   "#rabbena",
+   "#kuran",
+   "#dua"
+  ],
+  "dipnot": "Diyanet meali. Rabbim dualarımızı kabul eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Rabbimiz! Bize **dünyada iyiyi, ahirette de iyiyi** ver, bizi ateşin azabından koru.",
+    "Bakara Suresi, 201. ayet"
+   ],
+   [
+    "Rabbimiz! Bize **gücümüzün yetmeyeceği** şeyi taşıtma, bizi affet, bizi bağışla, bize acı.",
+    "Bakara Suresi, 286. ayet"
+   ],
+   [
+    "Rabbimiz! Bizi doğru yola erdirdikten sonra **kalplerimizi eğriltme.**",
+    "Âl-i İmrân Suresi, 8. ayet"
+   ],
+   [
+    "Rabbimiz! Günahlarımızı bağışla, kötülüklerimizi ört, **canımızı iyilerle beraber al.**",
+    "Âl-i İmrân Suresi, 193. ayet"
+   ],
+   [
+    "Rabbimiz! Bize **eşlerimizden ve çocuklarımızdan** gözümüzün aydınlığı olacak insanlar ihsan et.",
+    "Furkân Suresi, 74. ayet"
+   ],
+   [
+    "Rabbimiz! Bizi ve bizden önce inanmış kardeşlerimizi bağışla; **kalbimizde müminlere karşı kin** bırakma.",
+    "Haşr Suresi, 10. ayet"
+   ]
+  ]
+ },
+ {
+  "ust": "Ayet ve hadislerle",
+  "baslik": "Duanın 5 adabı",
+  "kapak": "Duan neden kabul olmuyor",
+  "soru": "Bunlara dikkat et",
+  "acilis": "🤲 Dua ederken nelere dikkat etmeli? Ayet ve sahih hadislerden duanın 5 adabı.",
+  "yorum": "Bunlardan hangisini bilmiyordun? Yorumlara yaz 👇",
+  "etiket": [
+   "#duanınadabı",
+   "#dua",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim bizi dualarını kabul ettiği kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Rabbine **gönülden ve gizlice** yalvar",
+    "A'râf Suresi, 55. ayet"
+   ],
+   [
+    "\"Dilersen ver\" deme, **kesin bir azimle** iste",
+    "Buhârî, Daavât, 6338"
+   ],
+   [
+    "**Acele etme;** \"Dua ettim de kabul olmadı\" deme",
+    "Buhârî, Daavât, 6340"
+   ],
+   [
+    "**Helal lokma** ye; Allah ancak temiz olanı kabul eder",
+    "Müslim, Zekât, 1015"
+   ],
+   [
+    "Din kardeşine **gıyabında dua et;** melek \"Sana da aynısı\" der",
+    "Müslim, Zikir, 2732"
+   ]
+  ]
+ },
+ {
+  "ust": "Yatmadan önce",
+  "baslik": "Peygamberimizin yatarken yaptığı 7 sünnet",
+  "kapak": "Yatmadan önce bunları yap",
+  "soru": "Neler?",
+  "acilis": "🌙 Peygamberimiz (s.a.v.) yatmadan önce neler yapardı? Bu gece sen de dene.",
+  "yorum": "Sen bunlardan hangisini yapıyorsun? Yorumlara yaz 👇",
+  "etiket": [
+   "#yatmadanönce",
+   "#sünnet",
+   "#geceduası"
+  ],
+  "dipnot": "Rabbim gecemizi huzurlu, sabahımızı hayırlı eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Yatağı **silkelemek** ve besmele çekmek",
+    "Buhârî, Daavât, 6320"
+   ],
+   [
+    "**Abdestli** olarak yatmak",
+    "Buhârî, Vudû, 247"
+   ],
+   [
+    "**Sağ yan** üzerine yatmak",
+    "Buhârî, Vudû, 247"
+   ],
+   [
+    "**İhlâs, Felak ve Nâs** okuyup ellere üflemek, bedeni meshetmek",
+    "Buhârî, Fezâilü'l-Kur'ân, 5017"
+   ],
+   [
+    "**Âyetel Kürsî** okumak",
+    "Buhârî, Vekâle, 2311"
+   ],
+   [
+    "**Bakara suresinin son iki ayetini** okumak",
+    "Buhârî, Fezâilü'l-Kur'ân, 5009"
+   ],
+   [
+    "**33 Sübhânallah, 33 Elhamdülillah, 34 Allâhu ekber** demek",
+    "Buhârî, Nafakât, 5361"
+   ]
+  ]
+ },
+ {
+  "ust": "Sahih hadislere göre",
+  "baslik": "Reddedilmeyen 3 dua",
+  "kapak": "Asla geri çevrilmeyen dualar",
+  "soru": "Kimin duası?",
+  "acilis": "🤲 Peygamberimiz (s.a.v.) kabul olunacağında şüphe olmayan üç duayı haber verdi.",
+  "yorum": "Annene babana dua etmeyi unutma 🤍 Âmin yaz 👇",
+  "etiket": [
+   "#dua",
+   "#hadis",
+   "#duakabulü"
+  ],
+  "dipnot": "Kaynak: Tirmizî, Birr, 1905 (hasen). Rabbim mazlumların duasına bizi de kat. Âmin.",
+  "maddeler": [
+   [
+    "**Mazlumun** duası",
+    "Tirmizî, Birr, 1905"
+   ],
+   [
+    "**Yolcunun** duası",
+    "Tirmizî, Birr, 1905"
+   ],
+   [
+    "**Babanın evladı için** yaptığı dua",
+    "Tirmizî, Birr, 1905"
+   ]
+  ]
+ },
+ {
+  "ust": "Kur'an'dan",
+  "baslik": "Zor günlerde okunacak 6 ayet",
+  "kapak": "Zor zamanlarda bunları oku",
+  "soru": "Hangi ayetler?",
+  "acilis": "🤍 İçin daraldığında Rabbimiz ne diyor? Teselli veren 6 ayet, Diyanet mealiyle.",
+  "yorum": "Bugün en çok hangisine ihtiyacın vardı? 👇",
+  "etiket": [
+   "#ayet",
+   "#kuran",
+   "#teselli"
+  ],
+  "dipnot": "Diyanet meali. Rabbim her darlığın ardından genişlik versin. Âmin.",
+  "maddeler": [
+   [
+    "Allah, muhakkak ki **sabredenlerle beraberdir.**",
+    "Bakara Suresi, 153. ayet"
+   ],
+   [
+    "Elbette **güçlükle beraber** şüphesiz bir **kolaylık** vardır.",
+    "İnşirâh Suresi, 5. ayet"
+   ],
+   [
+    "Allah, **güçlükten sonra kolaylık** verir.",
+    "Talâk Suresi, 7. ayet"
+   ],
+   [
+    "Yalnız **sabredenlere, ecirleri sonsuz** olarak ödenecektir.",
+    "Zümer Suresi, 10. ayet"
+   ],
+   [
+    "**Allah'ın rahmetinden** ümidinizi kesmeyin.",
+    "Yûsuf Suresi, 87. ayet"
+   ],
+   [
+    "Allah'ın bize yazdığından başkası başımıza gelmez; **inananlar Allah'a güvensin.**",
+    "Tevbe Suresi, 51. ayet"
+   ]
+  ]
+ },
+ {
+  "ust": "Hadislerde geçen",
+  "baslik": "Cennete götüren 8 amel",
+  "kapak": "Cennete götüren ameller",
+  "soru": "Hangileri?",
+  "acilis": "🌿 Peygamberimiz (s.a.v.) cennetin yolunu kolaylaştıran amelleri haber verdi. Kaydet, hayatına kat.",
+  "yorum": "Rabbim hepimizi cennetiyle müjdelesin. Âmin 🤲",
+  "etiket": [
+   "#cennet",
+   "#hadis",
+   "#salihamel"
+  ],
+  "dipnot": "Rabbim hepimizi Firdevs cennetiyle şereflendirsin. Âmin.",
+  "maddeler": [
+   [
+    "**Selamı** yaymak",
+    "Tirmizî, Kıyâmet, 2485; İbn Mâce, Et'ime, 3251"
+   ],
+   [
+    "**Yemek** yedirmek",
+    "Tirmizî, Kıyâmet, 2485"
+   ],
+   [
+    "**Akrabayı** gözetmek",
+    "Tirmizî, Kıyâmet, 2485"
+   ],
+   [
+    "İnsanlar uyurken **gece namazı** kılmak",
+    "Tirmizî, Kıyâmet, 2485"
+   ],
+   [
+    "**İlim** öğrenmek için yola çıkmak",
+    "Müslim, Zikir, 2699"
+   ],
+   [
+    "**Yetime** sahip çıkmak",
+    "Buhârî, Edeb, 6005"
+   ],
+   [
+    "**Dilini ve iffetini** korumak",
+    "Buhârî, Rikâk, 6474"
+   ],
+   [
+    "Abdestten sonra **kelime-i şehadet** getirmek",
+    "Müslim, Tahâret, 234"
+   ]
+  ]
+ },
+ {
+  "ust": "Kur'an'a göre",
+  "baslik": "Anne babaya karşı 6 edep",
+  "kapak": "Anne babana bunu yapma",
+  "soru": "Kur'an ne diyor?",
+  "acilis": "🤍 Kur'an anne babaya nasıl davranmamızı istiyor? Ayetleriyle 6 edep.",
+  "yorum": "Anne babası için dua etmek isteyen Âmin yazsın 🤲",
+  "etiket": [
+   "#annebaba",
+   "#ayet",
+   "#kuran"
+  ],
+  "dipnot": "Rabbim! Küçükken beni yetiştirdikleri gibi sen de onlara merhamet et. (İsrâ, 24)",
+  "maddeler": [
+   [
+    "Onlara **\"öf\" bile** dememek",
+    "İsrâ Suresi, 23. ayet"
+   ],
+   [
+    "Onları **azarlamamak**",
+    "İsrâ Suresi, 23. ayet"
+   ],
+   [
+    "Onlara **güzel ve tatlı söz** söylemek",
+    "İsrâ Suresi, 23. ayet"
+   ],
+   [
+    "Onlara **alçak gönüllülük** kanadını germek",
+    "İsrâ Suresi, 24. ayet"
+   ],
+   [
+    "Onlar için **dua** etmek",
+    "İsrâ Suresi, 24. ayet"
+   ],
+   [
+    "Onlara **şükretmek**, dünyada iyi geçinmek",
+    "Lokmân Suresi, 14-15. ayetler"
+   ]
+  ]
+ },
+ {
+  "ust": "Sahih hadislere göre",
+  "baslik": "Duanın kabul olduğu 6 an",
+  "kapak": "Duanın kabul olduğu anlar",
+  "soru": "Hangileri?",
+  "acilis": "🤲 Duaların geri çevrilmediği anlar var. Peygamberimiz (s.a.v.) bunları tek tek haber verdi.",
+  "yorum": "Bu anlarda duana bizi de kat. Âmin yazmayı unutma 🤲",
+  "etiket": [
+   "#duavakti",
+   "#dua",
+   "#hadis"
+  ],
+  "dipnot": "Bu vakitlerde dua ederken bizi de unutma. Âmin.",
+  "maddeler": [
+   [
+    "**Gecenin son üçte biri**",
+    "Buhârî, Teheccüd, 1145"
+   ],
+   [
+    "**Secde** hâli",
+    "Müslim, Salât, 482"
+   ],
+   [
+    "**Ezan ile kamet** arası",
+    "Ebû Dâvûd, Salât, 521; Tirmizî, Salât, 212"
+   ],
+   [
+    "**Cuma günü** içindeki bir saat",
+    "Buhârî, Cum'a, 935"
+   ],
+   [
+    "**Yolcunun, mazlumun ve babanın** evladına duası",
+    "Tirmizî, Birr, 1905"
+   ],
+   [
+    "Din kardeşine **gıyabında** yapılan dua",
+    "Müslim, Zikir, 2732"
+   ]
+  ]
+ },
+ {
+  "ust": "Hadislerde geçen",
+  "baslik": "Kıyametin 8 alameti",
+  "kapak": "Kıyametin alametleri",
+  "soru": "Hangileri?",
+  "acilis": "⏳ Peygamberimiz (s.a.v.) kıyamet yaklaşırken görülecek alametleri haber verdi. Bugün kaçını görüyoruz?",
+  "yorum": "Sence bunların kaçı bugün görülüyor? Yorumlara yaz 👇",
+  "etiket": [
+   "#kıyametalametleri",
+   "#hadis",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim bizi son nefeste imanla ölen kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "**İlmin kalkması**, cehaletin artması",
+    "Buhârî, İlim, 80"
+   ],
+   [
+    "**Emanetin** ehli olmayana verilmesi",
+    "Buhârî, İlim, 59"
+   ],
+   [
+    "Yalınayak çobanların **yüksek bina** yarışına girmesi",
+    "Müslim, Îmân, 8"
+   ],
+   [
+    "**Zamanın** kısalması, öldürmenin çoğalması",
+    "Buhârî, Fiten, 7121"
+   ],
+   [
+    "**İçkinin** ve zinanın yayılması",
+    "Buhârî, İlim, 80"
+   ],
+   [
+    "**Deccâl**'ın çıkması",
+    "Müslim, Fiten, 2901"
+   ],
+   [
+    "**Ye'cûc ve Me'cûc**'ün çıkması",
+    "Müslim, Fiten, 2901"
+   ],
+   [
+    "**Güneşin batıdan** doğması",
+    "Buhârî, Rikâk, 6506; Müslim, Fiten, 2901"
+   ]
+  ]
+ },
+ {
+  "ust": "Güzel ahlak",
+  "baslik": "Peygamberimizin güzel ahlak için 6 öğüdü",
+  "kapak": "Bunları aklında tut",
+  "soru": "Hangisi?",
+  "acilis": "🤍 Güzel ahlak, imanın aynasıdır. Peygamberimiz (s.a.v.) bize ahlakı nasıl öğretti?",
+  "yorum": "En çok hangisine ihtiyacın var? Yoruma yaz 👇",
+  "etiket": [
+   "#güzelahlak",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim bizi güzel ahlaklı kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Güçlü kimse **öfkesine sahip olandır**",
+    "Buhârî, Edeb, 76"
+   ],
+   [
+    "Öğüt isteyen adama: **“Kızma.”**",
+    "Buhârî, Edeb, 76"
+   ],
+   [
+    "Müslüman, **dilinden ve elinden** insanların emin olduğu kimsedir",
+    "Buhârî, Îmân, 4-5"
+   ],
+   [
+    "Münafığın alâmeti üç: **yalan söyler, sözünde durmaz, emanete hıyanet eder**",
+    "Buhârî, Îmân, 24"
+   ],
+   [
+    "**İnsanlara merhamet etmeyene** Allah merhamet etmez",
+    "Müslim, Fedâil, 66"
+   ],
+   [
+    "Allah’a ve âhirete iman eden **ya hayır söylesin ya da sussun**",
+    "Buhârî, Edeb, 31"
+   ]
+  ]
+ },
+ {
+  "ust": "Komşu ve akraba",
+  "baslik": "Komşu ve akrabaya karşı 5 edep",
+  "kapak": "Komşun için ne yapıyorsun?",
+  "soru": "Neler?",
+  "acilis": "🏡 Peygamberimiz (s.a.v.) komşu ve akrabaya karşı sorumluluğu çok önemsedi.",
+  "yorum": "Komşunla ilişkin nasıl? Yoruma yaz 👇",
+  "etiket": [
+   "#komşuhakkı",
+   "#sılairahim",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim bizi komşusunu ve akrabasını gözeten kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Cebrail komşu hakkında o kadar tavsiyede bulundu ki, **mirasçı kılacak sandım**",
+    "Buhârî, Edeb, 28"
+   ],
+   [
+    "Çorba pişirdiğin zaman **suyunu çok koy, komşularını gözet**",
+    "Müslim, Birr, 142"
+   ],
+   [
+    "**Komşusu şerrinden emin olmayan** kimse iman etmiş olmaz",
+    "Buhârî, Edeb, 29"
+   ],
+   [
+    "Rızkının bol, ömrünün uzun olmasını isteyen **akrabalık ilişkilerini gözetsin**",
+    "Buhârî, Edeb, 12"
+   ],
+   [
+    "**Akrabalık bağını kesenler** cennete giremez",
+    "Buhârî, Edeb, 11"
+   ]
+  ]
+ },
+ {
+  "ust": "Sabır",
+  "baslik": "Sıkıntıda teselli veren 5 hadis",
+  "kapak": "Zor günlerde oku",
+  "soru": "Hangisi?",
+  "acilis": "🤲 Zor günlerde kalbe iyi gelen, sahih hadislerden 5 teselli.",
+  "yorum": "Bunu birine gönder, içini ferahlat 💌",
+  "etiket": [
+   "#sabır",
+   "#hadis",
+   "#teselli"
+  ],
+  "dipnot": "Rabbim sabredenlerden eylesin, yükümüzü hafifletsin. Âmin.",
+  "maddeler": [
+   [
+    "Müminin her hâli hayırlıdır: **sevinç gelince şükreder, sıkıntıda sabreder**",
+    "Müslim, Zühd, 64"
+   ],
+   [
+    "Müslüman’a gelen **bir dikene varıncaya kadar** her sıkıntı günahlarına kefâret olur",
+    "Buhârî, Merdâ, 1"
+   ],
+   [
+    "Allah **hayrını dilediği kimseye** musibet verir",
+    "Buhârî, Merdâ, 1"
+   ],
+   [
+    "Allah: “Sevdiği dostunu aldığım kul **sabrederse karşılığı cennettir**”",
+    "Buhârî, Rikâk, 6"
+   ],
+   [
+    "Allah: “Bir kulumu gözlerinden sınar, **sabrederse onu cennete koyarım**”",
+    "Buhârî, Merdâ, 7"
+   ]
+  ]
+ },
+ {
+  "ust": "Tövbe ve rahmet",
+  "baslik": "Allah’ın affını anlatan 5 hadis",
+  "kapak": "Umudunu kaybetme",
+  "soru": "Hangisi?",
+  "acilis": "🌿 Allah’ın rahmeti her şeyi kuşatır. Sahih hadislerden 5 müjde.",
+  "yorum": "Bunu bir kardeşine gönder 🤍",
+  "etiket": [
+   "#tövbe",
+   "#rahmet",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim bizi tövbe edenlerden eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Peygamberimiz: **günde yetmiş defadan fazla** tövbe ve istiğfar ediyorum",
+    "Buhârî, Deavât, 3"
+   ],
+   [
+    "Ey insanlar, tövbe ve istiğfar edin; **ben günde yüz kere tövbe ediyorum**",
+    "Müslim, Zikir, 42"
+   ],
+   [
+    "Allah’ın kulunun tövbesine sevinmesi, **çölde kaybolan devesini bulanın sevincinden fazladır**",
+    "Buhârî, Deavât, 4"
+   ],
+   [
+    "**Güneş batıdan doğmadan** tövbe edenin tövbesi kabul edilir",
+    "Müslim, Zikir, 43"
+   ],
+   [
+    "“Benim rahmetim **gazabımdan fazladır**”",
+    "Buhârî, Tevhîd, 15"
+   ]
+  ]
+ },
+ {
+  "ust": "Küçük iyilikler",
+  "baslik": "Sevap kazandıran 5 küçük iyilik",
+  "kapak": "Küçük ama değerli",
+  "soru": "Neler?",
+  "acilis": "✨ Büyük işler gerekmez. Peygamberimiz (s.a.v.) küçük iyilikleri bile sadaka saydı.",
+  "yorum": "Bugün hangisini yaptın? Yoruma yaz 👇",
+  "etiket": [
+   "#sadaka",
+   "#iyilik",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim iyiliklerimizi kabul eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Her iyi iş **sadakadır**",
+    "Buhârî, Edeb, 33"
+   ],
+   [
+    "**Bir hurmanın yarısıyla** da olsa kendinizi ateşten koruyun",
+    "Buhârî, Zekât, 10"
+   ],
+   [
+    "Hiçbir iyiliği küçümseme; isterse bu **kardeşini güler yüzle karşılamak** olsun",
+    "Müslim, Birr, 144"
+   ],
+   [
+    "Bir iyiliğe **öncülük eden**, onu yapanların sevabı kadar sevap alır",
+    "Müslim, İmâre, 133"
+   ],
+   [
+    "İnsanların **arasını bulmak** için hayır söyleyen yalancı sayılmaz",
+    "Buhârî, Sulh, 2"
+   ]
+  ]
+ },
+ {
+  "ust": "Kardeşlik",
+  "baslik": "Müminler arasındaki 6 kardeşlik hadisi",
+  "kapak": "Kardeşliğin ölçüsü",
+  "soru": "Hangisi?",
+  "acilis": "🤝 İman kardeşliği sözde kalmasın diye Peygamberimizin (s.a.v.) hatırlattıkları.",
+  "yorum": "Bunu kardeşin gibi sevdiğine gönder 💌",
+  "etiket": [
+   "#kardeşlik",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim gönüllerimizi birbirine ısındırsın. Âmin.",
+  "maddeler": [
+   [
+    "Kendin için istediğini **kardeşin için de iste**",
+    "Buhârî, Îmân, 7"
+   ],
+   [
+    "Müminler birbirine yaslanan bir **binanın duvarları gibidir**",
+    "Buhârî, Mezâlim, 5"
+   ],
+   [
+    "Müminler sevgide ve merhamette **tek bir beden gibidir**",
+    "Buhârî, Edeb, 27"
+   ],
+   [
+    "Müslümanın Müslüman üzerinde **5 hakkı** var: selâm, hasta ziyareti, cenaze, davet, aksırana “yerhamükellah”",
+    "Buhârî, Cenâiz, 2"
+   ],
+   [
+    "Birinin **ayıbını örten**in ayıbını Allah da örter",
+    "Müslim, Birr, 72"
+   ],
+   [
+    "Kişi **sevdiği ile beraberdir**",
+    "Buhârî, Edeb, 96"
+   ]
+  ]
+ },
+ {
+  "ust": "Dünya ve kanaat",
+  "baslik": "Dünyaya dair 6 hadis",
+  "kapak": "Neye değer?",
+  "soru": "Hangisi?",
+  "acilis": "🌙 Dünya geçici, amel kalıcı. Sahih hadislerden 6 hatırlatma.",
+  "yorum": "Hangisi seni düşündürdü? Yoruma yaz 👇",
+  "etiket": [
+   "#kanaat",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim bizi kanaat sahibi kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "**Cennet**, ayakkabının bağından daha yakındır",
+    "Buhârî, Rikâk, 29"
+   ],
+   [
+    "İki nimet var: **sağlık ve boş vakit**",
+    "Buhârî, Rikâk, 1"
+   ],
+   [
+    "**Zenginlik mal çokluğu değil**, göz tokluğudur",
+    "Buhârî, Rikâk, 15"
+   ],
+   [
+    "**Altındakilere bak**, üstündekilere bakma; nimeti hor görmemenin yolu budur",
+    "Müslim, Zühd, 9"
+   ],
+   [
+    "Ölünün ardından **ailesi, malı ve ameli** gider; **yalnız amel** kalır",
+    "Buhârî, Rikâk, 42"
+   ],
+   [
+    "Dünya müminin zindanı, **kâfirin cennetidir**",
+    "Müslim, Zühd, 1"
+   ]
+  ]
+ },
+ {
+  "ust": "Aile",
+  "baslik": "Aile için 5 hadis",
+  "kapak": "Yuvana hatırlat",
+  "soru": "Hangisi?",
+  "acilis": "🏠 Yuvanın huzuru ihmal edilmez. Peygamberimiz (s.a.v.) aile için neler öğüt verdi?",
+  "yorum": "Bunu eşine ya da ailene gönder 💌",
+  "etiket": [
+   "#aile",
+   "#hadis",
+   "#yuva"
+  ],
+  "dipnot": "Rabbim yuvalarımızı huzurla doldursun. Âmin.",
+  "maddeler": [
+   [
+    "Mümin, **mümin eşinden nefret etmesin**; bir huyunu sevmese diğerini sever",
+    "Müslim, Radâ’, 61"
+   ],
+   [
+    "Allah rızası için **eşinin ağzına koyduğun lokma** bile sevaptır",
+    "Buhârî, Cenâiz, 36"
+   ],
+   [
+    "Allah rızası için **aile efradına harcamak** sadakadır",
+    "Buhârî, Îmân, 41"
+   ],
+   [
+    "İki kız çocuğunu yetişkin oluncaya kadar büyüten ile **cennette yan yana olacağız**",
+    "Müslim, Birr, 149"
+   ],
+   [
+    "Dünya nimetle doludur; **en gözde nimeti saliha eştir**",
+    "Müslim, Radâ’, 64"
+   ]
+  ]
+ },
+ {
+  "ust": "Namaz",
+  "baslik": "Namazın değerini anlatan 5 hadis",
+  "kapak": "Namazı hatırla",
+  "soru": "Hangisi?",
+  "acilis": "🕌 Namaz, dinin direği. Sahih hadislerde namazın kıymeti nasıl anlatılıyor?",
+  "yorum": "Namazlarını aksatma 🤍 Sen hangisini unutmuyorsun?",
+  "etiket": [
+   "#namaz",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim namazlarımızı kabul eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Beş vakit namaz, iki Cuma, iki Ramazan **küçük günahları temizler**",
+    "Müslim, Tahâret, 16"
+   ],
+   [
+    "**Sabah ve ikindi** namazını kılan cennete girer",
+    "Buhârî, Mevâkît, 26"
+   ],
+   [
+    "Beş vakit namaz, kapı önündeki **bol bir nehir gibidir**; günde 5 kez yıkanır",
+    "Müslim, Mesâcid, 284"
+   ],
+   [
+    "**Çok secde et**; Allah derecesini yükseltir, günahını siler",
+    "Müslim, Salât, 225"
+   ],
+   [
+    "Sabah veya akşam mescide giden için Allah **cennette yer hazırlar**",
+    "Buhârî, Ezân, 37"
+   ]
+  ]
+ },
+ {
+  "ust": "Helal kazanç",
+  "baslik": "Emek ve helal kazanç üzerine 5 hadis",
+  "kapak": "Alın teri",
+  "soru": "Hangisi?",
+  "acilis": "🌾 Peygamberimiz (s.a.v.) emeğin ve dürüst ticaretin değerini nasıl anlattı?",
+  "yorum": "Alın teriyle kazananlara selam olsun 🤍",
+  "etiket": [
+   "#helalkazanç",
+   "#emek",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim rızkımızı helalinden eylesin. Âmin.",
+  "maddeler": [
+   [
+    "İnsan, **elinin emeğinden** daha hayırlı bir şey yememiştir",
+    "Buhârî, Büyû’, 15"
+   ],
+   [
+    "Sırtında **odun taşıyıp satmak**, dilenmekten hayırlıdır",
+    "Buhârî, Büyû’, 15"
+   ],
+   [
+    "Zekeriya (as) **marangozdu**",
+    "Müslim, Fedâil, 169"
+   ],
+   [
+    "Satıcı ve müşteri **doğru söylerse alışverişlerinde bereket olur**",
+    "Buhârî, Büyû’, 19"
+   ],
+   [
+    "**Zenginlik** mal çokluğu değil, **göz tokluğudur**",
+    "Buhârî, Rikâk, 15"
+   ]
+  ]
+ },
+ {
+  "ust": "Yumuşak huy",
+  "baslik": "Kolaylık ve yumuşaklık üzerine 5 hadis",
+  "kapak": "Zorlaştırma",
+  "soru": "Hangisi?",
+  "acilis": "🌸 Peygamberimiz (s.a.v.) yumuşak huyu ve kolaylığı nasıl över?",
+  "yorum": "Bunu sert konuşan birine gönder 😄 Yoruma yaz 👇",
+  "etiket": [
+   "#güzelahlak",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim kalplerimizi yumuşatsın. Âmin.",
+  "maddeler": [
+   [
+    "Allah **yumuşak davranmayı** ve işlerde kolaylığı sever",
+    "Buhârî, İstitâbe, 4"
+   ],
+   [
+    "Yumuşaklık, bulunduğu **her şeyi güzelleştirir**",
+    "Müslim, Birr, 78"
+   ],
+   [
+    "Yumuşaklıktan mahrum olan, **bütün hayırlardan mahrum** olur",
+    "Müslim, Birr, 74"
+   ],
+   [
+    "**Kolaylaştırın**, zorlaştırmayın; sevdirin, nefret ettirmeyin",
+    "Buhârî, İlim, 11"
+   ],
+   [
+    "**Sadaka malı eksiltmez**; affeden kulun Allah şerefini artırır",
+    "Müslim, Birr, 69"
+   ]
+  ]
+ },
+ {
+  "ust": "Dil ve söz",
+  "baslik": "Dilimizi korumak için 6 hadis",
+  "kapak": "Konuşmadan önce",
+  "soru": "Hangisi?",
+  "acilis": "🗣️ Bir söz, cennete de cehenneme de götürebilir. Sahih hadislerden 6 uyarı.",
+  "yorum": "Hangisini herkes bilsin istersin? Yoruma yaz 👇",
+  "etiket": [
+   "#dil",
+   "#hadis",
+   "#güzelsöz"
+  ],
+  "dipnot": "Rabbim dilimizi hayra alıştırsın. Âmin.",
+  "maddeler": [
+   [
+    "Allah’a ve âhirete iman eden **ya hayır söylesin ya da sussun**",
+    "Buhârî, Edeb, 31"
+   ],
+   [
+    "Kişi iyi düşünmeden söylediği bir sözle **doğu ile batı arasından uzağa** düşer",
+    "Buhârî, Rikâk, 23"
+   ],
+   [
+    "**Her işittiğini söylemesi**, kişiye yalan olarak yeter",
+    "Müslim, Mukaddime, 5"
+   ],
+   [
+    "**Zandan sakının**; zan, sözlerin en yalanıdır",
+    "Buhârî, Nikâh, 46"
+   ],
+   [
+    "Müslüman kardeşini **küçük görmesi**, kişiye kötülük olarak yeter",
+    "Müslim, Birr, 32"
+   ],
+   [
+    "**Laf taşıyan** cennete giremez",
+    "Müslim, Îmân, 168"
+   ]
+  ]
+ },
+ {
+  "ust": "Kur'an",
+  "baslik": "Kur’an hakkında 5 hadis",
+  "kapak": "Kur'an'la aran nasıl?",
+  "soru": "Hangisi?",
+  "acilis": "📖 Kur’an okumanın ve ona sarılmanın değeri hadislerde nasıl anlatılıyor?",
+  "yorum": "Bugün Kur’an’dan ne okudun? Yoruma yaz 👇",
+  "etiket": [
+   "#kuran",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim bizi Kur’an ehlinden eylesin. Âmin.",
+  "maddeler": [
+   [
+    "**Kur’an okuyun**; kıyamet günü okuyanlara şefaatçi gelir",
+    "Müslim, Müsâfirîn, 252"
+   ],
+   [
+    "**İhlâs sûresi**, Kur’an’ın üçte birine bedeldir",
+    "Buhârî, Tevhîd, 1"
+   ],
+   [
+    "Bakara sûresinin **son iki âyetini** geceleyin okuyana yeter",
+    "Buhârî, Fedâilü’l-Kur’ân, 10"
+   ],
+   [
+    "Allah bu kitapla **nice toplumları yükseltir**, nicelerini alçaltır",
+    "Müslim, Müsâfirîn, 269"
+   ],
+   [
+    "**Felak ve Nâs** sûrelerinin benzeri görülmemiştir",
+    "Müslim, Müsâfirîn, 264"
+   ]
+  ]
+ },
+ {
+  "ust": "İlim",
+  "baslik": "İlim ve hayır için 5 hadis",
+  "kapak": "Arkandan sevap gelsin",
+  "soru": "Hangisi?",
+  "acilis": "🌱 Ölümden sonra da sevabı süren ameller hangileri?",
+  "yorum": "Hangisini yapıyorsun? Yoruma yaz 👇",
+  "etiket": [
+   "#sadakaicariye",
+   "#ilim",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim amel defterimizi açık tutsun. Âmin.",
+  "maddeler": [
+   [
+    "Allah kime hayır dilerse onu **dinde anlayış sahibi** kılar",
+    "Buhârî, Humus, 7"
+   ],
+   [
+    "**İlim için yola çıkana** Allah cennet yolunu kolaylaştırır",
+    "Müslim, Zikir, 38"
+   ],
+   [
+    "Doğru yola çağıran, **kendisine uyanların sevabı kadar** sevap alır",
+    "Müslim, İlim, 16"
+   ],
+   [
+    "Allah’ın senin aracılığınla **birini hidayete erdirmesi**, kızıl develerden hayırlıdır",
+    "Buhârî, Fedâilü’l-ashâb, 9"
+   ],
+   [
+    "İnsan ölünce ameli kesilir; **sadaka-i câriye, faydalı ilim ve hayırlı evlat** hariç",
+    "Müslim, Vasiyye, 14"
+   ]
+  ]
+ },
+ {
+  "ust": "Oruç",
+  "baslik": "Oruç ve Ramazan için 6 hadis",
+  "kapak": "Orucun değeri",
+  "soru": "Hangisi?",
+  "acilis": "🌙 Peygamberimiz (s.a.v.) hangi oruçları tavsiye etti?",
+  "yorum": "Hangi orucu tutuyorsun? Yoruma yaz 👇",
+  "etiket": [
+   "#oruç",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim oruçlarımızı kabul eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Kadir gecesini **inanarak ve umarak** ihya edenin geçmiş günahları bağışlanır",
+    "Buhârî, Leyletü’l-kadr, 1"
+   ],
+   [
+    "**Arefe günü orucu** geçen ve gelecek yılın günahlarına kefârettir",
+    "Müslim, Sıyâm, 197"
+   ],
+   [
+    "Ramazan’dan sonra en faziletli oruç **Muharrem ayında** tutulandır",
+    "Müslim, Sıyâm, 202"
+   ],
+   [
+    "**Her ay üç gün** oruç tutmak, ömür boyu oruç gibidir",
+    "Buhârî, Savm, 59"
+   ],
+   [
+    "Peygamberimiz **Şa’ban’da** diğer aylardan çok oruç tutardı",
+    "Buhârî, Savm, 52"
+   ],
+   [
+    "Oruçlu **çirkin söz söylemesin**; biri sataşırsa “Ben oruçluyum.” desin",
+    "Buhârî, Savm, 9"
+   ]
+  ]
+ },
+ {
+  "ust": "Tevazu",
+  "baslik": "Tevazu ve kibir üzerine 5 hadis",
+  "kapak": "Büyüklenme",
+  "soru": "Hangisi?",
+  "acilis": "🌿 Allah katında yüceltilmenin yolu tevazudur. Sahih hadislerden 5 uyarı.",
+  "yorum": "Hangisi seni düşündürdü? Yoruma yaz 👇",
+  "etiket": [
+   "#tevazu",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim bizi mütevazı kullarından eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Allah bana: “Öyle **mütevazı olun** ki kimse kimseye böbürlenmesin.” diye vahyetti",
+    "Müslim, Cennet, 64"
+   ],
+   [
+    "Allah için **alçak gönüllü davrananı** Allah yüceltir",
+    "Müslim, Birr, 69"
+   ],
+   [
+    "Cehennemlikler: **katı kalpli, büyüklük taslayan, kibirli** kimselerdir",
+    "Buhârî, Edeb, 61"
+   ],
+   [
+    "Kibirle elbisesini sürükleyene Allah **rahmet nazarıyla bakmaz**",
+    "Buhârî, Libâs, 5"
+   ],
+   [
+    "“İnsanlar helâk oldu” diyen, **insanların en çok helâk olanıdır**",
+    "Müslim, Birr, 139"
+   ]
+  ]
+ },
+ {
+  "ust": "Peygamberimizin ahlakı",
+  "baslik": "Peygamberimizin ahlakından 5 kesit",
+  "kapak": "O nasıldı?",
+  "soru": "Hangisi?",
+  "acilis": "🤍 Peygamberimiz (s.a.v.) güzel ahlakı yaşayarak öğretti. Sahabenin gözünden 5 kesit.",
+  "yorum": "Aklında kalan hangisi? Yoruma yaz 👇",
+  "etiket": [
+   "#peygamberimiz",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Allah’ım bize Resûlullah’ın ahlakını nasip et. Âmin.",
+  "maddeler": [
+   [
+    "Resûlullah **insanların en güzel ahlaklısı** idi",
+    "Buhârî, Edeb, 112"
+   ],
+   [
+    "“Sizin en hayırlılarınız, **ahlakı en güzel olanlarınızdır**.”",
+    "Buhârî, Menâkıb, 23"
+   ],
+   [
+    "Örtüsü içindeki genç bir kızdan daha **hayâlı** idi",
+    "Buhârî, Edeb, 72"
+   ],
+   [
+    "Kahkaha ile gülmezdi; **sadece gülümserdi**",
+    "Buhârî, Edeb, 68"
+   ],
+   [
+    "Hz. Peygamber’in ahlakı **Kur’an (ahlakı)** idi",
+    "Müslim, Müsâfirîn, 139"
+   ]
+  ]
+ },
+ {
+  "ust": "Zikir",
+  "baslik": "Zikrin değerini anlatan 6 hadis",
+  "kapak": "Dilin zikirde olsun",
+  "soru": "Hangisi?",
+  "acilis": "📿 Dile hafif, mizanda ağır. Zikre dair sahih hadislerden 6 hatırlatma.",
+  "yorum": "Günlük zikrin ne? Yoruma yaz 👇",
+  "etiket": [
+   "#zikir",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim bizi çokça zikredenlerden eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Rabbini zikreden ile etmeyen, **diri ile ölü gibidir**",
+    "Buhârî, Deavât, 66"
+   ],
+   [
+    "Dilde hafif, mizanda ağır iki cümle: **Sübhânallâhi ve bihamdihî, sübhânallâhil-azîm**",
+    "Buhârî, Eymân, 19"
+   ],
+   [
+    "Allah’ın en sevdiği söz: **“Sübhânallâhi ve bihamdih”**",
+    "Müslim, Zikir, 85"
+   ],
+   [
+    "**“Lâ havle ve lâ kuvvete illâ billâh”** cennet hazinelerindendir",
+    "Buhârî, Megâzî, 39"
+   ],
+   [
+    "Bana bir kere **salâvat getirene** Allah on kere rahmet eder",
+    "Müslim, Salât, 11"
+   ],
+   [
+    "Yiyip içtikten sonra **hamdedenden** Allah razı olur",
+    "Müslim, Zikir, 89"
+   ]
+  ]
+ },
+ {
+  "ust": "Nafile namaz",
+  "baslik": "Nafile namaz ve gece ibadeti için 5 hadis",
+  "kapak": "Gecenin bir anı",
+  "soru": "Hangisi?",
+  "acilis": "🌌 Gecenin bir anı var… Nafile ve gece ibadeti hakkında sahih hadisler.",
+  "yorum": "Gece kalkabiliyor musun? Yoruma yaz 👇",
+  "etiket": [
+   "#teheccüd",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim bizi gece ibadetine muvaffak kılsın. Âmin.",
+  "maddeler": [
+   [
+    "Gecede bir an vardır; **o anda hayır dileyene Allah dilediğini verir**",
+    "Müslim, Müsâfirîn, 166"
+   ],
+   [
+    "Her gün **12 rekât nafile** kılana Allah cennette bir köşk yapar",
+    "Müslim, Müsâfirîn, 103"
+   ],
+   [
+    "Nafile namazların en faziletlisi, **evde kılınandır**",
+    "Buhârî, Ezân, 81"
+   ],
+   [
+    "Gece namazı **ikişer rekât** kılınır",
+    "Müslim, Müsâfirîn, 147"
+   ],
+   [
+    "Gece namazınızı **vitirle noktalayın**",
+    "Buhârî, Vitir, 4"
+   ]
+  ]
+ },
+ {
+  "ust": "Sabah namazı",
+  "baslik": "Sabah ve ikindi namazına dair 4 hadis",
+  "kapak": "Sabaha uyan",
+  "soru": "Hangisi?",
+  "acilis": "🌅 Sabah ve ikindi namazının müjdeleri. Sahih hadislerden.",
+  "yorum": "Sabaha kalkabiliyor musun? Yoruma yaz 👇",
+  "etiket": [
+   "#sabahnamazı",
+   "#hadis",
+   "#sünnet"
+  ],
+  "dipnot": "Rabbim namazlarımızı vaktinde kılmayı nasip etsin. Âmin.",
+  "maddeler": [
+   [
+    "**Güneş doğmadan ve batmadan** önce namaz kılan cehenneme girmez",
+    "Müslim, Mesâcid, 213"
+   ],
+   [
+    "**Sabah namazını kılan**, Allah’ın korumasındadır",
+    "Müslim, Mesâcid, 261"
+   ],
+   [
+    "Yatsı ve sabah namazındaki sevabı bilseler, **emekleyerek de olsa gelirlerdi**",
+    "Buhârî, Ezân, 9"
+   ],
+   [
+    "Sabah veya akşam camiye gidene **cennette yer hazırlanır**",
+    "Müslim, Mesâcid, 285"
+   ]
+  ]
+ },
+ {
+  "ust": "Sadaka",
+  "baslik": "Sadaka hakkında 4 hadis",
+  "kapak": "Vermekten korkma",
+  "soru": "Hangisi?",
+  "acilis": "💝 Vermek eksiltmez, bereketlendirir. Sahih hadislerden 4 müjde.",
+  "yorum": "Bugün bir sadaka verdin mi? Yoruma yaz 👇",
+  "etiket": [
+   "#sadaka",
+   "#infak",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim cömertlerden eylesin. Âmin.",
+  "maddeler": [
+   [
+    "Allah: “Ey Âdemoğlu, **infak et ki sana da infak edilsin**.”",
+    "Buhârî, Nafakât, 1"
+   ],
+   [
+    "**Sadaka, malı eksiltmez**",
+    "Müslim, Birr, 69"
+   ],
+   [
+    "**Yarım hurmayla** da olsa kendinizi ateşten koruyun",
+    "Buhârî, Zekât, 9"
+   ],
+   [
+    "Bulamazsanız **tatlı sözle** koruyun",
+    "Buhârî, Edeb, 34"
+   ]
+  ]
+ }
 ]

@@ -1919,10 +1919,20 @@
   }
  },
  "kandil_tarihleri": {
-  "_not": "Tarih = kandil gecesinin günü (Diyanet takvimi). Kadir ve Mevlid 2027 tarihleri Diyanet açıklayınca eklenecek.",
+  "_not": "Tarih = kandil gecesinin akşamı (Diyanet takvimi). 2027-2028 Diyanet Hicri Takvim dosyasına göre.",
   "2026-12-10": "regaip",
   "2027-01-04": "mirac",
-  "2027-01-22": "berat"
+  "2027-01-22": "berat",
+  "2027-03-05": "kadir",
+  "2027-08-13": "mevlid",
+  "2027-12-02": "regaip",
+  "2027-12-24": "mirac",
+  "2028-01-11": "berat",
+  "2028-02-22": "kadir",
+  "2028-08-02": "mevlid",
+  "2028-11-23": "regaip",
+  "2028-12-13": "mirac",
+  "2028-12-30": "berat"
  },
  "arsiv": [
   {
@@ -1931,5 +1941,238 @@
    "kaynak": "Âl-i İmrân 173 · Enbiyâ 87 · Kasas 24",
    "tema": "dert"
   }
- ]
+ ],
+ "ozel_gun": {
+  "ramazan_ev": {
+   "baslik": "Hayırlı Ramazanlar",
+   "tur": "ozgun",
+   "metin": "Hayırlı Ramazanlar. Rabbim orucumuzu, namazımızı ve duamızı kabul etsin; bu mübarek ayı sağlık ve huzurla geçirmeyi hepimize nasip eylesin.",
+   "konu": "Ramazan Mesajı",
+   "etiket": [
+    "#ramazan",
+    "#hayırlıramazanlar"
+   ],
+   "acilis": "🌙 Ramazan-ı Şerif hayırlı olsun"
+  },
+  "ramazan_1": {
+   "baslik": "Hayırlı Ramazanlar",
+   "tur": "hadis",
+   "metin": "Ramazan geldiğinde cennet kapıları açılır, cehennem kapıları kapanır. Şeytanlar da bağlanır.",
+   "konu": "Ramazan Hadisi",
+   "etiket": [
+    "#ramazan",
+    "#hayırlıramazanlar"
+   ],
+   "acilis": "🌙 Hayırlı Ramazanlar",
+   "kaynak": "Müslim, Sıyâm, 1; Buhârî, Savm, 5"
+  },
+  "arefe_ramazan": {
+   "baslik": "Bayram Arefesi",
+   "tur": "ozgun",
+   "metin": "Bayram arefeniz mübarek olsun. Rabbim bu ayın ibadetlerini kabul etsin, yarınki bayramı hepimize sağlık ve huzurla göstersin.",
+   "konu": "Arefe Mesajı",
+   "etiket": [
+    "#arefe",
+    "#ramazanbayramı"
+   ],
+   "acilis": "🌙 Bayram arefeniz mübarek olsun"
+  },
+  "bayram_r1": {
+   "baslik": "Ramazan Bayramı",
+   "tur": "ozgun",
+   "metin": "Ramazan Bayramınız mübarek olsun. Bayramlar küsleri barıştırsın, gönülleri birleştirsin. Rabbim tuttuğumuz oruçları ve kıldığımız namazları kabul etsin.",
+   "konu": "Bayram Mesajı",
+   "etiket": [
+    "#ramazanbayramı",
+    "#bayrammesajları"
+   ],
+   "acilis": "🎉 Ramazan Bayramınız mübarek olsun"
+  },
+  "bayram_r2": {
+   "baslik": "Bayramın 2. Günü",
+   "tur": "ozgun",
+   "metin": "Bayramda akrabanı, komşunu ve gönlü kırık olanları ara; bir selâm, bir telefon bayramı güzelleştirir. Bayramınız mübarek olsun.",
+   "konu": "Bayram Mesajı",
+   "etiket": [
+    "#ramazanbayramı",
+    "#bayrammesajları"
+   ],
+   "acilis": "🎉 Bayramınız mübarek olsun"
+  },
+  "recep": {
+   "baslik": "Üç Aylar",
+   "tur": "ozgun",
+   "metin": "Üç aylar mübarek olsun. Receb ayı başlıyor; Rabbim bu ayı rahmet ve bağışlanmayla geçirmemizi, bizi sağlıkla Ramazan'a kavuşturmayı nasip etsin.",
+   "konu": "Üç Aylar Mesajı",
+   "etiket": [
+    "#üçaylar",
+    "#recep"
+   ],
+   "acilis": "🌙 Üç aylar mübarek olsun"
+  },
+  "saban": {
+   "baslik": "Şaban Ayı",
+   "tur": "hadis",
+   "metin": "Peygamberimiz hiçbir ayda Şaban'da tuttuğu oruçtan fazla oruç tutmazdı.",
+   "konu": "Şaban Hadisi",
+   "etiket": [
+    "#şaban",
+    "#üçaylar"
+   ],
+   "acilis": "🌙 Şaban ayınız mübarek olsun",
+   "kaynak": "Buhârî, Savm, 52"
+  },
+  "hicri_yilbasi": {
+   "baslik": "Hicri Yılbaşı",
+   "tur": "ozgun",
+   "metin": "Hicri yılbaşınız mübarek olsun. Yeni yıl; İslam âlemine, ülkemize ve gönlünüze huzur, sağlık ve hayır getirsin.",
+   "konu": "Hicri Yılbaşı",
+   "etiket": [
+    "#hicriyılbaşı",
+    "#muharrem"
+   ],
+   "acilis": "🌙 Hicri yılbaşınız mübarek olsun"
+  },
+  "asure": {
+   "baslik": "Aşure Günü",
+   "tur": "hadis",
+   "metin": "Resûlullah Âşûrâ gününde oruç tutar ve oruç tutmayı emrederdi. Âşûrâ orucunun geçen senenin günahlarına kefâret olacağı bildirilmiştir.",
+   "konu": "Aşure Günü",
+   "etiket": [
+    "#aşure",
+    "#muharrem"
+   ],
+   "acilis": "🌙 Aşure Günü mübarek olsun",
+   "kaynak": "Buhârî, Savm, 69; Müslim, Sıyâm, 197"
+  },
+  "zilhicce": {
+   "baslik": "Zilhicce'nin İlk On Günü",
+   "tur": "hadis",
+   "metin": "Hiçbir salih amel, Allah nezdinde Zilhicce'nin ilk on gününde yapılandan daha sevimli değildir.",
+   "konu": "Zilhicce Hadisi",
+   "etiket": [
+    "#zilhicce",
+    "#hayırlıgünler"
+   ],
+   "acilis": "🕋 Zilhicce'nin ilk on günü hayırlı olsun",
+   "kaynak": "Buhârî, Îdeyn, 11"
+  },
+  "arefe_kurban": {
+   "baslik": "Arefe Günü",
+   "tur": "hadis",
+   "metin": "Arefe günü orucu, geçen sene ile gelecek senenin günahlarına kefâret olur.",
+   "konu": "Arefe Hadisi",
+   "etiket": [
+    "#arefe",
+    "#kurbanbayramı"
+   ],
+   "acilis": "🕋 Arefe gününüz mübarek olsun",
+   "kaynak": "Müslim, Sıyâm, 197"
+  },
+  "bayram_k1": {
+   "baslik": "Kurban Bayramı",
+   "tur": "ozgun",
+   "metin": "Kurban Bayramınız mübarek olsun. Rabbim kurbanlarımızı ve ibadetlerimizi kabul etsin; bayramı birliğe, kardeşliğe ve paylaşmaya vesile kılsın.",
+   "konu": "Bayram Mesajı",
+   "etiket": [
+    "#kurbanbayramı",
+    "#bayrammesajları"
+   ],
+   "acilis": "🎉 Kurban Bayramınız mübarek olsun"
+  },
+  "bayram_k2": {
+   "baslik": "Bayramın 2. Günü",
+   "tur": "ozgun",
+   "metin": "Bayramda komşunu, akrabanı ve ihtiyaç sahiplerini unutma; paylaşılan her sofra bayramı güzelleştirir. Bayramınız mübarek olsun.",
+   "konu": "Bayram Mesajı",
+   "etiket": [
+    "#kurbanbayramı",
+    "#bayrammesajları"
+   ],
+   "acilis": "🎉 Bayramınız mübarek olsun"
+  }
+ },
+ "ozel_gunler": {
+  "2027-01-09": {
+   "sabah": "saban"
+  },
+  "2027-02-07": {
+   "aksam": "ramazan_ev"
+  },
+  "2027-02-08": {
+   "sabah": "ramazan_1"
+  },
+  "2027-03-08": {
+   "sabah": "arefe_ramazan"
+  },
+  "2027-03-09": {
+   "sabah": "bayram_r1"
+  },
+  "2027-03-10": {
+   "sabah": "bayram_r2"
+  },
+  "2027-05-07": {
+   "sabah": "zilhicce"
+  },
+  "2027-05-15": {
+   "sabah": "arefe_kurban"
+  },
+  "2027-05-16": {
+   "sabah": "bayram_k1"
+  },
+  "2027-05-17": {
+   "sabah": "bayram_k2"
+  },
+  "2027-06-06": {
+   "sabah": "hicri_yilbasi"
+  },
+  "2027-06-15": {
+   "sabah": "asure"
+  },
+  "2027-11-29": {
+   "sabah": "recep"
+  },
+  "2027-12-29": {
+   "sabah": "saban"
+  },
+  "2028-01-27": {
+   "aksam": "ramazan_ev"
+  },
+  "2028-01-28": {
+   "sabah": "ramazan_1"
+  },
+  "2028-02-25": {
+   "sabah": "arefe_ramazan"
+  },
+  "2028-02-26": {
+   "sabah": "bayram_r1"
+  },
+  "2028-02-27": {
+   "sabah": "bayram_r2"
+  },
+  "2028-04-26": {
+   "sabah": "zilhicce"
+  },
+  "2028-05-04": {
+   "sabah": "arefe_kurban"
+  },
+  "2028-05-05": {
+   "sabah": "bayram_k1"
+  },
+  "2028-05-06": {
+   "sabah": "bayram_k2"
+  },
+  "2028-05-25": {
+   "sabah": "hicri_yilbasi"
+  },
+  "2028-06-03": {
+   "sabah": "asure"
+  },
+  "2028-11-18": {
+   "sabah": "recep"
+  },
+  "2028-12-17": {
+   "sabah": "saban"
+  }
+ }
 }

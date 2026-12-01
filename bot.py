@@ -77,6 +77,10 @@ def sec(gun, vakit):
 
 def _sec(gun, vakit):
     """Günün ve vaktin duasını döndürür: (dua, tur, baslik, etiketler)."""
+    og = DB.get("ozel_gunler", {}).get(gun.isoformat(), {}).get(vakit)   # bayram, arefe, Ramazan, Aşure vb. (Diyanet takvimi)
+    if og and og in DB.get("ozel_gun", {}):
+        k = DB["ozel_gun"][og]
+        return k, "kandil", k["baslik"], list(k.get("etiket", [])) + ["#dinigünler"]
     kandil = DB.get("kandil_tarihleri", {}).get(gun.isoformat())
     if vakit == "aksam" and kandil and kandil in DB["kandil"]:
         k = DB["kandil"][kandil]
@@ -143,7 +147,7 @@ def caption(dua, tur, baslik, tags, konu=None):
               "kuran": "📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes için",
               "hadis": "Peygamber Efendimizin dualarından biri, bu satırları okuyan sana",
               "cuma": "🕌 Hayırlı Cumalar",
-              "kandil": f"✨ {baslik} mübarek olsun"}[tur]
+              "kandil": dua.get("acilis") or f"✨ {baslik} mübarek olsun"}[tur]
     if tur == "hadis" and dua.get("tur") != "hadis":
         acilis = "Bu satırları okuyan sana bir dua var"
     h = sum(map(ord, dua.get("metin", "")))   # aynı duada hep aynı kalıp, duadan duaya farklı
@@ -482,7 +486,7 @@ def main():
         print(f"{gun} {vakit} paylaşımı zaten yapıldı, tekrar paylaşılmıyor.")
         return
 
-    if vakit == "sabah" and gun.weekday() == 4 and os.getenv("CUMA_KART", "1") == "1" and not DB.get("kandil_tarihleri", {}).get(gun.isoformat()):
+    if vakit == "sabah" and gun.weekday() == 4 and os.getenv("CUMA_KART", "1") == "1" and not DB.get("kandil_tarihleri", {}).get(gun.isoformat()) and not DB.get("ozel_gunler", {}).get(gun.isoformat(), {}).get("sabah"):
         import cuma_kart, dua_reel
         k = os.path.join(brand.OUT_DIR, f"cuma_{gun}")
         os.makedirs(k, exist_ok=True)

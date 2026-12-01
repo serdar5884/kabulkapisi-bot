@@ -486,6 +486,33 @@ def main():
         print(f"{gun} {vakit} paylaşımı zaten yapıldı, tekrar paylaşılmıyor.")
         return
 
+    og_k = DB.get("ozel_gunler", {}).get(gun.isoformat(), {}).get(vakit)
+    kd_k = DB.get("kandil_tarihleri", {}).get(gun.isoformat()) if vakit == "aksam" else None
+    ozel_k = og_k if (og_k and og_k in DB.get("ozel_gun", {})) else (kd_k if (kd_k and kd_k in DB["kandil"]) else None)
+    if ozel_k and os.getenv("OZEL_KART", "1") == "1":   # özel gün / kandil: hazır görselli 9:16 kart -> Reels + hikâye
+        import ozel_kart
+        dua, tur, baslik, tags = sec(gun, vakit)
+        k = os.path.join(brand.OUT_DIR, f"ozel_{gun}_{vakit}")
+        os.makedirs(k, exist_ok=True)
+        kart_yol = ozel_kart.uret(os.path.join(k, "ozel.jpg"), ozel_k, dua["metin"], baslik, dua.get("kaynak"))
+        mp4 = dua_reel_sabit_video(kart_yol, os.path.join(k, "ozel.mp4"), gun)
+        cap = caption(dua, "kandil", baslik, tags)
+        print(f"--- {gun} {vakit} [özel gün kartı: {ozel_k}] ---\n{cap}\n---")
+        if DRY_RUN:
+            print("DRY_RUN=1 -> paylaşılmadı:", mp4, kart_yol)
+            return
+        if not insta.enabled():
+            sys.exit(1)
+        insta.publish_reel(mp4, cap, kart_yol)
+        try:
+            insta.publish_story(kart_yol)
+        except Exception as e:
+            print("::warning::[insta] hikâye paylaşılamadı:", e)
+        son = (hist.get("paylasilanlar", []) + [anahtar])[-30:]
+        with open(HISTORY_FILE, "w", encoding="utf-8") as f:
+            json.dump({"paylasilanlar": son}, f)
+        return
+
     if vakit == "sabah" and gun.weekday() == 4 and os.getenv("CUMA_KART", "1") == "1" and not DB.get("kandil_tarihleri", {}).get(gun.isoformat()) and not DB.get("ozel_gunler", {}).get(gun.isoformat(), {}).get("sabah"):
         import cuma_kart, dua_reel
         k = os.path.join(brand.OUT_DIR, f"cuma_{gun}")

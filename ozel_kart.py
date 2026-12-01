@@ -183,50 +183,57 @@ def _minare2(d, cx, taban, boy, renk, gen=26):
 def _siluet(img, renk, pencere=(255, 196, 96)):
     S = 2
     zem = img.getpixel((W // 2, 1500))[:3]
-    uzak = tuple(int(renk[i] * 0.55 + zem[i] * 0.45) for i in range(3))
-    tb = 1735
-    # uzak katman (derinlik): küçük kubbe ve minareler
+    uzak = tuple(int(renk[i] * 0.5 + zem[i] * 0.5) for i in range(3))
+    tb = 1800
+    # ufuk ışıması: kubbenin arkasında yumuşak altın hâle
+    _parilti(img, 540, tb - 220, 520, (255, 196, 110), 70)
+    # uzak katman (derinlik)
     uz = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
-    ud = ImageDraw.Draw(uz)
-    ud.scale = S
-    def sc(f, *a, **kw):
-        pass
-    for cx, g, yk in ((250, 150, 70), (830, 150, 70), (60, 120, 50), (1020, 120, 50)):
-        _kubbe2(ImageDraw.Draw(uz), cx * S, (tb - 30) * S, g * S, yk * S, uzak + (255,), False)
-    _minare2(ImageDraw.Draw(uz), 330 * S, (tb - 10) * S, 270 * S, uzak + (255,), 20 * S)
-    _minare2(ImageDraw.Draw(uz), 750 * S, (tb - 10) * S, 270 * S, uzak + (255,), 20 * S)
+    for cx, g, yk in ((215, 170, 80), (865, 170, 80), (40, 130, 56), (1040, 130, 56)):
+        _kubbe2(ImageDraw.Draw(uz), cx * S, (tb - 20) * S, g * S, yk * S, uzak + (255,), False)
+    for cx in (300, 780):
+        _minare2(ImageDraw.Draw(uz), cx * S, (tb - 10) * S, 300 * S, uzak + (255,), 16 * S)
     img.alpha_composite(uz.resize((W, H), Image.LANCZOS))
-    # ön katman
+    # ön katman: ana kubbe + kademeli yarım kubbeler (Sultanahmet düzeni)
     on = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
     od = ImageDraw.Draw(on)
     R = renk + (255,)
-    def q(v): return v * S
-    _kubbe2(od, q(540), q(tb - 150), q(400), q(215), R)                  # ana kubbe
-    od.rectangle([q(360), q(tb - 150), q(720), q(tb + 40)], fill=R)         # kasnak
-    for cx, g, yk in ((330, 220, 120), (750, 220, 120)):                   # yarım kubbeler
-        _kubbe2(od, q(cx), q(tb - 40), q(g), q(yk), R, False)
-    for cx, g, yk in ((190, 150, 80), (890, 150, 80)):
-        _kubbe2(od, q(cx), q(tb + 10), q(g), q(yk), R, False)
-    _minare2(od, q(70), q(tb + 10), q(430), R, q(30))
-    _minare2(od, q(1010), q(tb + 10), q(430), R, q(30))
-    _minare2(od, q(236), q(tb + 10), q(300), R, q(22))
-    _minare2(od, q(844), q(tb + 10), q(300), R, q(22))
+    q = lambda v: v * S
+    for cx in (110, 970):                                                 # ince, uzun minareler
+        _minare2(od, q(cx), q(tb + 10), q(470), R, q(24))
+    for cx in (262, 818):
+        _minare2(od, q(cx), q(tb + 10), q(330), R, q(18))
+    for cx, g, yk in ((205, 190, 82), (875, 190, 82)):                    # dış yarım kubbeler
+        _kubbe2(od, q(cx), q(tb + 6), q(g), q(yk), R, False)
+    for cx, g, yk in ((345, 250, 128), (735, 250, 128)):                  # iç yarım kubbeler
+        _kubbe2(od, q(cx), q(tb - 28), q(g), q(yk), R, False)
+    od.rectangle([q(355), q(tb - 150), q(725), q(tb + 40)], fill=R)         # kasnak
+    _kubbe2(od, q(540), q(tb - 150), q(380), q(205), R)                   # ana kubbe + alem
+    for cx in (395, 685):                                                   # kasnak payandaları
+        od.rectangle([q(cx - 10), q(tb - 165), q(cx + 10), q(tb - 100)], fill=R)
     od.rectangle([0, q(tb), W * S, H * S], fill=R)
-    img.alpha_composite(on.resize((W, H), Image.LANCZOS))
+    on = on.resize((W, H), Image.LANCZOS)
+    img.alpha_composite(on)
+    # üst kenarlara ince ışık (hacim hissi)
+    kenar = on.split()[3].filter(ImageFilter.FIND_EDGES).filter(ImageFilter.GaussianBlur(1.2))
+    ay = Image.new("RGBA", (W, H), pencere + (0,))
+    ay.putalpha(kenar.point(lambda v: min(90, v)))
+    m = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(m).rectangle([0, 0, W, tb - 20], fill=255)
+    ay.putalpha(Image.composite(ay.split()[3], Image.new("L", (W, H), 0), m))
+    img.alpha_composite(ay)
     # parlayan kemerli pencereler
     pc = Image.new("RGBA", (W * S, H * S), (0, 0, 0, 0))
     pd = ImageDraw.Draw(pc)
-    for cx in (430, 485, 540, 595, 650):                                   # kasnak pencereleri
-        _ark(pd, q(cx), q(tb - 80), q(26), q(78), pencere + (235,))
-    for cx in (270, 330, 390, 690, 750, 810):
-        _ark(pd, q(cx), q(tb + 30), q(24), q(70), pencere + (225,))
-    for cx in (150, 205, 875, 930):
-        _ark(pd, q(cx), q(tb + 40), q(20), q(52), pencere + (215,))
+    for cx in (440, 490, 540, 590, 640):                                   # kasnak
+        _ark(pd, q(cx), q(tb - 70), q(20), q(66), pencere + (235,))
+    for cx in (300, 360, 420, 660, 720, 780):                              # orta kat
+        _ark(pd, q(cx), q(tb - 8), q(22), q(62), pencere + (225,))
+    for cx in (170, 225, 855, 910):
+        _ark(pd, q(cx), q(tb - 2), q(18), q(46), pencere + (215,))
     pc = pc.resize((W, H), Image.LANCZOS)
-    img.alpha_composite(pc.filter(ImageFilter.GaussianBlur(9)))
+    img.alpha_composite(pc.filter(ImageFilter.GaussianBlur(6)))
     img.alpha_composite(pc)
-    # küçük altın hilal alemi
-    d = ImageDraw.Draw(img, "RGBA")
 
 
 def _ayrac(d, y, renk):

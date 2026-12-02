@@ -80,6 +80,8 @@ def _sec(gun, vakit):
     og = DB.get("ozel_gunler", {}).get(gun.isoformat(), {}).get(vakit)   # bayram, arefe, Ramazan, Aşure vb. (Diyanet takvimi)
     if og and og in DB.get("ozel_gun", {}):
         k = DB["ozel_gun"][og]
+        if k.get("cift"):   # iki duası tek kartta, her zamanki kart biçimiyle (kandil kartı değil)
+            return k, "kandil", k["baslik"], list(k.get("etiket", []))
         return k, "kandil", k["baslik"], list(k.get("etiket", [])) + ["#dinigünler"]
     kandil = DB.get("kandil_tarihleri", {}).get(gun.isoformat())
     if vakit == "aksam" and kandil and kandil in DB["kandil"]:
@@ -176,10 +178,10 @@ def kart(gun, dua, tur, baslik, out, vakit="ogle"):
     zs = brand.zeminler()
     if zs:   # arkaplanlar/ klasöründeki görseller sırayla döner
         zemin = zs[((gun - BASLANGIC).days * len(VAKITLER) + VAKITLER.index(vakit)) % len(zs)]
-        brand.make_photo_card(out, dua["metin"], zemin, baslik=baslik, kaynak=dua.get("kaynak"),
+        brand.make_photo_card(out, dua.get("kart_metin", dua["metin"]), zemin, baslik=baslik, kaynak=dua.get("kaynak"),
                               date=dt, kandil=(tur == "kandil"))
         return zemin
-    brand.make_card(out, dua["metin"], baslik=baslik, kaynak=dua.get("kaynak"),
+    brand.make_card(out, dua.get("kart_metin", dua["metin"]), baslik=baslik, kaynak=dua.get("kaynak"),
                     date=dt, kandil=(tur == "kandil"))
     return None
 
@@ -494,7 +496,7 @@ def main():
         dua, tur, baslik, tags = sec(gun, vakit)
         k = os.path.join(brand.OUT_DIR, f"ozel_{gun}_{vakit}")
         os.makedirs(k, exist_ok=True)
-        kart_yol = ozel_kart.uret(os.path.join(k, "ozel.jpg"), ozel_k, dua["metin"], baslik, dua.get("kaynak"))
+        kart_yol = ozel_kart.uret(os.path.join(k, "ozel.jpg"), ozel_k, dua["metin"], baslik, dua.get("kaynak"), dua.get("cift"))
         mp4 = dua_reel_sabit_video(kart_yol, os.path.join(k, "ozel.mp4"), gun)
         cap = caption(dua, "kandil", baslik, tags)
         print(f"--- {gun} {vakit} [özel gün kartı: {ozel_k}] ---\n{cap}\n---")

@@ -12,6 +12,7 @@ TEMA = {
     "kandil":  dict(ust="MÜBAREK GECE", zemin=[(8, 10, 38), (34, 26, 80), (16, 12, 44)], yazi=KREM, vurgu=ALTIN, siluet=(6, 6, 20)),
     "ramazan": dict(ust="RAMAZAN-I ŞERİF", zemin=[(4, 44, 52), (10, 78, 78), (6, 30, 40)], yazi=KREM, vurgu=ALTIN, siluet=(3, 22, 30)),
     "bayram":  dict(ust="BAYRAM", zemin=[(252, 236, 196), (250, 214, 150), (232, 180, 110)], yazi=(20, 70, 52), vurgu=(168, 112, 20), siluet=(22, 84, 62)),
+    "acik":    dict(ust="", zemin=[(255, 250, 236), (252, 240, 210), (246, 224, 182)], yazi=(52, 38, 22), vurgu=(176, 120, 24), siluet=(0, 0, 0)),
     "hicri":   dict(ust="HİCRİ TAKVİM", zemin=[(20, 34, 74), (120, 78, 98), (244, 168, 96)], yazi=KREM, vurgu=ALTIN2, siluet=(44, 22, 34)),
 }
 # özel gün anahtarı -> tema
@@ -452,9 +453,51 @@ def foto_kart(path, metin, baslik, anahtar, kaynak=None):
     return path
 
 
-def uret(path, anahtar, metin, baslik, kaynak=None):
+def uret(path, anahtar, metin, baslik, kaynak=None, cift=None):
     """Özel gün / kandil anahtarına göre uygun kartı üretir (hazır görselli varsa o, yoksa kodla çizilen)."""
+    if cift:
+        return cift_kart(path, ("EVLATLARIMIZ İÇİN",), [(c["baslik"], c["metin"]) for c in cift], "acik")
     f = anahtar if anahtar in FOTO else ("kandil" if anahtar in ("regaip", "mirac", "berat") else FOTO_ESLE.get(anahtar))
     if f in FOTO:
         return foto_kart(path, metin, baslik, f, kaynak)
     return kart(path, metin, baslik, TEMA_ESLE.get(anahtar, "kandil"), kaynak)
+
+
+def cift_kart(path, ust, bolumler, tema="kandil"):
+    """İki başlıklı tek kart (ör. 'Oğlum için dua' + 'Kızım için dua'). bolumler=[(baslik, metin), ...]"""
+    t = TEMA[tema]
+    img = _gradyan(t["zemin"])
+    if tema == "acik":
+        _parilti(img, 540, 200, 420, (255, 214, 130), 110)
+        _yildizlar(img, 90, 7, 480, renk=(214, 160, 60))
+        _hilal(img, 880, 330, 105, renk=(206, 150, 40))
+        _parilti(img, 540, 1900, 600, (250, 200, 120), 120)
+    else:
+        _yildizlar(img, 150, 7, 480)
+        _hilal(img, 880, 330, 105)
+    _logo(img, 120)
+    d = ImageDraw.Draw(img)
+    _orta(d, 318, " ".join(ust), _f("Montserrat-700.ttf", 32), t["vurgu"])
+    y = 400
+    for i, (baslik, metin) in enumerate(bolumler):
+        for sz in (120, 110, 100, 90):
+            fb = _f("GreatVibes.ttf", sz)
+            if d.textlength(baslik, font=fb) <= W - 200:
+                break
+        _orta(d, y, baslik, fb, t["vurgu"])
+        y += 172
+        for sz in (54, 50, 46, 42):
+            fm = _f("CormorantGaramond-700-normal.ttf", sz)
+            sat = _wrap(d, metin, fm, W - 190)
+            if len(sat) * int(sz * 1.36) <= 430:
+                break
+        for s in sat:
+            d.text((W / 2, y), s, font=fm, fill=t["yazi"], anchor="ma")
+            y += int(sz * 1.36)
+        y += 30
+        if i < len(bolumler) - 1:
+            _ayrac(d, y, t["vurgu"])
+            y += 58
+    _orta(d, H - 100, "@kabulkapisi", _f("CrimsonPro-600.ttf", 40), t["vurgu"] if tema == "acik" else ALTIN2)
+    img.convert("RGB").save(path, "JPEG", quality=95)
+    return path

@@ -2090,6 +2090,30 @@
     "#bayrammesajları"
    ],
    "acilis": "🎉 Bayramınız mübarek olsun"
+  },
+  "evlat_duasi": {
+   "baslik": "Evlatlarımız İçin Dua",
+   "tur": "ozgun",
+   "tema": "çocuk",
+   "metin": "👦 Oğlum için:\nRabbim! Oğlumu salih bir kul, hayırlı bir evlat, faydalı bir insan eyle. Kalbine iman sevgisini, diline güzel sözü, ameline samimiyeti yerleştir. Onu kötü arkadaştan, kötü alışkanlıktan koru; yolunu aç, rızkını helalden bereketli kıl. Âmin.\n\n👧 Kızım için:\nRabbim! Kızımı hayâlı, edepli, sabırlı bir kul eyle. Gönlüne iman nurunu, ömrüne bereketi, yuvasına huzuru nasip et. Onu her türlü fitneden ve gözyaşından koru; kısmetini hayırlı, geleceğini aydınlık kıl. Âmin.",
+   "cift": [
+    {
+     "baslik": "Oğlum İçin Dua",
+     "metin": "Rabbim! Oğlumu salih bir kul, hayırlı bir evlat, faydalı bir insan eyle. Kalbine iman sevgisini, diline güzel sözü, ameline samimiyeti yerleştir. Onu kötü arkadaştan, kötü alışkanlıktan koru; yolunu aç, rızkını helalden bereketli kıl. Âmin."
+    },
+    {
+     "baslik": "Kızım İçin Dua",
+     "metin": "Rabbim! Kızımı hayâlı, edepli, sabırlı bir kul eyle. Gönlüne iman nurunu, ömrüne bereketi, yuvasına huzuru nasip et. Onu her türlü fitneden ve gözyaşından koru; kısmetini hayırlı, geleceğini aydınlık kıl. Âmin."
+    }
+   ],
+   "konu": "Evlat Duası",
+   "etiket": [
+    "#evlatduası",
+    "#çocukiçindua",
+    "#anneolmak"
+   ],
+   "acilis": "🤲 Evlatlarımız için ettiğimiz dualar",
+   "kart_metin": "*Oğlum için:* Rabbim! Oğlumu salih bir kul, hayırlı bir evlat, faydalı bir insan eyle. Kalbine iman sevgisini, diline güzel sözü, ameline samimiyeti yerleştir. Onu kötü arkadaştan, kötü alışkanlıktan koru; yolunu aç, rızkını helalden bereketli kıl. Âmin. *Kızım için:* Rabbim! Kızımı hayâlı, edepli, sabırlı bir kul eyle. Gönlüne iman nurunu, ömrüne bereketi, yuvasına huzuru nasip et. Onu her türlü fitneden ve gözyaşından koru; kısmetini hayırlı, geleceğini aydınlık kıl. Âmin."
   }
  },
  "ozel_gunler": {
@@ -2173,6 +2197,9 @@
   },
   "2028-12-17": {
    "sabah": "saban"
+  },
+  "2026-12-03": {
+   "sabah": "evlat_duasi"
   }
  }
 }

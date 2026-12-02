@@ -171,7 +171,7 @@
   {
    "tur": "ozgun",
    "tema": "hasta",
-   "metin": "Kim bu satırları okuyorsa ve sevdiği biri hastaysa; Rabbim o hastaya şifa, sana da sabır versin. Sağlıkla, sevinçle yeniden bir sofrada buluşturun."
+   "metin": "Kim bu satırları okuyorsa ve sevdiği biri hastaysa; Rabbim o hastaya şifa, sana da sabır versin. Sağlıkla, sevinçle yeniden bir sofrada buluştursun."
   },
   {
    "tur": "ozgun",
@@ -320,7 +320,7 @@
   },
   {
    "tur": "ozgun",
-   "metin": "Hayırlı sabahlar. Allah bugün dualarını kabul etmeye, hatalarını affetmeye, emeklerini bereketlendirmeye vesile kılsın.",
+   "metin": "Hayırlı sabahlar. Allah bugünü, dualarının kabul, hatalarının af, emeklerinin bereket bulduğu bir gün eylesin.",
    "vakit": "sabah",
    "konu": "Duaların Kabulü İçin",
    "tema": "sabah"
@@ -363,7 +363,7 @@
   {
    "tur": "ozgun",
    "tema": "hasta",
-   "metin": "Bu duayı okuyan herkesin bedenine sağlık, zihnine dinçlik, kalbine huzur versin Rabbim. Evinizden hastalık eksik olmasın, şifa eksik olmasın."
+   "metin": "Bu duayı okuyan herkesin bedenine sağlık, zihnine dinçlik, kalbine huzur versin Rabbim. Evinizde hastalık olmasın, şifa eksik olmasın."
   },
   {
    "tur": "ozgun",
@@ -1115,7 +1115,7 @@
   },
   {
    "tur": "hadis",
-   "metin": "Allah'ım! Senin izninle sabaha erdik, senin izninle akşama ereriz. Senin izninle yaşar, senin izninle ölürüz. Dönüş ancak sanadır.",
+   "metin": "Allah'ım! Senin izninle sabaha erdik, senin izninle akşama ereriz. Senin izninle yaşar, senin izninle ölürüz. Diriliş ancak sanadır.",
    "kaynak": "Tirmizî, Daavât; Ebû Dâvûd",
    "vakit": "sabah",
    "konu": "Sabah Zikri",
@@ -1158,7 +1158,7 @@
    "konu": "Rabbi Yessir Duası"
   },
   {
-   "metin": "Allah'ım! Bugünü dünden, yarını bugünden hayırlı eyle. Şer bildiğine uzak, hayırlı bildiğine yakın eyle.",
+   "metin": "Allah'ım! Bugünü dünden, yarını bugünden hayırlı eyle. Şer bildiğin şeylerden uzak, hayır bildiğin şeylere yakın eyle.",
    "tur": "ozgun",
    "vakit": "sabah",
    "konu": "Bugünü Dünden Hayırlı Eyle",
@@ -1712,13 +1712,13 @@
   },
   {
    "tur": "hadis",
-   "metin": "Allah'ım! Güvencem olan dinimi düzelt; geçim kaynağım olan dünyamı düzelt; son durağım olan ahiretimi düzelt. Hayatımı her hayrı artırma, ölümümü her kötülükten kurtuluş vesilesi kıl.",
+   "metin": "Allah'ım! Güvencem olan dinimi düzelt; geçim kaynağım olan dünyamı düzelt; son durağım olan ahiretimi düzelt. Hayatımı her hayırda bir artış, ölümümü her kötülükten kurtuluş vesilesi kıl.",
    "kaynak": "Müslim, Zikir, 2720",
    "konu": "Din, Dünya ve Ahiret İçin Dua"
   },
   {
    "tur": "hadis",
-   "metin": "Allah'ım! Beni doğru yola ilet ve beni doğru kıl.",
+   "metin": "Allah'ım! Beni doğru yola ilet ve beni isabetli kıl.",
    "kaynak": "Müslim, Zikir, 78",
    "konu": "Doğru Yol Duası"
   },
@@ -1854,7 +1854,7 @@
    "tur": "ozgun"
   },
   {
-   "metin": "Rabbim; bu günün bereketini haftamızın tamamına yay; günahlarımızdan arınmış, gönlü ferah kullarından eyle.",
+   "metin": "Rabbim; bu günün bereketini haftamızın tamamına yay; bizi günahlarımızdan arınmış, gönlü ferah kullarından eyle.",
    "tur": "ozgun"
   },
   {
@@ -1899,7 +1899,7 @@
   "mirac": {
    "baslik": "Miraç Kandili",
    "tur": "ozgun",
-   "metin": "Miraç Kandiliniz mübarek olsun. Rabbim bu gecenin hürmetine namazlarımızı miracımız, dualarımızı kabul, kalplerimizi nurla dolu eylesin. Bunu okuyanın da gönlünü yükseltsin."
+   "metin": "Miraç Kandiliniz mübarek olsun. Rabbim bu gecenin hürmetine namazlarımızı kabul etsin, kalplerimizi nurla doldursun. Bunu okuyanın da gönlünü yüceltsin."
   },
   "berat": {
    "baslik": "Berat Kandili",

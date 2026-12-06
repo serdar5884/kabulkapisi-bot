@@ -129,14 +129,14 @@ DUALAR = {
               "Rabbim {k_y} gözünü aydınlatacak sağlıklı bir evlat versin inşallah 🤲",
               "Âmin. Rabbim kucağını hayırlı bir evlatla doldursun 🤲"],
     "huzur": [
-              "Rabbim {k_y} kalbine sükûnet, gönlüne genişlik versin 🤲", "Âmin. Allah sıkıntıyı kolaylığa çevirsin, {k_y} huzur versin 🤲", "Rabbim yüreğindeki ağırlığı hafifletsin, günlerini ferahlıkla doldursun 🤲",
+              "Rabbim {k_n} kalbine sükûnet, gönlüne genişlik versin 🤲", "Âmin. Allah sıkıntıyı kolaylığa çevirsin, {k_y} huzur versin 🤲", "Rabbim yüreğindeki ağırlığı hafifletsin, günlerini ferahlıkla doldursun 🤲",
               "Âmin, Rabbim {k_y} gönül ferahlığı versin, bütün dertlerini kolaylaştırsın 🤲",
               "Rabbim {k_n} kalbindeki yükü kaldırsın, yerine huzur ve sevinç koysun 🤲",
               "Âmin. Rabbim {k_y} öyle bir ferahlık versin ki bu günleri şükürle ansın 🤲"],
     "hidayet": [
               "Rabbim {k_y} doğru yolda sabitlesin, kalbini hayra yöneltsin 🤲", "Âmin. Allah hidayetini artırsın, {k_y} hayırlı insanlarla karşılaştırsın 🤲",
               "Âmin, Rabbim {k_y} hidayet versin, kalbini iyiliğe ve hayra yöneltsin 🤲",
-                "Rabbim {k_n} kalbini yumuşatsın, onu doğru yoldan ayırmasın inşallah 🤲",
+                "Rabbim {k_n} kalbini yumuşatsın, doğru yoldan ayırmasın inşallah 🤲",
                 "Âmin. Rabbim {k_y} hayırlı arkadaşlar ve hayırlı bir yol nasip etsin 🤲"],
     "yol": [
               "Rabbim yolunu açık, yol arkadaşını hayırlı etsin, selametle ulaştırsın 🤲", "Âmin. Allah {k_y} sağ salim kavuştursun, her kötülükten korusun 🤲",
@@ -162,7 +162,20 @@ ATLA = ["beddua", "lanet", "kahrolsun", "geberesi", "ölsün", "belasını", "ht
         "bonus kazan", "para kazan", "bonus", "bahis", "kripto"]
 REKLAM = re.compile(r"\bdm\b|\bdm[' ]?(ye|e|den)\b|mesaj att|istek kutu|isteklere|isteğe bak|bakar ?m[ıi]s[ıi]n[ıi]z|"
                     r"profilime|profilimize|sayfama|bio|link|takipleş|takip ederseniz|gt\b|karşılıklı", re.I)
-SIKCA_AMIN = re.compile(r"^\W*(amin|âmin|amiin|amin+|ecmain|allah kabul etsin|inşallah|insallah)\W*$", re.I)
+AMIN_KELIME = re.compile(r"^[aâ]m+i+n+$|^ecma[iî]n$")
+RAZI = re.compile(r"razı olsun|razi olsun|teşekkür|tesekkur|sağ ol|sag ol|maşallah|masallah|çok güzel|harika|güzel paylaşım", re.I)
+AMIN_EMOJI = ["🤝", "🤲"]
+
+
+def amin_mi(metin):
+    """Kısa, yalnızca 'âmin' diyen yorum (Amin, Âmin 🤲, Amin ya Rabbim, Ecmain...). Dua isteği içeren yorum sayılmaz."""
+    t = metin.lower()
+    if konu_bul(metin) or re.search(r"\bdua\b|\bicin\b|\biçin\b", t):
+        return False
+    kel = re.findall(r"\w+", t)
+    if re.fullmatch(r"\W*(allah|rabbim|rabbimiz)? ?(kabul etsin|kabul eylesin)( inşallah)?\W*", t):
+        return True
+    return 1 <= len(kel) <= 4 and any(AMIN_KELIME.match(k) for k in kel)
 
 
 def konu_bul(metin):
@@ -178,17 +191,12 @@ def cevap_yaz(metin, seed=None):
     t = metin.lower()
     if any(a in t for a in ATLA) or REKLAM.search(metin):
         return None
-    if SIKCA_AMIN.match(metin.strip()):
-        if r.random() < 0.5:
-            return None   # her "âmin"e cevap vermek yapay durur
-        return r.choice(DUALAR["amin"])
+    if amin_mi(metin):
+        return r.choice(AMIN_EMOJI)   # sadece emoji: 🤝 veya 🤲
     konu = konu_bul(metin)
     istek = any(k in t for k in ["dua", "için", "icin", "inşallah", "rabbim", "allah"])
-    if not konu and not istek:
-        # dua isteği olmayan sıradan yorum: kısa teşekkür
-        if r.random() < 0.3:
-            return r.choice(["Allah razı olsun 🤍 Hangi duayı görmek istersin?",
-                             "Teşekkürler 💛 Bir sonraki duada hangi konuyu görmek istersin?"])
+    if not konu and (not istek or (RAZI.search(metin) and not re.search(r"dua (et|edin|eder)|için|icin", t))):
+        # dua isteği olmayan yorum (teşekkür, övgü...): kısa teşekkür, soru sorma
         return r.choice(["Rabbim razı olsun 💛", "Allah razı olsun, dualarda buluşalım 🤲", "Teşekkürler, Rabbim kabul etsin 🤲",
                          "Çok teşekkür ederiz, hayırlı günler 🌿", "Allah razı olsun, selam ve dua ile 🤍",
                          "Güzel sözlerin için teşekkürler, Rabbim seni de hayırla ansın 💛"])
@@ -226,16 +234,13 @@ def calistir(dry_run=False):
     uid = insta._user_id()
     sinir = datetime.now(timezone.utc) - timedelta(days=GUN)
     medya = _get(f"{uid}/media", fields="id,timestamp,comments_count", limit=25).get("data", [])
-    cevaplanan = 0
+    adaylar = []
     for m in medya:
         ts = datetime.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
         if ts < sinir or not m.get("comments_count"):
             continue
         yorumlar = _get(f"{m['id']}/comments", fields="id,text,username,timestamp,replies{username}", limit=50).get("data", [])
         for y in yorumlar:
-            if cevaplanan >= EN_FAZLA:
-                print(f"[yorum] sınır ({EN_FAZLA}) doldu, kalanlar sonraki çalışmada")
-                return cevaplanan
             if (y.get("username") or "").lower() == HESAP:
                 continue
             cevaplar = (y.get("replies") or {}).get("data", [])
@@ -246,23 +251,30 @@ def calistir(dry_run=False):
             if not cevap:
                 print(f"[yorum] atlandı: {metin[:60]!r}")
                 continue
-            print(f"[yorum] @{y.get('username')}: {metin[:70]!r}\n        -> {cevap}")
-            if not dry_run:
-                if cevaplanan:
-                    time.sleep(random.uniform(*BEKLE))   # insan hızında
-                if y.get("username") and random.Random(y["id"] + "u").random() < 0.4:
-                    cevap = f"@{y['username']} {cevap}"
-                try:
-                    r = insta.requests.post(f"{insta.API}/{y['id']}/replies", timeout=30,
-                                            data={"message": cevap, "access_token": insta.IG_TOKEN})
-                    insta._check(r, "yorum cevabı")
-                except Exception as e:
-                    print(f"[yorum] cevap verilemedi: {e}")
-                    if any(k in str(e).lower() for k in ("limit", "spam", "(#4)", "(#17)", "(#32)", "(#613)", "429")):
-                        print("[yorum] hız sınırı sezildi, tur bitiriliyor")
-                        return cevaplanan
-                    continue
-            cevaplanan += 1
+            adaylar.append((amin_mi(metin), y, metin, cevap))
+    adaylar.sort(key=lambda a: a[0])   # dua istekleri önce, yalnızca "âmin" yorumları sonra (sınırı onlar tüketmesin)
+    cevaplanan = 0
+    for amin, y, metin, cevap in adaylar:
+        if cevaplanan >= EN_FAZLA:
+            print(f"[yorum] sınır ({EN_FAZLA}) doldu, kalanlar sonraki çalışmada")
+            break
+        print(f"[yorum] @{y.get('username')}: {metin[:70]!r}\n        -> {cevap}")
+        if not dry_run:
+            if cevaplanan:
+                time.sleep(random.uniform(*BEKLE))   # insan hızında
+            if not amin and y.get("username") and random.Random(y["id"] + "u").random() < 0.4:
+                cevap = f"@{y['username']} {cevap}"
+            try:
+                r = insta.requests.post(f"{insta.API}/{y['id']}/replies", timeout=30,
+                                        data={"message": cevap, "access_token": insta.IG_TOKEN})
+                insta._check(r, "yorum cevabı")
+            except Exception as e:
+                print(f"[yorum] cevap verilemedi: {e}")
+                if any(k in str(e).lower() for k in ("limit", "spam", "(#4)", "(#17)", "(#32)", "(#613)", "429")):
+                    print("[yorum] hız sınırı sezildi, tur bitiriliyor")
+                    return cevaplanan
+                continue
+        cevaplanan += 1
     print(f"[yorum] {cevaplanan} yoruma cevap {'hazırlandı (DRY_RUN)' if dry_run else 'verildi'}")
     return cevaplanan
 
@@ -272,7 +284,7 @@ if __name__ == "__main__":
                 "Kızım YKS'ye girecek dua edin", "Ayşe için şifa duası lütfen", "Babamı geçen hafta kaybettim",
                 "Hayırlı bir kısmet için dua edin", "Çok güzel paylaşım", "Benim için dua edin çok sıkıntıdayım",
                 "Oğlum askere gidiyor", "Eşimle evlat bekliyoruz dua edin", "Kardeşim kötü arkadaşlara takıldı",
-                "Allah kabul etsin", "Mehmet için dua edin işsiz kaldı", "Merhaba Dm bakabilirmisiniz",
+                "Allah kabul etsin", "Amin 🤲", "Âmin ya Rabbim", "Amin inşallah", "Ecmain", "Allah razı olsun", "Teşekkürler çok güzel", "Annem için amin", "Mehmet için dua edin işsiz kaldı", "Merhaba Dm bakabilirmisiniz",
                 "isteklere bakar mısınız", "Dm ye bakar mısınız 🌺",
                 "Ercan kardeşime dua et, bol para lazımmış", "Anneme şifa duası", "oğlumun sınavı var"]
     for o in ornekler:

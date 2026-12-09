@@ -214,6 +214,13 @@ def yakinda_paylasildi(caption, dakika=30):
 
 def publish_reel(video_path, caption, cover_path=None, deneme=3):
     uid = _user_id()
+    fb_caption = caption
+    try:
+        import facebook
+        if facebook.enabled():
+            caption = facebook.ig_aciklama(caption)
+    except Exception as e:
+        print("[insta] facebook satırı eklenemedi:", e)
     for i in range(deneme):   # Instagram bazen geçici "ProcessingFailedError" veriyor: yeniden dene
         try:
             cid = reel_container(video_path, caption, cover_path)
@@ -241,7 +248,7 @@ def publish_reel(video_path, caption, cover_path=None, deneme=3):
     print(f"[insta] ✅ Reels paylaşıldı (medya id: {mid})")
     try:
         import facebook
-        facebook.paylas(video_path, caption)
+        facebook.paylas(video_path, fb_caption)
     except Exception as e:
         print("[facebook] atlandı:", e)
     return mid

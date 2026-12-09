@@ -65,16 +65,28 @@ def publish_reel(video_path, caption):
 IG_SATIR = "📲 Instagram'da da takip et: instagram.com/kabulkapisi"
 
 
+FB_SATIR = "📘 Facebook'ta da bizi bul: Kabul Kapısı sayfası"
+
+
+def ig_aciklama(caption):
+    """Instagram açıklamasına, etiketlerden hemen önce Facebook sayfasının adını ekler."""
+    return satir_ekle(caption, FB_SATIR)
+
+
 def fb_aciklama(caption):
     """Instagram açıklamasına, etiketlerden hemen önce Instagram bağlantısı ekler."""
+    return satir_ekle(caption, IG_SATIR)
+
+
+def satir_ekle(caption, ek):
     satirlar = caption.rstrip().split("\n")
     i = len(satirlar)
     while i > 0 and satirlar[i - 1].strip().startswith("#"):
         i -= 1
     if i == len(satirlar):
-        return caption.rstrip() + "\n\n" + IG_SATIR
+        return caption.rstrip() + "\n\n" + ek
     ust = "\n".join(satirlar[:i]).rstrip()
-    return ust + "\n\n" + IG_SATIR + "\n\n" + "\n".join(satirlar[i:])
+    return ust + "\n\n" + ek + "\n\n" + "\n".join(satirlar[i:])
 
 
 def paylas(video_path, caption):

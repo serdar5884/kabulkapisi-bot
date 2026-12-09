@@ -65,7 +65,7 @@ def publish_reel(video_path, caption):
 IG_SATIR = "📲 Instagram'da da takip et: instagram.com/kabulkapisi"
 
 
-FB_SATIR = "📘 Facebook'ta da bizi bul: Kabul Kapısı sayfası"
+FB_SATIR = "📘 Facebook'ta da bizi bul: facebook.com/kabulkapisi"
 
 
 def ig_aciklama(caption):

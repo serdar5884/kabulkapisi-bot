@@ -1,2 +1,5 @@
-kapsayici: 200 {"id":"18112290809126578"}
-video_url OK 18112290809126578
+Traceback (most recent call last):
+  File "/home/runner/work/kabulkapisi-bot/kabulkapisi-bot/iki_gece/teshis.py", line 4, in <module>
+    facebook.kontrol()
+    ^^^^^^^^^^^^^^^^
+AttributeError: module 'facebook' has no attribute 'kontrol'

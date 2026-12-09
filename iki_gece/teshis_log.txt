@@ -1,5 +1,3 @@
-v_a kapaksiz HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-[insta] video yüklendi (1499 KB), işleniyor...
-v_b kapaksiz OK 18112290431126578
-v_c kapaksiz HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
-v_c kapak HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+t59 HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processi
+t65 HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processi
+t72 HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processi

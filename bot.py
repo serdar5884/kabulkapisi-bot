@@ -264,7 +264,9 @@ def bilgi(gun):
 
 
 LISTE_BASLANGIC = date(2026, 11, 25)
-LISTE_GUNLER = {int(x) for x in os.getenv("LISTE_GUNLER", "0,2,4").split(",") if x.strip()}   # Pzt, Çar, Cum
+LISTE_GUNLER_ESKI = {0, 2, 4}                     # 10 Aralık 2026'ya kadar: Pzt, Çar, Cum
+LISTE_DEGISIM = date(2026, 12, 10)                 # bu günden itibaren haftada 5 gün
+LISTE_GUNLER = {int(x) for x in os.getenv("LISTE_GUNLER", "0,1,2,3,4").split(",") if x.strip()}   # Pzt–Cum
 
 
 def dua_reel_sabit_video(gorsel, out, gun, parca=3, sure=4.0):
@@ -284,14 +286,18 @@ def dua_reel_sabit_video(gorsel, out, gun, parca=3, sure=4.0):
     return out
 
 
+def _gunler(gun):
+    return LISTE_GUNLER_ESKI if gun < LISTE_DEGISIM else LISTE_GUNLER
+
+
 def liste_gunu(gun):
-    return gun.weekday() in LISTE_GUNLER and gun >= LISTE_BASLANGIC
+    return gun.weekday() in _gunler(gun) and gun >= LISTE_BASLANGIC
 
 
 def liste_sirasi(gun):
-    """Başlangıçtan bu güne kadar kaçıncı liste günü (sıra her liste gününde bir ilerler)."""
+    """Başlangıçtan bu güne kadar kaçıncı liste günü (sıra her liste gününde bir ilerler; plan değişince sıra kopmaz)."""
     return sum(1 for i in range((gun - LISTE_BASLANGIC).days)
-               if (LISTE_BASLANGIC + timedelta(days=i)).weekday() in LISTE_GUNLER)
+               if (LISTE_BASLANGIC + timedelta(days=i)).weekday() in _gunler(LISTE_BASLANGIC + timedelta(days=i)))
 
 
 def liste_gonderi(gun, secim=None):

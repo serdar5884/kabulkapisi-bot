@@ -1,2 +1,101 @@
-Facebook sayfası: {'name': 'Kabul Kapısı', 'id': '1455497244317365'}
-Facebook token geçerli: True | bitiş: süresiz | izinler: ['pages_show_list', 'ads_management', 'ads_read', 'business_management', 'instagram_basic', 'instagram_manage_comments', 'instagram_manage_insights', 'instagram_content_publish', 'instagram_manage_messages', 'pages_read_engagement', 'pages_manage_posts', 'instagram_manage_events', 'public_profile']
+toplam 100
+      0 | 2026-12-09T18:03 | kayit None | paylas None | begeni None | yorum None | 🤲 Hasta Ziyaretinde Okunan Dua
+      0 | 2026-12-09T14:01 | kayit None | paylas None | begeni None | yorum None | 🌙 Peygamberimiz (s.a.v.) yatmadan önce neler yapardı? Bu gec
+      0 | 2026-12-09T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Hz. Yusuf'un Duası
+      0 | 2026-12-09T07:40 | kayit None | paylas None | begeni None | yorum None | ✨ Yarın akşam iki mübarek gece buluşuyor
+      0 | 2026-12-09T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-12-08T18:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Şeytandan Korunma Duası
+      0 | 2026-12-08T10:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Tövbe Duası
+      0 | 2026-12-08T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Evlat İçin Dua
+      0 | 2026-12-07T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Sıkıntılı Kalpler İçin Dua
+      0 | 2026-12-06T18:01 | kayit None | paylas None | begeni None | yorum None | 🤲 İlim Duası
+      0 | 2026-12-06T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Eş ve Evlat Duası
+      0 | 2026-12-06T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Beni Nefsime Bırakma Duası
+      0 | 2026-12-06T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Yolcu Duası
+      0 | 2026-12-04T18:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Anne Baba İçin Bağışlanma Duası
+      0 | 2026-12-04T14:03 | kayit None | paylas None | begeni None | yorum None | 🤲 Kur'an'daki "Rabbenâ" dualarından 6'sı, Diyanet mealiyle. 
+      0 | 2026-12-04T10:03 | kayit None | paylas None | begeni None | yorum None | 🤲 Yâ Hayyu Yâ Kayyûm Duası
+      0 | 2026-12-03T18:03 | kayit None | paylas None | begeni None | yorum None | 🤲 Güzel Ahlak Duası
+      0 | 2026-12-03T10:04 | kayit None | paylas None | begeni None | yorum None | 🤲 Hz. Süleyman'ın Şükür Duası
+      0 | 2026-12-02T18:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Bağışlanma Duası
+      0 | 2026-12-02T14:14 | kayit None | paylas None | begeni None | yorum None | 📖 Peygamberler darda kaldıklarında Allah'a nasıl dua ettiler
+      0 | 2026-12-02T10:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Nimetin Korunması İçin Dua
+      0 | 2026-12-02T04:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Borçlu İçin Dua
+      0 | 2026-12-01T18:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Şükür ve İbadet Duası
+      0 | 2026-12-01T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Sabır Duası
+      0 | 2026-12-01T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-30T18:03 | kayit None | paylas None | begeni None | yorum None | 🤲 Kabul Duası
+      0 | 2026-11-30T14:03 | kayit None | paylas None | begeni None | yorum None | ⚠️ Peygamberimiz (s.a.v.) "Helak edici yedi şeyden kaçının" 
+      0 | 2026-11-30T10:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Merhamet ve Rızık Duası
+      0 | 2026-11-30T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Evlat İçin Dua
+      0 | 2026-11-29T18:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Bağışlanma Duası
+      0 | 2026-11-29T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-29T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Günahların Örtülmesi İçin Dua
+      0 | 2026-11-29T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Sıkıntılı Kalpler İçin Dua
+      0 | 2026-11-28T18:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Nur Duası
+      0 | 2026-11-28T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Hz. Musa'nın Rızık Duası
+      0 | 2026-11-28T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Kalbin Sebatı İçin Dua
+      0 | 2026-11-28T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-27T18:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Yardım Duası
+      0 | 2026-11-27T14:01 | kayit None | paylas None | begeni None | yorum None | 🕌 Haftanın bayramı Cuma. Peygamberimiz (s.a.v.) bu günü nası
+      0 | 2026-11-27T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Hz. Âdem'in Tövbe Duası
+      0 | 2026-11-27T07:41 | kayit None | paylas None | begeni None | yorum None | 🇹🇷🇵🇸 Hayırlı Cumalar 🤲
+      0 | 2026-11-27T04:01 | kayit None | paylas None | begeni None | yorum None | 🕌 Hayırlı Cumalar
+      0 | 2026-11-26T18:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Merhamet Duası
+      0 | 2026-11-26T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-26T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Faydalı İlim Duası
+      0 | 2026-11-26T04:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Borçlu ve İşsiz İçin Dua
+      0 | 2026-11-25T18:06 | kayit None | paylas None | begeni None | yorum None | 🤲 Rahmet Duası
+      0 | 2026-11-25T14:02 | kayit None | paylas None | begeni None | yorum None | ⚠️ Peygamber Efendimiz (s.a.v.) hangi davranışlara lanet ett
+      0 | 2026-11-25T10:55 | kayit None | paylas None | begeni None | yorum None | 🤲 Borçlu İçin Dua
+      0 | 2026-11-25T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Kur'an'dan Bir Dua
+      0 | 2026-11-25T04:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Sıkıntılı Kalpler İçin Dua
+      0 | 2026-11-24T18:15 | kayit None | paylas None | begeni None | yorum None | 🤲 Peygamberimizin Duası
+      0 | 2026-11-24T14:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-24T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Nazar Duası
+      0 | 2026-11-24T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-23T19:31 | kayit None | paylas None | begeni None | yorum None | 🌙 Günün duaları bir arada
+      0 | 2026-11-23T14:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Hasta İçin Şifa Duası
+      0 | 2026-11-23T10:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Kur'an'dan Bir Dua
+      0 | 2026-11-23T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Sabah Duası
+      0 | 2026-11-22T19:12 | kayit None | paylas None | begeni None | yorum None | 🤲 Kur'an'dan Bir Dua
+      0 | 2026-11-22T14:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Hastalar İçin 5 Şifa Duası
+      0 | 2026-11-22T10:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Peygamberimizin Duası
+      0 | 2026-11-22T04:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Evlat İçin Dua
+      0 | 2026-11-21T19:32 | kayit None | paylas None | begeni None | yorum None | 🌙 Günün duaları bir arada
+      0 | 2026-11-21T18:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Akşam Duası
+      0 | 2026-11-21T14:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Aile İçin Dua
+      0 | 2026-11-21T10:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Sıkıntılı Kalpler İçin Dua
+      0 | 2026-11-21T04:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Sabah Duası
+      0 | 2026-11-20T20:04 | kayit None | paylas None | begeni None | yorum None | 🌙 Hayırlı akşamlar, sıkıntılı kalpler için bir dua
+      0 | 2026-11-20T19:32 | kayit None | paylas None | begeni None | yorum None | 🌙 Bugünün duaları bir arada · 20 Kasım 2026
+      0 | 2026-11-20T14:18 | kayit None | paylas None | begeni None | yorum None | 🤲 Hasta İçin Şifa Duası
+      0 | 2026-11-20T13:45 | kayit None | paylas None | begeni None | yorum None | 🤲 Borçlu İçin Dua
+      0 | 2026-11-20T11:22 | kayit None | paylas None | begeni None | yorum None | 🤲 Duaların geri çevrilmediği anlar var. Peygamberimiz (s.a.v
+      0 | 2026-11-20T10:01 | kayit None | paylas None | begeni None | yorum None | 📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes içi
+      0 | 2026-11-20T04:02 | kayit None | paylas None | begeni None | yorum None | 🕌 Hayırlı Cumalar
+      0 | 2026-11-19T20:00 | kayit None | paylas None | begeni None | yorum None | 🌙 Bugünün duaları bir arada · 19 Kasım 2026
+      0 | 2026-11-19T19:32 | kayit None | paylas None | begeni None | yorum None | 🌙 Bugünün duaları bir arada · 19 Kasım 2026
+      0 | 2026-11-19T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Bu satırları okuyan sana bir dua var
+      0 | 2026-11-19T10:01 | kayit None | paylas None | begeni None | yorum None | 📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes içi
+      0 | 2026-11-19T04:01 | kayit None | paylas None | begeni None | yorum None | 🌅 Hayırlı sabahlar, bu satırları okuyan sana bir dua var
+      0 | 2026-11-18T19:32 | kayit None | paylas None | begeni None | yorum None | 🌙 Bugünün duaları bir arada · 18 Kasım 2026
+      0 | 2026-11-18T18:02 | kayit None | paylas None | begeni None | yorum None | 🌙 Hayırlı akşamlar, Peygamber Efendimizin dualarından biri s
+      0 | 2026-11-18T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Bu satırları okuyan sana bir dua var
+      0 | 2026-11-18T10:01 | kayit None | paylas None | begeni None | yorum None | 📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes içi
+      0 | 2026-11-18T04:01 | kayit None | paylas None | begeni None | yorum None | 🌅 Hayırlı sabahlar, bu satırları okuyan sana bir dua var
+      0 | 2026-11-17T18:02 | kayit None | paylas None | begeni None | yorum None | 🌙 Hayırlı akşamlar, bu satırları okuyan sana bir dua var
+      0 | 2026-11-17T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Bu satırları okuyan sana bir dua var
+      0 | 2026-11-17T10:01 | kayit None | paylas None | begeni None | yorum None | 📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes içi
+      0 | 2026-11-17T04:01 | kayit None | paylas None | begeni None | yorum None | 🌅 Hayırlı sabahlar, bu satırları okuyan sana bir dua var
+      0 | 2026-11-16T18:02 | kayit None | paylas None | begeni None | yorum None | 🌙 Hayırlı akşamlar, Peygamber Efendimizin dualarından biri s
+      0 | 2026-11-16T14:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Bu satırları okuyan sana bir dua var
+      0 | 2026-11-16T10:01 | kayit None | paylas None | begeni None | yorum None | 📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes içi
+      0 | 2026-11-16T04:02 | kayit None | paylas None | begeni None | yorum None | 🌅 Hayırlı sabahlar, bu satırları okuyan sana bir dua var
+      0 | 2026-11-15T18:02 | kayit None | paylas None | begeni None | yorum None | 🌙 Hayırlı akşamlar, Peygamber Efendimizin dualarından biri s
+      0 | 2026-11-15T14:02 | kayit None | paylas None | begeni None | yorum None | 🤲 Borçlular İçin 5 Dua
+      0 | 2026-11-15T10:01 | kayit None | paylas None | begeni None | yorum None | 📖 Kur'an-ı Kerim'den bir dua, bu satırları okuyan herkes içi
+      0 | 2026-11-15T04:01 | kayit None | paylas None | begeni None | yorum None | 🌅 Hayırlı sabahlar, bu satırları okuyan sana bir dua var
+      0 | 2026-11-14T19:32 | kayit None | paylas None | begeni None | yorum None | 🌙 Bugünün duaları bir arada · 14 Kasım 2026
+      0 | 2026-11-14T18:01 | kayit None | paylas None | begeni None | yorum None | 🌙 Hayırlı akşamlar, Peygamber Efendimizin dualarından biri s
+      0 | 2026-11-14T14:01 | kayit None | paylas None | begeni None | yorum None | 🤲 Bu satırları okuyan sana bir dua var

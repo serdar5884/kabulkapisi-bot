@@ -9,6 +9,7 @@ from datetime import datetime
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter
 
 import brand
+from brand import imza as brand_imza
 from brand import (AYLAR, GOLD, GOLD_HI, HANDLE, W, H, _center, _ornament, _tokens, _wrap_tokens, font, brand_sigdir)
 
 VW, VH = 1080, 1920
@@ -97,7 +98,7 @@ def katmanlar(metin, zemin, kaynak=None, date=None):
     bpar = (par_k, par_g)
 
     alt = _katman()
-    _center(ImageDraw.Draw(alt, "RGBA"), alt_y, HANDLE, font("semibold", 30), GOLD_HI)   # tarih yok
+    brand_imza(ImageDraw.Draw(alt, "RGBA"), alt_y, font("semibold", 30), GOLD_HI)   # tarih yok
     return bg, pan, sus, satirlar, kay, but, alt, par, bpar
 
 

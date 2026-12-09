@@ -320,7 +320,7 @@ def kart(path, metin, baslik, tema="kandil", kaynak=None):
         y += lh
     if kaynak:
         _orta(d, y + 16, "— " + kaynak, _f("CrimsonPro-600.ttf", 34), t["vurgu"])
-    _orta(d, H - 110, "@kabulkapisi", _f("CrimsonPro-600.ttf", 40), ALTIN2 if tema != "bayram" else KREM)
+    __import__("brand").imza(d, H - 110, _f("CrimsonPro-600.ttf", 40), ALTIN2 if tema != "bayram" else KREM)
     img.convert("RGB").save(path, "JPEG", quality=95)
     return path
 
@@ -448,7 +448,7 @@ def foto_kart(path, metin, baslik, anahtar, kaynak=None):
     y0 = ust_sinir + max(0, (alt_sinir - ust_sinir - kullan) / 2)
     ciz(img, int(y0), True)
     d = ImageDraw.Draw(img)
-    _orta(d, H - 100, "@kabulkapisi", _f("CrimsonPro-600.ttf", 40), (120, 80, 20) if acik else ALTIN2)
+    __import__("brand").imza(d, H - 100, _f("CrimsonPro-600.ttf", 40), (120, 80, 20) if acik else ALTIN2)
     img.convert("RGB").save(path, "JPEG", quality=95)
     return path
 
@@ -498,6 +498,6 @@ def cift_kart(path, ust, bolumler, tema="kandil"):
         if i < len(bolumler) - 1:
             _ayrac(d, y, t["vurgu"])
             y += 58
-    _orta(d, H - 100, "@kabulkapisi", _f("CrimsonPro-600.ttf", 40), t["vurgu"] if tema == "acik" else ALTIN2)
+    __import__("brand").imza(d, H - 100, _f("CrimsonPro-600.ttf", 40), t["vurgu"] if tema == "acik" else ALTIN2)
     img.convert("RGB").save(path, "JPEG", quality=95)
     return path

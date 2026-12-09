@@ -138,7 +138,7 @@ def kart(path, metin, baslik=("Hayırlı", "Cumalar"), amin="Âmin"):
     d.text(((W - (r - l)) / 2 - l, by + (120 - (b - t)) / 2 - t), amin, font=_f("GreatVibes.ttf", 96), fill=BEYAZ)
     d.line([(110, by + 60), (bx - 30, by + 60)], fill=YESIL, width=3)
     d.line([(bx + aw + 30, by + 60), (W - 110, by + 60)], fill=YESIL, width=3)
-    _orta(d, H - 120, "@kabulkapisi", _f("CrimsonPro-600.ttf", 38), YESIL)
+    __import__("brand").imza(d, H - 120, _f("CrimsonPro-600.ttf", 38), YESIL)
     img.convert("RGB").save(path, "JPEG", quality=95)
     return path
 

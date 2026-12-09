@@ -71,6 +71,35 @@ def _center(d, y, text, f, fill):
     d.text(((W - w) / 2, y), text, font=f, fill=fill)
 
 
+
+def imza(d, y, f, renk, metin=None):
+    """Ortalanmış hesap imzası: Instagram + Facebook simgesi ve @kabulkapisi (iki platformda aynı ad)."""
+    metin = metin or HANDLE
+    l, t, r, b = d.textbbox((0, 0), metin, font=f)
+    th = b - t
+    s = int(th * 1.25)                      # simge boyu
+    ara = int(s * 0.35)
+    tw = d.textlength(metin, font=f)
+    top = s * 2 + ara + ara * 1.6 + tw
+    x = (W - top) / 2
+    cy = y + t + th / 2
+    sy = cy - s / 2
+    lw = max(2, s // 11)
+    # Instagram: yuvarlak köşeli kare + daire + nokta
+    d.rounded_rectangle([x, sy, x + s, sy + s], radius=s * 0.3, outline=renk, width=lw)
+    r1 = s * 0.23
+    d.ellipse([x + s / 2 - r1, cy - r1, x + s / 2 + r1, cy + r1], outline=renk, width=lw)
+    r2 = max(1.5, s * 0.06)
+    d.ellipse([x + s * 0.76 - r2, sy + s * 0.24 - r2, x + s * 0.76 + r2, sy + s * 0.24 + r2], fill=renk)
+    # Facebook: dolu daire + "f"
+    fx = x + s + ara
+    d.ellipse([fx, sy, fx + s, sy + s], fill=renk)
+    ff = ImageFont.truetype(os.path.join(os.path.dirname(os.path.abspath(__file__)), "fonts", "Montserrat-800.ttf"), int(s * 0.95))
+    rr = renk[:3] if isinstance(renk, tuple) else (220, 180, 90)
+    acik = 0.299 * rr[0] + 0.587 * rr[1] + 0.114 * rr[2] > 140
+    d.text((fx + s * 0.56, cy + s * 0.08), "f", font=ff, fill=(22, 30, 44) if acik else (250, 246, 236), anchor="mm")
+    d.text((fx + s + ara * 1.6, y), metin, font=f, fill=renk)
+
 def _frame(img):
     d = ImageDraw.Draw(img, "RGBA")
     # hafif alt gölge degrade
@@ -470,7 +499,7 @@ def make_photo_card(path, metin, zemin, baslik="Günün Duası", kaynak=None, da
     img.alpha_composite(dug)
     img.alpha_composite(cag)
     d = ImageDraw.Draw(img, "RGBA")
-    _center(d, alt_y, HANDLE, font("semibold", 30), GOLD_HI)   # tarih yazılmaz: gönderi eskimiş görünmesin
+    imza(d, alt_y, font("semibold", 30), GOLD_HI)   # tarih yazılmaz: gönderi eskimiş görünmesin
 
     img.convert("RGB").save(path, "JPEG", quality=93)
     return path
@@ -516,7 +545,7 @@ def make_cover(path, baslik, alt, zemin, buton="KAYDIR", ok=True, box=None):
         ax, ay = bx + bw - 80, by + bh // 2
         d.line([(ax, ay), (ax + 34, ay)], fill=(22, 30, 44), width=5)
         d.polygon([(ax + 44, ay), (ax + 28, ay - 12), (ax + 28, ay + 12)], fill=(22, 30, 44))
-    _center(d, box[3] - 48, HANDLE, font("semibold", 29), GOLD_HI)
+    imza(d, box[3] - 48, font("semibold", 29), GOLD_HI)
     img.convert("RGB").save(path, "JPEG", quality=93)
     return path
 

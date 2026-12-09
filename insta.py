@@ -239,6 +239,11 @@ def publish_reel(video_path, caption, cover_path=None, deneme=3):
                 raise
             print(f"[insta] yayınlama hatası ({e}); bir kez daha denenecek")
     print(f"[insta] ✅ Reels paylaşıldı (medya id: {mid})")
+    try:
+        import facebook
+        facebook.paylas(video_path, caption)
+    except Exception as e:
+        print("[facebook] atlandı:", e)
     return mid
 
 

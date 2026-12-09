@@ -370,6 +370,11 @@ def gunun_ozeti():
 def kontrol():
     """Paylaşım yapmadan anahtarları dener."""
     hata = False
+    try:
+        import facebook
+        facebook.kontrol()
+    except Exception as e:
+        print("Facebook kontrol hatası:", e)
     for ad, val in (("IG_ACCESS_TOKEN", insta.IG_TOKEN), ("IMGBB_API_KEY", insta.IMGBB_KEY), ("GH_PAT", insta.GH_PAT)):
         print(f"{ad}: {'VAR' if val else 'EKSİK'}")
         hata |= not val

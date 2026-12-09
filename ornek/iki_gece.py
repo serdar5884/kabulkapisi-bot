@@ -240,12 +240,12 @@ def seslendir():
         sc["bas"], bas_v = t, []
         for vi, (alt, ses) in enumerate(sc["vur"]):
             yol = os.path.join(SESDIR, f"{si:02d}_{vi}.mp3")
-            asyncio.run(edge_tts.Communicate(ses, VOICE, rate="-6%").save(yol))
+            asyncio.run(edge_tts.Communicate(ses, VOICE, rate="+12%", pitch="-8Hz").save(yol))
             sure = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", yol]))
             bas_v.append(t - sc["bas"]); parcalar.append((t, yol))
-            t += sure + 0.55
+            t += sure + 0.3
         sc["vbas"] = bas_v
-        t += 0.35
+        t += 0.2
         sc["son"] = t
     return t, parcalar
 
@@ -313,7 +313,7 @@ if __name__ == "__main__":
     girdi, filt = [], []
     for i, (t, yol) in enumerate(parcalar):
         girdi += ["-i", yol]
-        filt.append(f"[{i + 2}:a]adelay={int(t * 1000)}|{int(t * 1000)},volume=1.6[v{i}]")
+        filt.append(f"[{i + 2}:a]adelay={int(t * 1000)}|{int(t * 1000)},volume=1.4,aecho=0.8:0.5:60|110:0.18|0.10,lowpass=f=9000[v{i}]")
     k = len(parcalar)
     filt.append("".join(f"[v{i}]" for i in range(k)) + f"amix=inputs={k}:normalize=0[ses]")
     filt.append(f"[1:a]afade=t=in:d=1,afade=t=out:st={SURE - 2.5}:d=2.5,volume=0.22[muz]")

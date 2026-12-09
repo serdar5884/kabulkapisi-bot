@@ -1,5 +1,2 @@
-Traceback (most recent call last):
-  File "/home/runner/work/kabulkapisi-bot/kabulkapisi-bot/iki_gece/teshis.py", line 4, in <module>
-    facebook.kontrol()
-    ^^^^^^^^^^^^^^^^
-AttributeError: module 'facebook' has no attribute 'kontrol'
+Facebook sayfası: {'name': 'Kabul Kapısı', 'id': '1455497244317365'}
+Facebook token geçerli: True | bitiş: süresiz | izinler: ['pages_show_list', 'ads_management', 'ads_read', 'business_management', 'instagram_basic', 'instagram_manage_comments', 'instagram_manage_insights', 'instagram_content_publish', 'instagram_manage_messages', 'pages_read_engagement', 'pages_manage_posts', 'instagram_manage_events', 'public_profile']

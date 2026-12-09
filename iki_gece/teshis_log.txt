@@ -1,3 +1,2 @@
-t59 HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processi
-t65 HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processi
-t72 HATA video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processi
+kapsayici: 200 {"id":"18112290809126578"}
+video_url OK 18112290809126578

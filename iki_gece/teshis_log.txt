@@ -1,0 +1,20 @@
+IG_ACCESS_TOKEN: VAR
+IMGBB_API_KEY: VAR
+GH_PAT: VAR
+Token türü: EAA (Unified/Facebook) -> IG_USER_ID: 17841433797331311
+me: {}
+me/accounts: {"data":[]}
+Instagram hesabı: kabulkapisi 
+imgbb yükleme: https://i.ibb.co/r22wh2hc/7249796e0d9d.png
+KONTROL BAŞARILI
+Traceback (most recent call last):
+  File "/home/runner/work/kabulkapisi-bot/kabulkapisi-bot/iki_gece/teshis.py", line 11, in <module>
+    cid = insta.reel_container("iki_gece/sabit_reels.mp4", "test", "iki_gece/sabit_kart.jpg")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/kabulkapisi-bot/kabulkapisi-bot/insta.py", line 193, in reel_container
+    _check(r, "video yükleme")
+  File "/home/runner/work/kabulkapisi-bot/kabulkapisi-bot/insta.py", line 50, in _check
+    raise RuntimeError(f"{what} başarısız: {r.status_code} {j.get('error', r.text[:300])}")
+RuntimeError: video yükleme başarısız: 400 {"debug_info":{"retriable":false,"type":"ProcessingFailedError","message":"Request processing failed"}}
+son 90 dk icinde bu aciklamayla paylasim: None
+reels kapsayicisi deneniyor (yayinlanmayacak)...

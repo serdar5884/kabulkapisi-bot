@@ -2,7 +2,7 @@ name: Ornek video paylas (tek sefer)
 on:
   push:
     branches: [ornek-video]
-    paths: [iki_gece/paylas.py]
+    paths: [regaip/paylas.py]
 permissions:
   contents: write
 jobs:
@@ -20,7 +20,9 @@ jobs:
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
           IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
           GH_PAT: ${{ secrets.GH_PAT }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
         run: |
-          python iki_gece/paylas.py 2>&1 | sed -E 's/(access_token=)[^& ]+/\1***/g' > iki_gece/paylas_log.txt || true
+          python regaip/paylas.py 2>&1 | sed -E 's/(access_token=)[^& ]+/\1***/g' > regaip/paylas_log.txt || true
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add iki_gece/paylas_log.txt; git commit -m "paylas log [skip ci]"; git push
+          git add regaip/paylas_log.txt; git commit -m "paylas log [skip ci]"; git push

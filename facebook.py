@@ -62,8 +62,36 @@ def publish_reel(video_path, caption):
     return vid
 
 
+IG_SATIR = "📲 Instagram'da da takip et: instagram.com/kabulkapisi"
+
+
+FB_SATIR = "📘 Facebook'ta da bizi bul: facebook.com/kabulkapisi"
+
+
+def ig_aciklama(caption):
+    """Instagram açıklamasına, etiketlerden hemen önce Facebook sayfasının adını ekler."""
+    return satir_ekle(caption, FB_SATIR)
+
+
+def fb_aciklama(caption):
+    """Instagram açıklamasına, etiketlerden hemen önce Instagram bağlantısı ekler."""
+    return satir_ekle(caption, IG_SATIR)
+
+
+def satir_ekle(caption, ek):
+    satirlar = caption.rstrip().split("\n")
+    i = len(satirlar)
+    while i > 0 and satirlar[i - 1].strip().startswith("#"):
+        i -= 1
+    if i == len(satirlar):
+        return caption.rstrip() + "\n\n" + ek
+    ust = "\n".join(satirlar[:i]).rstrip()
+    return ust + "\n\n" + ek + "\n\n" + "\n".join(satirlar[i:])
+
+
 def paylas(video_path, caption):
     """Instagram'dan sonra çağrılır; hiçbir durumda hata fırlatmaz."""
+    caption = fb_aciklama(caption)
     if not enabled():
         return None
     if VAKITLER and _vakit() not in VAKITLER:

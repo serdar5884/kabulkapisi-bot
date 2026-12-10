@@ -1,7 +1,7 @@
 [
  {
   "ust": "Hadislerde geçen",
-  "baslik": "Peygamberimizin lanet ettiği 8 davranış",
+  "baslik": "Peygamberimizin lanet ettiği 7 davranış",
   "kapak": "Peygamberimizin lanet ettiği davranışlar",
   "soru": "Hangileri?",
   "acilis": "⚠️ Peygamber Efendimiz (s.a.v.) hangi davranışlara lanet etti? Hepsi sahih hadislerden, kaynaklarıyla.",
@@ -14,36 +14,32 @@
   "dipnot": "Rabbim bizi bu davranışlardan uzak, rızasına uygun yaşayan kullarından eylesin. Âmin.",
   "maddeler": [
    [
-    "**Faiz** yiyene, yedirene, yazana ve şahitlik edene",
-    "Müslim, Müsâkât, 1598"
-   ],
-   [
-    "**Rüşvet** alana ve verene",
-    "Ebû Dâvûd, Akdiye, 3580; Tirmizî, Ahkâm, 1337"
-   ],
-   [
-    "**İçki** içene, sunana, satana, taşıyana",
-    "Ebû Dâvûd, Eşribe, 3674"
-   ],
-   [
-    "**Anne babasına** lanet edene",
-    "Müslim, Edâhî, 1978"
+    "**Faizi** alana ve verene",
+    "Riyâzü's-Sâlihîn, 1622 (Müslim, Tirmizî)"
    ],
    [
     "Kadınlara **benzemeye çalışan** erkeklere, erkeklere benzemeye çalışan kadınlara",
-    "Buhârî, Libâs, 5886"
+    "Riyâzü's-Sâlihîn, 1638 (Buhârî)"
+   ],
+   [
+    "Kadın giysisi giyen erkeğe, **erkek kıyafeti giyen** kadına",
+    "Riyâzü's-Sâlihîn, 1639 (Ebû Dâvûd)"
    ],
    [
     "**Dövme** yapana ve yaptırana",
-    "Buhârî, Libâs, 5931"
+    "Riyâzü's-Sâlihîn, 1652 (Buhârî, Müslim)"
    ],
    [
-    "Canlı bir hayvanı **nişan tahtası** yapana",
-    "Buhârî, Zebâih, 5515; Müslim, Sayd, 1958"
+    "**Peruk/ekleme saç** takana ve taktırana",
+    "Riyâzü's-Sâlihîn, 1649 (Buhârî, Müslim)"
+   ],
+   [
+    "Canlı bir hayvanı **hedef** yapana",
+    "Riyâzü's-Sâlihîn, 1608 (Müslim, Buhârî)"
    ],
    [
     "Hayvanın **yüzünü dağlayana**",
-    "Müslim, Libâs, 2117"
+    "Riyâzü's-Sâlihîn, 1615 (Müslim)"
    ]
   ]
  },
@@ -63,27 +59,27 @@
   "maddeler": [
    [
     "**Gusül** abdesti almak",
-    "Buhârî, Cum'a, 877"
+    "Riyâzü's-Sâlihîn, 1155 (Buhârî, Müslim)"
    ],
    [
     "**Temiz elbise** giyip güzel koku sürmek",
-    "Buhârî, Cum'a, 883"
+    "Riyâzü's-Sâlihîn, 1158 (Buhârî)"
    ],
    [
     "Camiye **erken** gitmek",
-    "Buhârî, Cum'a, 929"
+    "Riyâzü's-Sâlihîn, 1159 (Buhârî, Müslim)"
    ],
    [
     "Hutbeyi **sessizce** dinlemek",
-    "Buhârî, Cum'a, 934"
+    "Riyâzü's-Sâlihîn, 1158 (Buhârî)"
    ],
    [
     "Peygamberimize **çokça salavat** getirmek",
-    "Ebû Dâvûd, Salât, 1047"
+    "Riyâzü's-Sâlihîn, 1404 (Ebû Dâvûd)"
    ],
    [
     "Duanın kabul olduğu **saati** gözetmek",
-    "Buhârî, Cum'a, 935"
+    "Riyâzü's-Sâlihîn, 1160 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -103,31 +99,31 @@
   "maddeler": [
    [
     "Allah'a **şirk** koşmak",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ],
    [
     "**Sihir** yapmak",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ],
    [
     "Allah'ın haram kıldığı **cana haksız yere kıymak**",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ],
    [
     "**Faiz** yemek",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ],
    [
     "**Yetim malı** yemek",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ],
    [
     "Savaş günü **cepheden kaçmak**",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ],
    [
     "İffetli mümin kadınlara **zina iftirası** atmak",
-    "Buhârî, Vesâyâ, 2766"
+    "Riyâzü's-Sâlihîn, 1621 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -235,19 +231,19 @@
    ],
    [
     "\"Dilersen ver\" deme, **kesin bir azimle** iste",
-    "Buhârî, Daavât, 6338"
+    "Riyâzü's-Sâlihîn, 1751 (Buhârî, Müslim)"
    ],
    [
     "**Acele etme;** \"Dua ettim de kabul olmadı\" deme",
-    "Buhârî, Daavât, 6340"
+    "Riyâzü's-Sâlihîn, 1504 (Buhârî, Müslim)"
    ],
    [
     "**Helal lokma** ye; Allah ancak temiz olanı kabul eder",
-    "Müslim, Zekât, 1015"
+    "Riyâzü's-Sâlihîn, 1858 (Müslim)"
    ],
    [
     "Din kardeşine **gıyabında dua et;** melek \"Sana da aynısı\" der",
-    "Müslim, Zikir, 2732"
+    "Riyâzü's-Sâlihîn, 1500 (Müslim)"
    ]
   ]
  },
@@ -267,31 +263,31 @@
   "maddeler": [
    [
     "Yatağı **silkelemek** ve besmele çekmek",
-    "Buhârî, Daavât, 6320"
+    "Riyâzü's-Sâlihîn, 1465 (Buhârî, Müslim)"
    ],
    [
     "**Abdestli** olarak yatmak",
-    "Buhârî, Vudû, 247"
+    "Riyâzü's-Sâlihîn, 1467 (Buhârî, Müslim)"
    ],
    [
     "**Sağ yan** üzerine yatmak",
-    "Buhârî, Vudû, 247"
+    "Riyâzü's-Sâlihîn, 1467 (Buhârî, Müslim)"
    ],
    [
     "**İhlâs, Felak ve Nâs** okuyup ellere üflemek, bedeni meshetmek",
-    "Buhârî, Fezâilü'l-Kur'ân, 5017"
+    "Riyâzü's-Sâlihîn, 1466 (Buhârî)"
    ],
    [
     "**Âyetel Kürsî** okumak",
-    "Buhârî, Vekâle, 2311"
+    "Riyâzü's-Sâlihîn, 1024 (Buhârî)"
    ],
    [
     "**Bakara suresinin son iki ayetini** okumak",
-    "Buhârî, Fezâilü'l-Kur'ân, 5009"
+    "Riyâzü's-Sâlihîn, 1021 (Buhârî, Müslim)"
    ],
    [
     "**33 Sübhânallah, 33 Elhamdülillah, 34 Allâhu ekber** demek",
-    "Buhârî, Nafakât, 5361"
+    "Riyâzü's-Sâlihîn, 1464 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -311,15 +307,15 @@
   "maddeler": [
    [
     "**Mazlumun** duası",
-    "Tirmizî, Birr, 1905"
+    "Riyâzü's-Sâlihîn, 984 (Tirmizî, Ebû Dâvûd)"
    ],
    [
     "**Yolcunun** duası",
-    "Tirmizî, Birr, 1905"
+    "Riyâzü's-Sâlihîn, 984 (Tirmizî, Ebû Dâvûd)"
    ],
    [
     "**Babanın evladı için** yaptığı dua",
-    "Tirmizî, Birr, 1905"
+    "Riyâzü's-Sâlihîn, 984 (Tirmizî, Ebû Dâvûd)"
    ]
   ]
  },
@@ -543,27 +539,27 @@
   "maddeler": [
    [
     "Güçlü kimse **öfkesine sahip olandır**",
-    "Buhârî, Edeb, 76"
+    "Riyâzü's-Sâlihîn, 650 (Buhârî, Müslim)"
    ],
    [
     "Öğüt isteyen adama: **“Kızma.”**",
-    "Buhârî, Edeb, 76"
+    "Riyâzü's-Sâlihîn, 48 (Buhârî)"
    ],
    [
     "Müslüman, **dilinden ve elinden** insanların emin olduğu kimsedir",
-    "Buhârî, Îmân, 4-5"
+    "Riyâzü's-Sâlihîn, 209 (Buhârî, Müslim)"
    ],
    [
     "Münafığın alâmeti üç: **yalan söyler, sözünde durmaz, emanete hıyanet eder**",
-    "Buhârî, Îmân, 24"
+    "Riyâzü's-Sâlihîn, 692 (Buhârî, Müslim)"
    ],
    [
     "**İnsanlara merhamet etmeyene** Allah merhamet etmez",
-    "Müslim, Fedâil, 66"
+    "Riyâzü's-Sâlihîn, 225 (Müslim, Buhârî)"
    ],
    [
     "Allah’a ve âhirete iman eden **ya hayır söylesin ya da sussun**",
-    "Buhârî, Edeb, 31"
+    "Riyâzü's-Sâlihîn, 306 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -583,23 +579,23 @@
   "maddeler": [
    [
     "Resûlullah **insanların en güzel ahlaklısı** idi",
-    "Buhârî, Edeb, 112"
+    "Riyâzü's-Sâlihîn, 623 (Buhârî, Müslim)"
    ],
    [
     "“Sizin en hayırlılarınız, **ahlakı en güzel olanlarınızdır**.”",
-    "Buhârî, Menâkıb, 23"
+    "Riyâzü's-Sâlihîn, 627 (Buhârî, Müslim)"
    ],
    [
     "Örtüsü içindeki genç bir kızdan daha **hayâlı** idi",
-    "Buhârî, Edeb, 72"
+    "Riyâzü's-Sâlihîn, 687 (Buhârî, Müslim)"
    ],
    [
     "Kahkaha ile gülmezdi; **sadece gülümserdi**",
-    "Buhârî, Edeb, 68"
+    "Riyâzü's-Sâlihîn, 706 (Buhârî, Müslim)"
    ],
    [
     "Hz. Peygamber’in ahlakı **Kur’an (ahlakı)** idi",
-    "Müslim, Müsâfirîn, 139"
+    "Riyâzü's-Sâlihîn, 1854 (Müslim)"
    ]
   ]
  },
@@ -659,35 +655,35 @@
   "maddeler": [
    [
     "**Selamı** yaymak",
-    "Tirmizî, Kıyâmet, 2485; İbn Mâce, Et'ime, 3251"
+    "Riyâzü's-Sâlihîn, 1171 (Tirmizî)"
    ],
    [
     "**Yemek** yedirmek",
-    "Tirmizî, Kıyâmet, 2485"
+    "Riyâzü's-Sâlihîn, 1171 (Tirmizî)"
    ],
    [
     "**Akrabayı** gözetmek",
-    "Tirmizî, Kıyâmet, 2485"
+    "Riyâzü's-Sâlihîn, 852 (Tirmizî)"
    ],
    [
     "İnsanlar uyurken **gece namazı** kılmak",
-    "Tirmizî, Kıyâmet, 2485"
+    "Riyâzü's-Sâlihîn, 1171 (Tirmizî)"
    ],
    [
     "**İlim** öğrenmek için yola çıkmak",
-    "Müslim, Zikir, 2699"
+    "Riyâzü's-Sâlihîn, 1386 (Müslim)"
    ],
    [
     "**Yetime** sahip çıkmak",
-    "Buhârî, Edeb, 6005"
+    "Riyâzü's-Sâlihîn, 260 (Buhârî)"
    ],
    [
     "**Dilini ve iffetini** korumak",
-    "Buhârî, Rikâk, 6474"
+    "Riyâzü's-Sâlihîn, 1518 (Buhârî)"
    ],
    [
     "Abdestten sonra **kelime-i şehadet** getirmek",
-    "Müslim, Tahâret, 234"
+    "Riyâzü's-Sâlihîn, 1036 (Müslim)"
    ]
   ]
  },
@@ -746,34 +742,34 @@
   "dipnot": "Bu vakitlerde dua ederken bizi de unutma. Âmin.",
   "maddeler": [
    [
-    "**Gecenin son üçte biri**",
-    "Buhârî, Teheccüd, 1145"
+    "Gecedeki **o an**: hayır dileyene Allah dilediğini verir",
+    "Riyâzü's-Sâlihîn, 1183 (Müslim)"
    ],
    [
     "**Secde** hâli",
-    "Müslim, Salât, 482"
+    "Riyâzü's-Sâlihîn, 1433 (Müslim)"
    ],
    [
     "**Ezan ile kamet** arası",
-    "Ebû Dâvûd, Salât, 521; Tirmizî, Salât, 212"
+    "Riyâzü's-Sâlihîn, 1045 (Tirmizî, Ebû Dâvûd)"
    ],
    [
     "**Cuma günü** içindeki bir saat",
-    "Buhârî, Cum'a, 935"
+    "Riyâzü's-Sâlihîn, 1160 (Buhârî, Müslim)"
    ],
    [
     "**Yolcunun, mazlumun ve babanın** evladına duası",
-    "Tirmizî, Birr, 1905"
+    "Riyâzü's-Sâlihîn, 984 (Tirmizî, Ebû Dâvûd)"
    ],
    [
     "Din kardeşine **gıyabında** yapılan dua",
-    "Müslim, Zikir, 2732"
+    "Riyâzü's-Sâlihîn, 1500 (Müslim)"
    ]
   ]
  },
  {
   "ust": "Hadislerde geçen",
-  "baslik": "Kıyametin 8 alameti",
+  "baslik": "Kıyametin 6 alameti",
   "kapak": "Kıyametin alametleri",
   "soru": "Hangileri?",
   "acilis": "⏳ Peygamberimiz (s.a.v.) kıyamet yaklaşırken görülecek alametleri haber verdi. Bugün kaçını görüyoruz?",
@@ -786,36 +782,28 @@
   "dipnot": "Rabbim bizi son nefeste imanla ölen kullarından eylesin. Âmin.",
   "maddeler": [
    [
-    "**İlmin kalkması**, cehaletin artması",
-    "Buhârî, İlim, 80"
-   ],
-   [
     "**Emanetin** ehli olmayana verilmesi",
-    "Buhârî, İlim, 59"
+    "Riyâzü's-Sâlihîn, 1844 (Buhârî)"
    ],
    [
     "Yalınayak çobanların **yüksek bina** yarışına girmesi",
-    "Müslim, Îmân, 8"
+    "Riyâzü's-Sâlihîn, 60 (Müslim)"
    ],
    [
-    "**Zamanın** kısalması, öldürmenin çoğalması",
-    "Buhârî, Fiten, 7121"
+    "**Fırat'tan altın bir dağın** çıkması",
+    "Riyâzü's-Sâlihîn, 1829 (Müslim, Buhârî)"
    ],
    [
-    "**İçkinin** ve zinanın yayılması",
-    "Buhârî, İlim, 80"
+    "**Deccal**'in çıkması",
+    "Riyâzü's-Sâlihîn, 1817 (Müslim)"
    ],
    [
-    "**Deccâl**'ın çıkması",
-    "Müslim, Fiten, 2901"
-   ],
-   [
-    "**Ye'cûc ve Me'cûc**'ün çıkması",
-    "Müslim, Fiten, 2901"
+    "İnsanın kabir başında **\"Keşke onun yerinde olsaydım\"** demesi",
+    "Riyâzü's-Sâlihîn, 1828 (Müslim, Buhârî)"
    ],
    [
     "**Güneşin batıdan** doğması",
-    "Buhârî, Rikâk, 6506; Müslim, Fiten, 2901"
+    "Riyâzü's-Sâlihîn, 17 (Müslim)"
    ]
   ]
  },
@@ -835,23 +823,23 @@
   "maddeler": [
    [
     "Cebrail komşu hakkında o kadar tavsiyede bulundu ki, **mirasçı kılacak sandım**",
-    "Buhârî, Edeb, 28"
+    "Riyâzü's-Sâlihîn, 301 (Buhârî, Müslim)"
    ],
    [
     "Çorba pişirdiğin zaman **suyunu çok koy, komşularını gözet**",
-    "Müslim, Birr, 142"
+    "Riyâzü's-Sâlihîn, 302 (Müslim)"
    ],
    [
     "**Komşusu şerrinden emin olmayan** kimse iman etmiş olmaz",
-    "Buhârî, Edeb, 29"
+    "Riyâzü's-Sâlihîn, 303 (Buhârî, Müslim)"
    ],
    [
     "Rızkının bol, ömrünün uzun olmasını isteyen **akrabalık ilişkilerini gözetsin**",
-    "Buhârî, Edeb, 12"
+    "Riyâzü's-Sâlihîn, 317 (Buhârî, Müslim)"
    ],
    [
     "**Akrabalık bağını kesenler** cennete giremez",
-    "Buhârî, Edeb, 11"
+    "Riyâzü's-Sâlihîn, 338 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -871,23 +859,23 @@
   "maddeler": [
    [
     "Müminin her hâli hayırlıdır: **sevinç gelince şükreder, sıkıntıda sabreder**",
-    "Müslim, Zühd, 64"
+    "Riyâzü's-Sâlihîn, 27 (Müslim)"
    ],
    [
     "Müslüman’a gelen **bir dikene varıncaya kadar** her sıkıntı günahlarına kefâret olur",
-    "Buhârî, Merdâ, 1"
+    "Riyâzü's-Sâlihîn, 37 (Buhârî, Müslim)"
    ],
    [
     "Allah **hayrını dilediği kimseye** musibet verir",
-    "Buhârî, Merdâ, 1"
+    "Riyâzü's-Sâlihîn, 39 (Buhârî)"
    ],
    [
     "Allah: “Sevdiği dostunu aldığım kul **sabrederse karşılığı cennettir**”",
-    "Buhârî, Rikâk, 6"
+    "Riyâzü's-Sâlihîn, 32 (Buhârî)"
    ],
    [
     "Allah: “Bir kulumu gözlerinden sınar, **sabrederse onu cennete koyarım**”",
-    "Buhârî, Merdâ, 7"
+    "Riyâzü's-Sâlihîn, 34 (Buhârî)"
    ]
   ]
  },
@@ -907,23 +895,23 @@
   "maddeler": [
    [
     "Peygamberimiz: **günde yetmiş defadan fazla** tövbe ve istiğfar ediyorum",
-    "Buhârî, Deavât, 3"
+    "Riyâzü's-Sâlihîn, 13 (Buhârî)"
    ],
    [
     "Ey insanlar, tövbe ve istiğfar edin; **ben günde yüz kere tövbe ediyorum**",
-    "Müslim, Zikir, 42"
+    "Riyâzü's-Sâlihîn, 14 (Müslim)"
    ],
    [
     "Allah’ın kulunun tövbesine sevinmesi, **çölde kaybolan devesini bulanın sevincinden fazladır**",
-    "Buhârî, Deavât, 4"
+    "Riyâzü's-Sâlihîn, 15 (Buhârî, Müslim)"
    ],
    [
     "**Güneş batıdan doğmadan** tövbe edenin tövbesi kabul edilir",
-    "Müslim, Zikir, 43"
+    "Riyâzü's-Sâlihîn, 17 (Müslim)"
    ],
    [
     "“Benim rahmetim **gazabımdan fazladır**”",
-    "Buhârî, Tevhîd, 15"
+    "Riyâzü's-Sâlihîn, 422 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -942,24 +930,24 @@
   "dipnot": "Rabbim iyiliklerimizi kabul eylesin. Âmin.",
   "maddeler": [
    [
-    "Her iyi iş **sadakadır**",
-    "Buhârî, Edeb, 33"
+    "**Güzel söz** bile sadakadır",
+    "Riyâzü's-Sâlihîn, 122 (Müslim, Buhârî)"
    ],
    [
     "**Bir hurmanın yarısıyla** da olsa kendinizi ateşten koruyun",
-    "Buhârî, Zekât, 10"
+    "Riyâzü's-Sâlihîn, 139 (Buhârî, Müslim)"
    ],
    [
     "Hiçbir iyiliği küçümseme; isterse bu **kardeşini güler yüzle karşılamak** olsun",
-    "Müslim, Birr, 144"
+    "Riyâzü's-Sâlihîn, 121 (Müslim)"
    ],
    [
     "Bir iyiliğe **öncülük eden**, onu yapanların sevabı kadar sevap alır",
-    "Müslim, İmâre, 133"
+    "Riyâzü's-Sâlihîn, 172 (Müslim)"
    ],
    [
     "İnsanların **arasını bulmak** için hayır söyleyen yalancı sayılmaz",
-    "Buhârî, Sulh, 2"
+    "Riyâzü's-Sâlihîn, 247 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -979,27 +967,27 @@
   "maddeler": [
    [
     "Kendin için istediğini **kardeşin için de iste**",
-    "Buhârî, Îmân, 7"
+    "Riyâzü's-Sâlihîn, 234 (Buhârî, Müslim)"
    ],
    [
     "Müminler birbirine yaslanan bir **binanın duvarları gibidir**",
-    "Buhârî, Mezâlim, 5"
+    "Riyâzü's-Sâlihîn, 220 (Buhârî, Müslim)"
    ],
    [
     "Müminler sevgide ve merhamette **tek bir beden gibidir**",
-    "Buhârî, Edeb, 27"
+    "Riyâzü's-Sâlihîn, 222 (Müslim, Buhârî)"
    ],
    [
     "Müslümanın Müslüman üzerinde **5 hakkı** var: selâm, hasta ziyareti, cenaze, davet, aksırana “yerhamükellah”",
-    "Buhârî, Cenâiz, 2"
+    "Riyâzü's-Sâlihîn, 236 (Buhârî, Müslim)"
    ],
    [
     "Birinin **ayıbını örten**in ayıbını Allah da örter",
-    "Müslim, Birr, 72"
+    "Riyâzü's-Sâlihîn, 238 (Müslim)"
    ],
    [
     "Kişi **sevdiği ile beraberdir**",
-    "Buhârî, Edeb, 96"
+    "Riyâzü's-Sâlihîn, 367 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -1019,27 +1007,27 @@
   "maddeler": [
    [
     "**Cennet**, ayakkabının bağından daha yakındır",
-    "Buhârî, Rikâk, 29"
+    "Riyâzü's-Sâlihîn, 448 (Buhârî)"
    ],
    [
     "İki nimet var: **sağlık ve boş vakit**",
-    "Buhârî, Rikâk, 1"
+    "Riyâzü's-Sâlihîn, 97 (Buhârî)"
    ],
    [
     "**Zenginlik mal çokluğu değil**, göz tokluğudur",
-    "Buhârî, Rikâk, 15"
+    "Riyâzü's-Sâlihîn, 524 (Buhârî, Müslim)"
    ],
    [
     "**Altındakilere bak**, üstündekilere bakma; nimeti hor görmemenin yolu budur",
-    "Müslim, Zühd, 9"
+    "Riyâzü's-Sâlihîn, 469 (Müslim)"
    ],
    [
     "Ölünün ardından **ailesi, malı ve ameli** gider; **yalnız amel** kalır",
-    "Buhârî, Rikâk, 42"
+    "Riyâzü's-Sâlihîn, 104 (Buhârî, Müslim)"
    ],
    [
     "Dünya müminin zindanı, **kâfirin cennetidir**",
-    "Müslim, Zühd, 1"
+    "Riyâzü's-Sâlihîn, 472 (Müslim)"
    ]
   ]
  },
@@ -1059,23 +1047,23 @@
   "maddeler": [
    [
     "Mümin, **mümin eşinden nefret etmesin**; bir huyunu sevmese diğerini sever",
-    "Müslim, Radâ’, 61"
+    "Riyâzü's-Sâlihîn, 273 (Müslim)"
    ],
    [
     "Allah rızası için **eşinin ağzına koyduğun lokma** bile sevaptır",
-    "Buhârî, Cenâiz, 36"
+    "Riyâzü's-Sâlihîn, 6 (Buhârî, Müslim)"
    ],
    [
     "Allah rızası için **aile efradına harcamak** sadakadır",
-    "Buhârî, Îmân, 41"
+    "Riyâzü's-Sâlihîn, 291 (Buhârî, Müslim)"
    ],
    [
     "İki kız çocuğunu yetişkin oluncaya kadar büyüten ile **cennette yan yana olacağız**",
-    "Müslim, Birr, 149"
+    "Riyâzü's-Sâlihîn, 265 (Müslim)"
    ],
    [
     "Dünya nimetle doludur; **en gözde nimeti saliha eştir**",
-    "Müslim, Radâ’, 64"
+    "Riyâzü's-Sâlihîn, 278 (Müslim)"
    ]
   ]
  },
@@ -1095,23 +1083,23 @@
   "maddeler": [
    [
     "Beş vakit namaz, iki Cuma, iki Ramazan **küçük günahları temizler**",
-    "Müslim, Tahâret, 16"
+    "Riyâzü's-Sâlihîn, 130 (Müslim)"
    ],
    [
     "**Sabah ve ikindi** namazını kılan cennete girer",
-    "Buhârî, Mevâkît, 26"
+    "Riyâzü's-Sâlihîn, 1051 (Buhârî, Müslim)"
    ],
    [
     "Beş vakit namaz, kapı önündeki **bol bir nehir gibidir**; günde 5 kez yıkanır",
-    "Müslim, Mesâcid, 284"
+    "Riyâzü's-Sâlihîn, 1047 (Müslim)"
    ],
    [
     "**Çok secde et**; Allah derecesini yükseltir, günahını siler",
-    "Müslim, Salât, 225"
+    "Riyâzü's-Sâlihîn, 107 (Müslim)"
    ],
    [
     "Sabah veya akşam mescide giden için Allah **cennette yer hazırlar**",
-    "Buhârî, Ezân, 37"
+    "Riyâzü's-Sâlihîn, 1057 (Müslim, Buhârî)"
    ]
   ]
  },
@@ -1131,23 +1119,23 @@
   "maddeler": [
    [
     "İnsan, **elinin emeğinden** daha hayırlı bir şey yememiştir",
-    "Buhârî, Büyû’, 15"
+    "Riyâzü's-Sâlihîn, 545 (Buhârî)"
    ],
    [
     "Sırtında **odun taşıyıp satmak**, dilenmekten hayırlıdır",
-    "Buhârî, Büyû’, 15"
+    "Riyâzü's-Sâlihîn, 542 (Buhârî, Müslim)"
    ],
    [
     "Zekeriya (as) **marangozdu**",
-    "Müslim, Fedâil, 169"
+    "Riyâzü's-Sâlihîn, 544 (Müslim)"
    ],
    [
     "Satıcı ve müşteri **doğru söylerse alışverişlerinde bereket olur**",
-    "Buhârî, Büyû’, 19"
+    "Riyâzü's-Sâlihîn, 59 (Buhârî, Müslim)"
    ],
    [
     "**Zenginlik** mal çokluğu değil, **göz tokluğudur**",
-    "Buhârî, Rikâk, 15"
+    "Riyâzü's-Sâlihîn, 524 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -1167,23 +1155,23 @@
   "maddeler": [
    [
     "Allah **yumuşak davranmayı** ve işlerde kolaylığı sever",
-    "Buhârî, İstitâbe, 4"
+    "Riyâzü's-Sâlihîn, 636 (Buhârî, Müslim)"
    ],
    [
     "Yumuşaklık, bulunduğu **her şeyi güzelleştirir**",
-    "Müslim, Birr, 78"
+    "Riyâzü's-Sâlihîn, 638 (Müslim)"
    ],
    [
     "Yumuşaklıktan mahrum olan, **bütün hayırlardan mahrum** olur",
-    "Müslim, Birr, 74"
+    "Riyâzü's-Sâlihîn, 641 (Müslim)"
    ],
    [
     "**Kolaylaştırın**, zorlaştırmayın; sevdirin, nefret ettirmeyin",
-    "Buhârî, İlim, 11"
+    "Riyâzü's-Sâlihîn, 640 (Buhârî, Müslim)"
    ],
    [
     "**Sadaka malı eksiltmez**; affeden kulun Allah şerefini artırır",
-    "Müslim, Birr, 69"
+    "Riyâzü's-Sâlihîn, 605 (Müslim)"
    ]
   ]
  },
@@ -1203,27 +1191,27 @@
   "maddeler": [
    [
     "Allah’a ve âhirete iman eden **ya hayır söylesin ya da sussun**",
-    "Buhârî, Edeb, 31"
+    "Riyâzü's-Sâlihîn, 306 (Buhârî, Müslim)"
    ],
    [
     "Kişi iyi düşünmeden söylediği bir sözle **doğu ile batı arasından uzağa** düşer",
-    "Buhârî, Rikâk, 23"
+    "Riyâzü's-Sâlihîn, 1519 (Buhârî, Müslim)"
    ],
    [
     "**Her işittiğini söylemesi**, kişiye yalan olarak yeter",
-    "Müslim, Mukaddime, 5"
+    "Riyâzü's-Sâlihîn, 1553 (Müslim)"
    ],
    [
     "**Zandan sakının**; zan, sözlerin en yalanıdır",
-    "Buhârî, Nikâh, 46"
+    "Riyâzü's-Sâlihîn, 1580 (Buhârî, Müslim)"
    ],
    [
     "Müslüman kardeşini **küçük görmesi**, kişiye kötülük olarak yeter",
-    "Müslim, Birr, 32"
+    "Riyâzü's-Sâlihîn, 1581 (Müslim)"
    ],
    [
     "**Laf taşıyan** cennete giremez",
-    "Müslim, Îmân, 168"
+    "Riyâzü's-Sâlihîn, 1541 (Müslim, Buhârî)"
    ]
   ]
  },
@@ -1243,23 +1231,23 @@
   "maddeler": [
    [
     "**Kur’an okuyun**; kıyamet günü okuyanlara şefaatçi gelir",
-    "Müslim, Müsâfirîn, 252"
+    "Riyâzü's-Sâlihîn, 995 (Müslim)"
    ],
    [
     "**İhlâs sûresi**, Kur’an’ın üçte birine bedeldir",
-    "Buhârî, Tevhîd, 1"
+    "Riyâzü's-Sâlihîn, 1014 (Buhârî)"
    ],
    [
     "Bakara sûresinin **son iki âyetini** geceleyin okuyana yeter",
-    "Buhârî, Fedâilü’l-Kur’ân, 10"
+    "Riyâzü's-Sâlihîn, 1021 (Buhârî, Müslim)"
    ],
    [
     "Allah bu kitapla **nice toplumları yükseltir**, nicelerini alçaltır",
-    "Müslim, Müsâfirîn, 269"
+    "Riyâzü's-Sâlihîn, 1000 (Müslim)"
    ],
    [
     "**Felak ve Nâs** sûrelerinin benzeri görülmemiştir",
-    "Müslim, Müsâfirîn, 264"
+    "Riyâzü's-Sâlihîn, 1018 (Müslim)"
    ]
   ]
  },
@@ -1279,23 +1267,23 @@
   "maddeler": [
    [
     "Allah kime hayır dilerse onu **dinde anlayış sahibi** kılar",
-    "Buhârî, Humus, 7"
+    "Riyâzü's-Sâlihîn, 1381 (Buhârî, Müslim)"
    ],
    [
     "**İlim için yola çıkana** Allah cennet yolunu kolaylaştırır",
-    "Müslim, Zikir, 38"
+    "Riyâzü's-Sâlihîn, 1386 (Müslim)"
    ],
    [
     "Doğru yola çağıran, **kendisine uyanların sevabı kadar** sevap alır",
-    "Müslim, İlim, 16"
+    "Riyâzü's-Sâlihîn, 1387 (Müslim)"
    ],
    [
     "Allah’ın senin aracılığınla **birini hidayete erdirmesi**, kızıl develerden hayırlıdır",
-    "Buhârî, Fedâilü’l-ashâb, 9"
+    "Riyâzü's-Sâlihîn, 1384 (Buhârî, Müslim)"
    ],
    [
     "İnsan ölünce ameli kesilir; **sadaka-i câriye, faydalı ilim ve hayırlı evlat** hariç",
-    "Müslim, Vasiyye, 14"
+    "Riyâzü's-Sâlihîn, 953 (Müslim)"
    ]
   ]
  },
@@ -1315,27 +1303,27 @@
   "maddeler": [
    [
     "Kadir gecesini **inanarak ve umarak** ihya edenin geçmiş günahları bağışlanır",
-    "Buhârî, Leyletü’l-kadr, 1"
+    "Riyâzü's-Sâlihîn, 1194 (Buhârî, Müslim)"
    ],
    [
     "**Arefe günü orucu** geçen ve gelecek yılın günahlarına kefârettir",
-    "Müslim, Sıyâm, 197"
+    "Riyâzü's-Sâlihîn, 1255 (Müslim)"
    ],
    [
     "Ramazan’dan sonra en faziletli oruç **Muharrem ayında** tutulandır",
-    "Müslim, Sıyâm, 202"
+    "Riyâzü's-Sâlihîn, 1251 (Müslim)"
    ],
    [
     "**Her ay üç gün** oruç tutmak, ömür boyu oruç gibidir",
-    "Buhârî, Savm, 59"
+    "Riyâzü's-Sâlihîn, 1265 (Buhârî, Müslim)"
    ],
    [
     "Peygamberimiz **Şa’ban’da** diğer aylardan çok oruç tutardı",
-    "Buhârî, Savm, 52"
+    "Riyâzü's-Sâlihîn, 1252 (Buhârî, Müslim)"
    ],
    [
     "Oruçlu **çirkin söz söylemesin**; biri sataşırsa “Ben oruçluyum.” desin",
-    "Buhârî, Savm, 9"
+    "Riyâzü's-Sâlihîn, 1245 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -1355,23 +1343,23 @@
   "maddeler": [
    [
     "Allah bana: “Öyle **mütevazı olun** ki kimse kimseye böbürlenmesin.” diye vahyetti",
-    "Müslim, Cennet, 64"
+    "Riyâzü's-Sâlihîn, 604 (Müslim)"
    ],
    [
     "Allah için **alçak gönüllü davrananı** Allah yüceltir",
-    "Müslim, Birr, 69"
+    "Riyâzü's-Sâlihîn, 605 (Müslim)"
    ],
    [
     "Cehennemlikler: **katı kalpli, büyüklük taslayan, kibirli** kimselerdir",
-    "Buhârî, Edeb, 61"
+    "Riyâzü's-Sâlihîn, 616 (Buhârî, Müslim)"
    ],
    [
     "Kibirle elbisesini sürükleyene Allah **rahmet nazarıyla bakmaz**",
-    "Buhârî, Libâs, 5"
+    "Riyâzü's-Sâlihîn, 618 (Buhârî, Müslim)"
    ],
    [
     "“İnsanlar helâk oldu” diyen, **insanların en çok helâk olanıdır**",
-    "Müslim, Birr, 139"
+    "Riyâzü's-Sâlihîn, 1597 (Müslim)"
    ]
   ]
  },
@@ -1391,27 +1379,27 @@
   "maddeler": [
    [
     "Rabbini zikreden ile etmeyen, **diri ile ölü gibidir**",
-    "Buhârî, Deavât, 66"
+    "Riyâzü's-Sâlihîn, 1439 (Buhârî)"
    ],
    [
     "Dilde hafif, mizanda ağır iki cümle: **Sübhânallâhi ve bihamdihî, sübhânallâhil-azîm**",
-    "Buhârî, Eymân, 19"
+    "Riyâzü's-Sâlihîn, 1413 (Buhârî, Müslim)"
    ],
    [
     "Allah’ın en sevdiği söz: **“Sübhânallâhi ve bihamdih”**",
-    "Müslim, Zikir, 85"
+    "Riyâzü's-Sâlihîn, 1417 (Müslim)"
    ],
    [
     "**“Lâ havle ve lâ kuvvete illâ billâh”** cennet hazinelerindendir",
-    "Buhârî, Megâzî, 39"
+    "Riyâzü's-Sâlihîn, 1448 (Buhârî, Müslim)"
    ],
    [
     "Bana bir kere **salâvat getirene** Allah on kere rahmet eder",
-    "Müslim, Salât, 11"
+    "Riyâzü's-Sâlihîn, 1041 (Müslim)"
    ],
    [
     "Yiyip içtikten sonra **hamdedenden** Allah razı olur",
-    "Müslim, Zikir, 89"
+    "Riyâzü's-Sâlihîn, 1401 (Müslim)"
    ]
   ]
  },
@@ -1431,23 +1419,23 @@
   "maddeler": [
    [
     "Gecede bir an vardır; **o anda hayır dileyene Allah dilediğini verir**",
-    "Müslim, Müsâfirîn, 166"
+    "Riyâzü's-Sâlihîn, 1183 (Müslim)"
    ],
    [
     "Her gün **12 rekât nafile** kılana Allah cennette bir köşk yapar",
-    "Müslim, Müsâfirîn, 103"
+    "Riyâzü's-Sâlihîn, 1101 (Müslim)"
    ],
    [
     "Nafile namazların en faziletlisi, **evde kılınandır**",
-    "Buhârî, Ezân, 81"
+    "Riyâzü's-Sâlihîn, 1132 (Buhârî, Müslim)"
    ],
    [
     "Gece namazı **ikişer rekât** kılınır",
-    "Müslim, Müsâfirîn, 147"
+    "Riyâzü's-Sâlihîn, 1173 (Müslim, Buhârî)"
    ],
    [
     "Gece namazınızı **vitirle noktalayın**",
-    "Buhârî, Vitir, 4"
+    "Riyâzü's-Sâlihîn, 1138 (Buhârî, Müslim)"
    ]
   ]
  },
@@ -1467,19 +1455,19 @@
   "maddeler": [
    [
     "**Güneş doğmadan ve batmadan** önce namaz kılan cehenneme girmez",
-    "Müslim, Mesâcid, 213"
+    "Riyâzü's-Sâlihîn, 1052 (Müslim)"
    ],
    [
     "**Sabah namazını kılan**, Allah’ın korumasındadır",
-    "Müslim, Mesâcid, 261"
+    "Riyâzü's-Sâlihîn, 1053 (Müslim)"
    ],
    [
     "Yatsı ve sabah namazındaki sevabı bilseler, **emekleyerek de olsa gelirlerdi**",
-    "Buhârî, Ezân, 9"
+    "Riyâzü's-Sâlihîn, 1076 (Buhârî, Müslim)"
    ],
    [
     "Sabah veya akşam camiye gidene **cennette yer hazırlanır**",
-    "Müslim, Mesâcid, 285"
+    "Riyâzü's-Sâlihîn, 1057 (Müslim, Buhârî)"
    ]
   ]
  },
@@ -1499,19 +1487,19 @@
   "maddeler": [
    [
     "Allah: “Ey Âdemoğlu, **infak et ki sana da infak edilsin**.”",
-    "Buhârî, Nafakât, 1"
+    "Riyâzü's-Sâlihîn, 551 (Buhârî, Müslim)"
    ],
    [
     "**Sadaka, malı eksiltmez**",
-    "Müslim, Birr, 69"
+    "Riyâzü's-Sâlihîn, 605 (Müslim)"
    ],
    [
     "**Yarım hurmayla** da olsa kendinizi ateşten koruyun",
-    "Buhârî, Zekât, 9"
+    "Riyâzü's-Sâlihîn, 548 (Buhârî, Müslim)"
    ],
    [
     "Bulamazsanız **tatlı sözle** koruyun",
-    "Buhârî, Edeb, 34"
+    "Riyâzü's-Sâlihîn, 696 (Buhârî, Müslim)"
    ]
   ]
  }

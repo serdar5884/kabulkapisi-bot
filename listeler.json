@@ -364,6 +364,479 @@
   "yorum": "Bugün hangisine daha çok dikkat edeceksin? Yorumlara yaz 👇"
  },
  {
+  "ust": "Az bilinenler",
+  "baslik": "İslamiyet'te çok az bilinen 6 şaşırtıcı bilgi",
+  "kapak": "İslamiyet'te çok az bilinen bilgiler",
+  "soru": "Biliyor muydun?",
+  "acilis": "💡 İslamiyet'te çok az bilinen 6 şaşırtıcı bilgi. Hepsi kaynaklarıyla.",
+  "yorum": "Hangisini ilk kez duydun? Yorumlara yaz 👇",
+  "etiket": [
+   "#dinibilgiler",
+   "#islam",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim ilmimizi artırsın, bildiklerimizle amel etmeyi nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Kur'an'da adı geçen tek sahabe **Zeyd b. Hârise**'dir",
+    "Ahzâb Suresi, 37. ayet"
+   ],
+   [
+    "Ezan, sahabe **Abdullah b. Zeyd'in rüyasıyla** başladı; Peygamberimiz onu onayladı",
+    "TDV İslâm Ansiklopedisi, \"Ezan\""
+   ],
+   [
+    "İnsan ölünce ameli kesilir; ama **sadaka-i câriye, faydalı ilim ve hayırlı evlat** sevabı sürer",
+    "Riyâzü's-Sâlihîn, 953 (Müslim)"
+   ],
+   [
+    "İlk kıble **Mescid-i Aksâ**'ydı; hicretten 16-17 ay sonra Kâbe'ye çevrildi",
+    "Bakara Suresi, 144. ayet"
+   ],
+   [
+    "**Selamı yaymak**, yemek yedirmek ve gece namazı insanı selametle cennete götürür",
+    "Riyâzü's-Sâlihîn, 1171 (Tirmizî)"
+   ],
+   [
+    "Hasta ziyaret eden, dönene kadar **cennet bahçesindedir**",
+    "Riyâzü's-Sâlihîn, 902 (Müslim)"
+   ]
+  ],
+  "merak": "Kur'an'da adı geçen tek sahabe kim?",
+  "rozet": "6 BİLGİ"
+ },
+ {
+  "ust": "Peygamberimizin dostları",
+  "baslik": "Sahabeler hakkında 6 şaşırtıcı bilgi",
+  "kapak": "Sahabeler hakkında şaşırtıcı bilgiler",
+  "soru": "Biliyor muydun?",
+  "acilis": "🌙 Peygamberimizin arkadaşları hakkında az bilinen 6 bilgi. Kaynaklarıyla.",
+  "yorum": "En çok hangi sahabeyi seviyorsun? Yorumlara yaz 👇",
+  "etiket": [
+   "#sahabe",
+   "#islamtarihi",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim bizi sahabelerin yolundan ayırmasın. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "İslam'ın **ilk müezzini** Hz. Bilâl'dir",
+    "TDV İslâm Ansiklopedisi, \"Bilâl-i Habeşî\""
+   ],
+   [
+    "Hz. Ebûbekir, Mîrac'ı hiç tereddüt etmeden tasdik ettiği için **\"Sıddîk\"** diye anıldı",
+    "TDV İslâm Ansiklopedisi, \"Ebû Bekir\""
+   ],
+   [
+    "Hz. Hâlid'e **\"Seyfullah\" (Allah'ın kılıcı)** unvanı Mûte Savaşı'nda verildi",
+    "TDV İslâm Ansiklopedisi, \"Hâlid b. Velîd\""
+   ],
+   [
+    "**Mus'ab b. Umeyr**, Medine'ye İslam'ı öğretmek için gönderilen ilk sahabedir",
+    "TDV İslâm Ansiklopedisi, \"Mus'ab b. Umeyr\""
+   ],
+   [
+    "Hz. Esmâ, hicret azığını kuşağını ikiye bölüp bağladığı için **\"Zâtü'n-nitâkayn\"** diye anıldı",
+    "TDV İslâm Ansiklopedisi, \"Esmâ bint Ebû Bekir\""
+   ],
+   [
+    "Habeşistan'da **Hz. Câfer**, Necâşî'nin huzurunda Meryem Suresi'nden okuyarak Müslümanları savundu",
+    "TDV İslâm Ansiklopedisi, \"Ca'fer b. Ebû Tâlib\""
+   ]
+  ],
+  "merak": "Hangi sahabe kuşağını ikiye bölüp hicret azığını bağladı?",
+  "rozet": "6 BİLGİ"
+ },
+ {
+  "ust": "Kur'an'da geçen",
+  "baslik": "Kur'an-ı Kerim'de 6 ilginç detay",
+  "kapak": "Kur'an'da ilginç detaylar",
+  "soru": "Biliyor muydun?",
+  "acilis": "📖 Kur'an-ı Kerim hakkında çoğu kişinin bilmediği 6 detay.",
+  "yorum": "Hangisini ilk kez duydun? Yorumlara yaz 👇",
+  "etiket": [
+   "#kuran",
+   "#ayet",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim Kur'an'ı kalbimizin baharı eylesin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "114 sureden yalnızca **Tevbe Suresi** besmelesiz başlar",
+    "Tevbe Suresi, 1. ayet"
+   ],
+   [
+    "Besmele **Neml Suresi**'nde iki kez geçer; biri Hz. Süleyman'ın mektubundadır",
+    "Neml Suresi, 30. ayet"
+   ],
+   [
+    "Kur'an'ın **en uzun ayeti** borç ve şahitliği anlatan ayettir",
+    "Bakara Suresi, 282. ayet"
+   ],
+   [
+    "**En kısa sure**, üç ayetlik Kevser Suresi'dir",
+    "Kevser Suresi, 1-3. ayetler"
+   ],
+   [
+    "Kur'an'da adı açıkça geçen **tek kadın Hz. Meryem**'dir; adına bir sure de vardır",
+    "Meryem Suresi, 16. ayet"
+   ],
+   [
+    "Kur'an'da **14 secde ayeti** vardır; okuyan ve dinleyen tilavet secdesi yapar",
+    "TDV İslâm Ansiklopedisi, \"Secde\""
+   ]
+  ],
+  "merak": "Besmelesiz başlayan tek sure hangisi?",
+  "rozet": "6 DETAY"
+ },
+ {
+  "ust": "Sünnete göre",
+  "baslik": "Günlük hayatta 6 sünnet adabı",
+  "kapak": "Her gün yapılacak sünnetler",
+  "soru": "Neler?",
+  "acilis": "🤍 Peygamberimizin (s.a.v.) günlük hayatta öğrettiği 6 güzel adap, kaynaklarıyla.",
+  "yorum": "Sen bunlardan hangisini yapıyorsun? Yorumlara yaz 👇",
+  "etiket": [
+   "#sünnet",
+   "#hadis",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim sünnete uygun yaşamayı nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Yemeğe **besmeleyle** başla; unutursan \"Bismillâhi evvelehû ve âhirahû\" de",
+    "Riyâzü's-Sâlihîn, 732 (Ebû Dâvûd, Tirmizî)"
+   ],
+   [
+    "**Misvak** ağzı temizler, Rabbin rızasına vesile olur",
+    "Riyâzü's-Sâlihîn, 1207 (Nesâî)"
+   ],
+   [
+    "Kardeşini **güler yüzle** karşılamak bile iyiliktir",
+    "Riyâzü's-Sâlihîn, 121 (Müslim)"
+   ],
+   [
+    "**Sağ elinle** ve önünden ye",
+    "Riyâzü's-Sâlihîn, 731 (Buhârî, Müslim)"
+   ],
+   [
+    "Yemek bitince **Allah'a hamdet**",
+    "Riyâzü's-Sâlihîn, 737 (Buhârî)"
+   ],
+   [
+    "Eve girerken **selam ver, besmele çek**; besmele çekilen evde şeytan barınamaz",
+    "Nûr Suresi, 61. ayet; Riyâzü's-Sâlihîn, 733 (Müslim)"
+   ]
+  ],
+  "merak": "Yemekte besmeleyi unutursan ne demelisin?",
+  "rozet": "6 SÜNNET"
+ },
+ {
+  "ust": "İslam tarihinden",
+  "baslik": "İslam tarihinden 6 az bilinen bilgi",
+  "kapak": "İslam tarihinden az bilinenler",
+  "soru": "Biliyor muydun?",
+  "acilis": "🕌 İslam tarihinin az bilinen 6 sayfası.",
+  "yorum": "Hangisini ilk kez duydun? Yorumlara yaz 👇",
+  "etiket": [
+   "#islamtarihi",
+   "#tarih",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim geçmişimizden ibret almayı nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "**Medine Vesikası**, tarihin ilk yazılı anayasalarından sayılır",
+    "TDV İslâm Ansiklopedisi, \"Medine Vesikası\""
+   ],
+   [
+    "İslam dünyasındaki **rasathaneler** (Merâga, Semerkant) astronomiye yön verdi",
+    "TDV İslâm Ansiklopedisi, \"Rasathane\""
+   ],
+   [
+    "Abbâsîler'in Bağdat'taki **Beytülhikme**'si büyük bir çeviri ve ilim merkeziydi",
+    "TDV İslâm Ansiklopedisi, \"Beytülhikme\""
+   ],
+   [
+    "İslam şehirlerinde tedavi ve bakım veren **bîmâristanlar** (hastaneler) erken dönemde kuruldu",
+    "TDV İslâm Ansiklopedisi, \"Bîmâristan\""
+   ],
+   [
+    "**Kâbe örtüsü (kisve)** asırlar boyunca seçkin ustalarca dokundu",
+    "TDV İslâm Ansiklopedisi, \"Kisve\""
+   ],
+   [
+    "**İbn Battûta**'nın seyahatnamesi, dönemin şehir ve kültürlerini bugüne taşıdı",
+    "TDV İslâm Ansiklopedisi, \"İbn Battûta\""
+   ]
+  ],
+  "merak": "Tarihin ilk yazılı anayasalarından biri hangisi?",
+  "rozet": "6 BİLGİ"
+ },
+ {
+  "ust": "Ayet ve hadislerle",
+  "baslik": "Dua ve ibadette 6 incelik",
+  "kapak": "Dua ve ibadetin incelikleri",
+  "soru": "Neler?",
+  "acilis": "🤲 Dua ve ibadette çoğu kişinin gözden kaçırdığı 6 incelik, kaynaklarıyla.",
+  "yorum": "Bugün kimin için dua edeceksin? Yorumlara yaz 👇",
+  "etiket": [
+   "#dua",
+   "#ibadet",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim dualarımızı ve ibadetlerimizi kabul eylesin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Rabbinize **yalvararak ve gizlice** dua edin",
+    "A'râf Suresi, 55. ayet"
+   ],
+   [
+    "**Babanın evladına duası** kabul edilen üç duadandır",
+    "Riyâzü's-Sâlihîn, 984 (Tirmizî, Ebû Dâvûd)"
+   ],
+   [
+    "Kardeşine **gıyabında** dua edene melek \"Sana da aynısı\" der",
+    "Riyâzü's-Sâlihîn, 1500 (Müslim)"
+   ],
+   [
+    "**Tövbe kapısı** açıktır; Allah bütün günahları bağışlar",
+    "Zümer Suresi, 53. ayet"
+   ],
+   [
+    "Allah'a en sevimli amel **az da olsa devamlı** olanıdır",
+    "Riyâzü's-Sâlihîn, 142 (Buhârî, Müslim)"
+   ],
+   [
+    "**Şükrederseniz** nimetimi artırırım",
+    "İbrâhîm Suresi, 7. ayet"
+   ]
+  ],
+  "merak": "Meleklerin \"Sana da aynısı\" dediği dua hangisi?",
+  "rozet": "6 İNCELİK"
+ },
+ {
+  "ust": "Kur'an'da geçen",
+  "baslik": "Peygamber kıssalarından 6 ilginç detay",
+  "kapak": "Peygamber kıssalarından detaylar",
+  "soru": "Biliyor muydun?",
+  "acilis": "✨ Kur'an'daki peygamber kıssalarından 6 ilginç detay, ayetleriyle.",
+  "yorum": "En çok hangi kıssadan etkilenirsin? Yorumlara yaz 👇",
+  "etiket": [
+   "#peygamberler",
+   "#kuran",
+   "#kıssa"
+  ],
+  "dipnot": "Rabbim peygamberlerinin sabrından bize de nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Hz. Nuh kavmini **950 yıl** davet etti; gemiyi Allah'ın gözetiminde yaptı",
+    "Ankebût Suresi, 14. ayet; Hûd Suresi, 37. ayet"
+   ],
+   [
+    "Hz. Yusuf kendisini kuyuya atan kardeşlerine **\"Bugün size kınama yok\"** dedi",
+    "Yûsuf Suresi, 92. ayet"
+   ],
+   [
+    "Hz. Musa'ya ilk vahiy, ateş ararken **Tûr'un yanındaki kutsal vadide** geldi",
+    "Kasas Suresi, 29-30. ayetler"
+   ],
+   [
+    "Hz. Süleyman'a **ilim ve hikmet** verildi, rüzgâr emrine boyun eğdi",
+    "Neml Suresi, 15. ayet; Sebe Suresi, 12. ayet"
+   ],
+   [
+    "Hz. Yunus balığın karnında **\"Lâ ilâhe illâ ente sübhâneke innî küntü mine'z-zâlimîn\"** diye dua etti",
+    "Enbiyâ Suresi, 87. ayet"
+   ],
+   [
+    "Hz. Eyüp ağır hastalıkta şikâyet etmedi, **sabırla dua etti**",
+    "Enbiyâ Suresi, 83. ayet; Sâd Suresi, 44. ayet"
+   ]
+  ],
+  "merak": "Hz. Nuh kavmini kaç yıl davet etti?",
+  "rozet": "6 KISSA"
+ },
+ {
+  "ust": "Hadislerde geçen",
+  "baslik": "Namaz ve abdestte 6 incelik",
+  "kapak": "Namaz ve abdestin incelikleri",
+  "soru": "Neler?",
+  "acilis": "🕌 Namaz ve abdestle ilgili 6 müjde, hadis kaynaklarıyla.",
+  "yorum": "Sen hangisini bilmiyordun? Yorumlara yaz 👇",
+  "etiket": [
+   "#namaz",
+   "#abdest",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim bizi namazını dosdoğru kılanlardan eylesin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Güzel abdest alanın günahları **tırnaklarının altından bile** çıkar",
+    "Riyâzü's-Sâlihîn, 1030 (Müslim)"
+   ],
+   [
+    "**Ezan ile kamet arasında** yapılan dua geri çevrilmez",
+    "Riyâzü's-Sâlihîn, 1045 (Tirmizî, Ebû Dâvûd)"
+   ],
+   [
+    "**Cemaatle** kılınan namaz, tek başına kılınandan 27 derece üstündür",
+    "Riyâzü's-Sâlihîn, 1068 (Müslim, Buhârî)"
+   ],
+   [
+    "Kul Rabbine en çok **secdede** yakındır; secdede çok dua edin",
+    "Riyâzü's-Sâlihîn, 1433 (Müslim)"
+   ],
+   [
+    "Her namazdan sonra **33'er tesbih, hamd ve tekbir** getirenin hataları bağışlanır",
+    "Riyâzü's-Sâlihîn, 1424 (Müslim)"
+   ],
+   [
+    "En faziletli amel **vaktinde kılınan namazdır**",
+    "Riyâzü's-Sâlihîn, 1078 (Buhârî, Müslim)"
+   ]
+  ],
+  "merak": "Kul Rabbine en çok ne zaman yakındır?",
+  "rozet": "6 İNCELİK"
+ },
+ {
+  "ust": "Ayet ve hadislerle",
+  "baslik": "İnfak, yardımlaşma ve bereket",
+  "kapak": "Malını bereketlendiren iyilikler",
+  "soru": "Neler?",
+  "acilis": "🤝 Vermenin bereketi: infak ve yardımlaşmayla ilgili 6 ayet ve hadis.",
+  "yorum": "Bugün kime bir iyilik yapacaksın? Yorumlara yaz 👇",
+  "etiket": [
+   "#sadaka",
+   "#infak",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim verdiklerimizi kabul, malımızı bereketli eylesin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Arşın gölgesinde olacaklardan biri: sadakayı **sol eli bilmeyecek kadar gizli** veren",
+    "Riyâzü's-Sâlihîn, 377 (Buhârî, Müslim)"
+   ],
+   [
+    "**Sadaka malı eksiltmez**; Allah yolunda harcanan katbekat döner",
+    "Riyâzü's-Sâlihîn, 605 (Müslim); Bakara Suresi, 261. ayet"
+   ],
+   [
+    "**Yetime sahip çıkan**, cennette Peygamberimizle yan yanadır",
+    "Riyâzü's-Sâlihîn, 260 (Buhârî)"
+   ],
+   [
+    "Darda olan borçluya **mühlet vermek** hayırlıdır",
+    "Bakara Suresi, 280. ayet"
+   ],
+   [
+    "**Zekât ve sadaka** malı ve kalbi arındırır",
+    "Tevbe Suresi, 103. ayet"
+   ],
+   [
+    "**Yarım hurmayla** da olsa kendinizi ateşten koruyun",
+    "Riyâzü's-Sâlihîn, 139 (Buhârî, Müslim)"
+   ]
+  ],
+  "merak": "Malı hiç eksiltmeyen iyilik hangisi?",
+  "rozet": "6 İYİLİK"
+ },
+ {
+  "ust": "Güzel ahlak",
+  "baslik": "Ahlak ve güzel davranışlar",
+  "kapak": "Mümini güzelleştiren 6 ahlak",
+  "soru": "Hangileri?",
+  "acilis": "🌿 Müslümanı güzelleştiren 6 ahlak, ayet ve hadisleriyle.",
+  "yorum": "En çok hangisine ihtiyacın var? Yorumlara yaz 👇",
+  "etiket": [
+   "#ahlak",
+   "#hadis",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim ahlakımızı güzelleştirsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "**Doğruluk** iyiliğe, iyilik de cennete götürür",
+    "Riyâzü's-Sâlihîn, 54 (Buhârî, Müslim)"
+   ],
+   [
+    "Müminler **emanetlerine ve sözlerine** riayet ederler",
+    "Mü'minûn Suresi, 8. ayet"
+   ],
+   [
+    "Asıl güçlü, **öfkelendiğinde kendine hâkim olandır**",
+    "Riyâzü's-Sâlihîn, 650 (Buhârî, Müslim)"
+   ],
+   [
+    "**Gıybetten ve kötü zandan** sakının",
+    "Hucurât Suresi, 12. ayet"
+   ],
+   [
+    "Allah için **alçakgönüllü** olanı Allah yüceltir",
+    "Riyâzü's-Sâlihîn, 605 (Müslim)"
+   ],
+   [
+    "**Güzel söz** sadakadır",
+    "Riyâzü's-Sâlihîn, 122 (Müslim, Buhârî)"
+   ]
+  ],
+  "merak": "Asıl güçlü insan kimdir?",
+  "rozet": "6 AHLAK"
+ },
+ {
+  "ust": "Ayet ve hadislerle",
+  "baslik": "Zaman, ömür ve bilinç",
+  "kapak": "Ömrünün kıymetini bil",
+  "soru": "Neler?",
+  "acilis": "⏳ Zamanın ve ömrün kıymeti üzerine 6 ayet ve hadis.",
+  "yorum": "Bugün vaktini neye ayıracaksın? Yorumlara yaz 👇",
+  "etiket": [
+   "#zaman",
+   "#ömür",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim ömrümüzü bereketli, vaktimizi hayırlı eylesin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Allah **zamana (asra)** yemin eder: iman edip salih amel işleyenler dışında insan ziyandadır",
+    "Asr Suresi, 1-3. ayetler"
+   ],
+   [
+    "İnsanların çoğu iki nimetin kıymetini bilmez: **sağlık ve boş vakit**",
+    "Riyâzü's-Sâlihîn, 97 (Buhârî)"
+   ],
+   [
+    "**\"Rabbim, ilmimi artır\"**: öğrenmenin yaşı ve sonu yoktur",
+    "Tâhâ Suresi, 114. ayet"
+   ],
+   [
+    "Göklerin ve yerin yaratılışını **düşünenler** için ibretler vardır",
+    "Âl-i İmrân Suresi, 190-191. ayetler"
+   ],
+   [
+    "**Zorlukla beraber kolaylık** vardır",
+    "İnşirâh Suresi, 5-6. ayetler"
+   ],
+   [
+    "Ameller **niyetlere göredir**; güzel niyet sıradan işi ibadete çevirir",
+    "Riyâzü's-Sâlihîn, 1 (Buhârî, Müslim)"
+   ]
+  ],
+  "merak": "İnsanların çoğunun kıymetini bilmediği iki nimet nedir?",
+  "rozet": "6 HATIRLATMA"
+ },
+ {
   "baslik": "Sabahı bereketli kılan 6 sünnet",
   "ust": "Güne başlarken",
   "kapak": "Sabah bunları yap",

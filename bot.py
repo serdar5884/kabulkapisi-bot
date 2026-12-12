@@ -314,10 +314,15 @@ def liste_gonderi(gun, secim=None):
     k = os.path.join(brand.OUT_DIR, f"liste_{gun}")
     os.makedirs(k, exist_ok=True)
     lst = liste_kart.liste(os.path.join(k, "liste.jpg"), p["ust"], p["baslik"], p["maddeler"], p.get("dipnot"))
-    kap = liste_kart.kapak(os.path.join(k, "kapak.jpg"), p["ust"], p["kapak"], p.get("soru", "Hangileri?"))
-    mp4 = liste_kart.reel(lst, kap, os.path.join(k, "liste.mp4"), muzik_bas=gun.toordinal())
+    if p.get("kademeli"):   # merak sorulu kapak + maddelerin birer birer açıldığı Reels
+        kap = liste_kart.kapak_soru(os.path.join(k, "kapak.jpg"), p["ust"], p["merak"], p.get("rozet", f"{len(p['maddeler'])} BİLGİ"))
+        mp4 = liste_kart.reel_kademeli(os.path.join(k, "kare"), p["ust"], p["baslik"], p["maddeler"], p.get("dipnot"),
+                                       os.path.join(k, "liste.mp4"), muzik_bas=gun.toordinal(), kapak_jpg=kap)
+    else:
+        kap = liste_kart.kapak(os.path.join(k, "kapak.jpg"), p["ust"], p["kapak"], p.get("soru", "Hangileri?"))
+        mp4 = liste_kart.reel(lst, kap, os.path.join(k, "liste.mp4"), muzik_bas=gun.toordinal())
     tags = list(dict.fromkeys(["#kabulkapisi"] + p.get("etiket", []) + ["#dua", "#amin"]))[:5]
-    cap = "\n\n".join([p["acilis"], "Yetişemediysen durdurup oku 👆\n📌 Kaydet, ihtiyacı olana gönder. Kaynaklar görselde.", p["yorum"], " ".join(tags)])
+    cap = "\n\n".join([p["acilis"], ("Cevabı videoda, sonuna kadar izle 👆" if p.get("kademeli") else "Yetişemediysen durdurup oku 👆") + "\n📌 Kaydet, ihtiyacı olana gönder. Kaynaklar görselde.", p["yorum"], " ".join(tags)])
     return kap, lst, mp4, cap
 
 

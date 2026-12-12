@@ -57,8 +57,8 @@ def _zengin(d, x, y, parcalar, f_ince, f_kalin, renk, en):
     return y
 
 
-def liste(path, ust, baslik, maddeler, dipnot=None):
-    """maddeler: [(metin_with_**kalın**, kaynak), ...]"""
+def liste(path, ust, baslik, maddeler, dipnot=None, gorunur=None):
+    """maddeler: [(metin_with_**kalın**, kaynak), ...]; gorunur=k ise yalnız ilk k madde çizilir (yerleşim aynı kalır)."""
     img = _zemin()
     d = ImageDraw.Draw(img, "RGBA")
     _orta(d, 110, _ust(ust), nf("bold", 32), ZUMRUT)
@@ -87,6 +87,9 @@ def liste(path, ust, baslik, maddeler, dipnot=None):
             break
     y += max(0, (alt_sinir - y - (sum(yuks) + bosluk * (n - 1))) // 2)   # kısa listeyi dikeyde ortala
     for i, ((m, k), hy) in enumerate(zip(maddeler, yuks)):
+        if gorunur is not None and i >= gorunur:
+            y += hy + bosluk
+            continue
         box = (70, y, W - 70, y + hy)
         _kutu(img, box)
         d = ImageDraw.Draw(img, "RGBA")
@@ -99,7 +102,7 @@ def liste(path, ust, baslik, maddeler, dipnot=None):
         d.text((205, yy + 4), k, font=fs, fill=ZUMRUT)
         y += hy + bosluk
     d = ImageDraw.Draw(img, "RGBA")
-    if dipnot:
+    if dipnot and (gorunur is None or gorunur >= n):
         fd = nf("medium", 30)
         yy = H - 205
         for ln in _wrap(d, dipnot, fd, W - 200):
@@ -182,6 +185,83 @@ def reel(liste_jpg, kapak_jpg, out, sure=9, muzik_bas=47):
            "-map", "0:v", "-map", "1:a", "-t", str(sure), "-c:v", "libx264", "-preset", "veryfast",
            "-tune", "stillimage", "-crf", "20", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k",
            "-movflags", "+faststart", out]
+    subprocess.run(cmd, check=True)
+    return out
+
+
+def kapak_soru(path, ust, soru, rozet="6 BİLGİ", cagri="Cevap videoda"):
+    """Merak kapağı: listenin en şaşırtıcı maddesinden büyük soru + madde sayısı rozeti (güvenli bölge 1080x1440)."""
+    img = _zemin()
+    kat = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    kd = ImageDraw.Draw(kat)
+    fq = nf("black", 900)
+    l, t, r, b = kd.textbbox((0, 0), "?", font=fq)
+    kd.text(((W - (r - l)) / 2 - l, 520 - t), "?", font=fq, fill=ZUMRUT + (22,))
+    img.alpha_composite(kat)
+    d = ImageDraw.Draw(img, "RGBA")
+    _orta(d, 330, _ust(ust), nf("bold", 40), ZUMRUT)
+    # rozet
+    fr = nf("black", 46)
+    rw = d.textlength(rozet, font=fr) + 90
+    rx, ry = (W - rw) / 2, 410
+    d.rounded_rectangle([rx, ry, rx + rw, ry + 84], radius=42, fill=ZUMRUT)
+    l, t, r, b = d.textbbox((0, 0), rozet, font=fr)
+    d.text((rx + 45 - l, ry + (84 - (b - t)) / 2 - t), rozet, font=fr, fill=BEYAZ)
+    # büyük soru
+    for bs in range(104, 56, -4):
+        ft = nf("black", bs)
+        satir = _wrap(d, soru, ft, W - 160)
+        if all(d.textlength(x, font=ft) <= W - 160 for x in satir) and len(satir) <= 5:
+            break
+    lh = int(bs * 1.18)
+    y = 900 - len(satir) * lh // 2
+    for ln in satir:
+        _orta(d, y, ln, ft, METIN)
+        y += lh
+    _sus(d, y + 40, 200, ZUMRUT)
+    # çağrı + aşağı ok
+    fc = nf("bold", 50)
+    cw = d.textlength(cagri, font=fc)
+    cx, cy = (W - cw - 60) / 2, y + 100
+    d.text((cx, cy), cagri, font=fc, fill=ZUMRUT)
+    ax, ay = cx + cw + 30, cy + 8
+    d.line([(ax + 12, ay), (ax + 12, ay + 34)], fill=ZUMRUT, width=6)
+    d.polygon([(ax, ay + 28), (ax + 24, ay + 28), (ax + 12, ay + 48)], fill=ZUMRUT)
+    _orta(d, 1600, HANDLE, nf("bold", 36), ZUMRUT)
+    img.convert("RGB").save(path, "JPEG", quality=94)
+    return path
+
+
+def reel_kademeli(path_on, ust, baslik, maddeler, dipnot, out, muzik_bas=47, kapak_jpg=None, kapak_sure=2.2, bas=1.4, adim=3.2, son=5.0, gecis=0.45):
+    """Maddelerin birer birer açıldığı Reels: başlık, sonra her madde sırayla, sonunda tam liste."""
+    import subprocess
+    import muzik as _mz
+    n = len(maddeler)
+    kareler = []
+    for k in range(n + 1):
+        p = f"{path_on}_{k}.jpg"
+        liste(p, ust, baslik, maddeler, dipnot, gorunur=k)
+        kareler.append(p)
+    sureler = [bas] + [adim] * (n - 1) + [son]
+    if kapak_jpg:   # video aynı merak sorusuyla açılır
+        kareler.insert(0, kapak_jpg)
+        sureler.insert(0, kapak_sure)
+    toplam = sum(sureler) + gecis
+    muzik, mbas = _mz.sec(muzik_bas)
+    cmd = ["ffmpeg", "-loglevel", "error", "-y"]
+    for p, s_ in zip(kareler, sureler):
+        cmd += ["-loop", "1", "-framerate", "30", "-t", f"{s_ + gecis:.2f}", "-i", p]
+    cmd += ["-ss", str(mbas), "-t", f"{toplam:.2f}", "-i", muzik]
+    fc, onceki, ofs = [], "[0:v]", 0.0
+    for i in range(1, len(kareler)):
+        ofs += sureler[i - 1]
+        fc.append(f"{onceki}[{i}:v]xfade=transition=fade:duration={gecis}:offset={ofs:.2f}[v{i}]")
+        onceki = f"[v{i}]"
+    fc.append(f"{onceki}scale=1080:1920,format=yuv420p[vout]")
+    fc.append(f"[{len(kareler)}:a]afade=t=out:st={toplam - 1.5:.2f}:d=1.5[aout]")
+    cmd += ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{toplam:.2f}",
+            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+            "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)
     return out
 

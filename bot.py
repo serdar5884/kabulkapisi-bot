@@ -267,6 +267,7 @@ LISTE_BASLANGIC = date(2026, 11, 25)
 LISTE_GUNLER_ESKI = {0, 2, 4}                     # 10 Aralık 2026'ya kadar: Pzt, Çar, Cum
 LISTE_DEGISIM = date(2026, 12, 10)                 # bu günden itibaren haftada 5 gün
 LISTE_GUNLER = {int(x) for x in os.getenv("LISTE_GUNLER", "0,1,2,3,4").split(",") if x.strip()}   # Pzt–Cum
+LISTE_HERGUN = date(2026, 12, 12)                  # bu günden itibaren hafta sonu dahil her gün
 
 
 def dua_reel_sabit_video(gorsel, out, gun, parca=3, sure=4.0):
@@ -287,6 +288,8 @@ def dua_reel_sabit_video(gorsel, out, gun, parca=3, sure=4.0):
 
 
 def _gunler(gun):
+    if gun >= LISTE_HERGUN:
+        return {0, 1, 2, 3, 4, 5, 6}
     return LISTE_GUNLER_ESKI if gun < LISTE_DEGISIM else LISTE_GUNLER
 
 

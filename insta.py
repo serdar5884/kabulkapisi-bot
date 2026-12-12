@@ -41,22 +41,50 @@ def enabled():
 
 
 # ---------------------------------------------------------------------------
+# Instagram'ın geçici hata kodları: istek sınırı (4, 17, 32, 613), geçici servis hatası (1, 2)
+_GECICI_KODLAR = {1, 2, 4, 17, 32, 341, 613}
+
+
+class IGHata(RuntimeError):
+    def __init__(self, msg, kod=None, gecici=False):
+        super().__init__(msg)
+        self.kod = kod
+        self.gecici = gecici
+
+
 def _check(r, what):
     try:
         j = r.json()
     except Exception:
         j = {}
     if not r.ok or "error" in j:
-        raise RuntimeError(f"{what} başarısız: {r.status_code} {j.get('error', r.text[:300])}")
+        err = j.get("error", r.text[:300])
+        kod = err.get("code") if isinstance(err, dict) else None
+        gecici = r.status_code >= 500 or (isinstance(err, dict) and bool(err.get("is_transient"))) \
+            or kod in _GECICI_KODLAR
+        raise IGHata(f"{what} başarısız: {r.status_code} {err}", kod, gecici)
     return j
 
 
-def upload_public(path):
-    """Görseli imgbb'ye yükler, herkese açık doğrudan linkini döndürür (24 saat sonra silinir)."""
+def _gecici_mi(e):
+    """İstek sınırı, geçici servis hatası veya bağlantı kopması mı? (bekleyip yeniden denemeye değer)"""
+    return isinstance(e, requests.RequestException) or (isinstance(e, IGHata) and e.gecici)
+
+
+def upload_public(path, deneme=3):
+    """Görseli imgbb'ye yükler, herkese açık doğrudan linkini döndürür (24 saat sonra silinir).
+    imgbb bazen bağlantıyı reddediyor: birkaç kez bekleyip yeniden dener."""
     with open(path, "rb") as f:
         data = {"key": IMGBB_KEY, "image": base64.b64encode(f.read()).decode(), "expiration": 86400}
-    r = requests.post("https://api.imgbb.com/1/upload", data=data, timeout=60)
-    return _check(r, "imgbb yükleme")["data"]["url"]
+    for i in range(deneme):
+        try:
+            r = requests.post("https://api.imgbb.com/1/upload", data=data, timeout=60)
+            return _check(r, "imgbb yükleme")["data"]["url"]
+        except Exception as e:
+            if i == deneme - 1 or not _gecici_mi(e):
+                raise
+            print(f"[insta] imgbb yüklemesi olmadı ({e}); {15 * (i + 1)} sn sonra yeniden denenecek")
+            time.sleep(15 * (i + 1))
 
 
 def _user_id():
@@ -161,17 +189,30 @@ def refresh_token():
 RUPLOAD = "https://rupload.facebook.com/ig-api-upload/" + _VER
 
 
-def _wait_long(container_id, tries=60, sleep=5):
-    for _ in range(tries):
-        r = requests.get(f"{API}/{container_id}",
-                         params={"fields": "status_code,status", "access_token": IG_TOKEN}, timeout=30)
-        j = _check(r, "durum sorgusu")
+def _wait_long(container_id, sure=900):
+    """Video işlenene kadar seyrek sorgular (istek sınırını zorlamamak için 10-20 sn arayla).
+    İstek sınırı ya da bağlantı hatası gelirse videoyu baştan yüklemez, bekleyip yeniden sorar."""
+    bitis = time.time() + sure
+    bekle = 10
+    time.sleep(bekle)
+    while time.time() < bitis:
+        try:
+            r = requests.get(f"{API}/{container_id}",
+                             params={"fields": "status_code,status", "access_token": IG_TOKEN}, timeout=30)
+            j = _check(r, "durum sorgusu")
+        except Exception as e:
+            if not _gecici_mi(e):
+                raise
+            print(f"[insta] durum sorgusu geçici hata verdi ({e}); 60 sn sonra yeniden sorulacak")
+            time.sleep(60)
+            continue
         st = j.get("status_code")
         if st == "FINISHED":
             return
         if st in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Instagram videoyu işleyemedi: {st} {j.get('status', '')}")
-        time.sleep(sleep)
+        bekle = min(bekle + 5, 20)
+        time.sleep(bekle)
     raise RuntimeError("Instagram video işleme zaman aşımı")
 
 
@@ -181,7 +222,11 @@ def reel_container(video_path, caption, cover_path=None):
     data = {"media_type": "REELS", "upload_type": "resumable", "caption": caption,
             "share_to_feed": "true", "access_token": IG_TOKEN}
     if cover_path:
-        data["cover_url"] = upload_public(cover_path)
+        try:
+            data["cover_url"] = upload_public(cover_path)
+        except Exception as e:   # kapak yüklenemezse paylaşımı düşürme: videonun ilk karesi kapak olur
+            print(f"::warning::[insta] kapak yüklenemedi ({e}); videonun ilk karesi kapak yapılacak")
+            data["thumb_offset"] = "0"
     r = requests.post(f"{API}/{uid}/media", timeout=60, data=data)
     j = _check(r, "reels kapsayıcısı")
     cid = j["id"]
@@ -228,8 +273,9 @@ def publish_reel(video_path, caption, cover_path=None, deneme=3):
         except Exception as e:
             if i == deneme - 1:
                 raise
-            print(f"[insta] video yüklenemedi ({e}); {20 * (i + 1)} sn sonra yeniden denenecek")
-            time.sleep(20 * (i + 1))
+            bekle = (90 if _gecici_mi(e) else 20) * (i + 1)   # istek sınırında daha uzun bekle
+            print(f"[insta] video yüklenemedi ({e}); {bekle} sn sonra yeniden denenecek")
+            time.sleep(bekle)
     for i in range(2):   # yayınlama zaman aşımına uğrarsa önce gerçekten yayınlanıp yayınlanmadığına bak
         try:
             r = requests.post(f"{API}/{uid}/media_publish", timeout=60,
@@ -237,7 +283,7 @@ def publish_reel(video_path, caption, cover_path=None, deneme=3):
             mid = _check(r, "reels yayınlama")["id"]
             break
         except Exception as e:
-            time.sleep(20)
+            time.sleep(60 if _gecici_mi(e) else 20)
             var = yakinda_paylasildi(caption)
             if var:
                 print(f"[insta] yayınlama hata verdi ama gönderi yayında ({var}); tekrar paylaşılmayacak")

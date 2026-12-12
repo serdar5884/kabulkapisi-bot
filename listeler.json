@@ -864,6 +864,221 @@
   "rozet": "6 HATIRLATMA"
  },
  {
+  "ust": "Kur'an'da geçen",
+  "baslik": "6 hayvan ve kıssası",
+  "kapak": "Kur'an'da geçen hayvanlar",
+  "soru": "Hangileri?",
+  "acilis": "🐦 Kur'an-ı Kerim'de anılan 6 hayvan ve kıssaları, ayetleriyle.",
+  "yorum": "Hangisinin kıssasını biliyordun? Yorumlara yaz 👇",
+  "etiket": [
+   "#kuran",
+   "#kıssa",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim yarattıklarına ibretle bakmayı nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "**Hüdhüd** kuşu, Sebe melikesinin haberini Hz. Süleyman'a getirdi",
+    "Neml Suresi, 20-22. ayetler"
+   ],
+   [
+    "**Bal arısı**, Rabbinin ilhamıyla dağlarda, ağaçlarda ve çardaklarda yuva yapar",
+    "Nahl Suresi, 68-69. ayetler"
+   ],
+   [
+    "Bir **karınca** topluluğunu uyardı; Hz. Süleyman bu söze gülümseyip şükretti",
+    "Neml Suresi, 18-19. ayetler"
+   ],
+   [
+    "İnsanlara **devenin nasıl yaratıldığına** bakmaları söylenir",
+    "Gâşiye Suresi, 17. ayet"
+   ],
+   [
+    "Kâbe'yi yıkmaya gelen **fil ordusunun** akıbeti ibret olarak anlatılır",
+    "Fîl Suresi, 1-5. ayetler"
+   ],
+   [
+    "Hz. Yusuf'un kardeşleri, babalarına **\"onu kurt yedi\"** diye yalan söyledi",
+    "Yûsuf Suresi, 13 ve 17. ayetler"
+   ]
+  ],
+  "merak": "Hz. Süleyman'a Sebe'den haber getiren hayvan hangisi?",
+  "rozet": "6 HAYVAN"
+ },
+ {
+  "ust": "Kur'an'da geçen",
+  "baslik": "6 meyve ve nimet",
+  "kapak": "Kur'an'da geçen nimetler",
+  "soru": "Hangileri?",
+  "acilis": "🍇 Kur'an-ı Kerim'de anılan 6 meyve ve nimet, ayetleriyle.",
+  "yorum": "Sofrandan hangisi eksik olmaz? Yorumlara yaz 👇",
+  "etiket": [
+   "#kuran",
+   "#nimet",
+   "#şükür"
+  ],
+  "dipnot": "Rabbim nimetlerinin kıymetini bilip şükretmeyi nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "**Zeytin** \"mübarek bir ağaç\" diye anılır; yağı nur misalinde geçer",
+    "Nûr Suresi, 35. ayet"
+   ],
+   [
+    "Hz. Meryem'e doğum anında **taze hurma** rızık olarak verildi",
+    "Meryem Suresi, 25. ayet"
+   ],
+   [
+    "Allah **incir ve zeytin** üzerine yemin eder, insanın en güzel biçimde yaratıldığını bildirir",
+    "Tîn Suresi, 1-4. ayetler"
+   ],
+   [
+    "**Nar**, hem dünyadaki hem cennetteki nimetler arasında sayılır",
+    "En'âm Suresi, 99. ayet; Rahmân Suresi, 68. ayet"
+   ],
+   [
+    "**Üzüm bağları**, aynı suyla sulanıp farklı tat veren nimetlerdendir",
+    "Ra'd Suresi, 4. ayet"
+   ],
+   [
+    "Arıların ürettiği **balda insanlar için şifa** vardır",
+    "Nahl Suresi, 69. ayet"
+   ]
+  ],
+  "merak": "Kur'an'da üzerine yemin edilen iki meyve hangisi?",
+  "rozet": "6 NİMET"
+ },
+ {
+  "ust": "Kur'an ve kaynaklarıyla",
+  "baslik": "6 kutsal mekân ve ibadet yeri",
+  "kapak": "Kutsal mekânlar ve ibadet yerleri",
+  "soru": "Neresi?",
+  "acilis": "🕋 İslam'da özel yeri olan 6 mekân, ayet ve kaynaklarıyla.",
+  "yorum": "Hangisini ziyaret etmeyi en çok istersin? Yorumlara yaz 👇",
+  "etiket": [
+   "#kabe",
+   "#hac",
+   "#dinibilgiler"
+  ],
+  "dipnot": "Rabbim bu mübarek yerleri görmeyi nasip etsin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Mekke'deki **Kâbe**, insanlar için kurulan ilk ibadet evidir",
+    "Âl-i İmrân Suresi, 96. ayet"
+   ],
+   [
+    "**Mescid-i Nebevî**, ibadetin yanında ilim ve toplum hayatının da merkeziydi",
+    "TDV İslâm Ansiklopedisi, \"Mescid-i Nebevî\""
+   ],
+   [
+    "**Mescid-i Aksâ** ilk kıbledir; İsrâ yolculuğu oraya yapıldı",
+    "İsrâ Suresi, 1. ayet; Bakara Suresi, 144. ayet"
+   ],
+   [
+    "Kâbe'nin yanındaki **Makam-ı İbrâhim** namaz yeri edinilir",
+    "Bakara Suresi, 125. ayet"
+   ],
+   [
+    "Hacılar **Arafat**'tan ayrılınca Meş'ar-i Haram'da Allah'ı anarlar",
+    "Bakara Suresi, 198. ayet"
+   ],
+   [
+    "**Safa ve Merve** Allah'ın nişanelerindendir; sa'y Hz. Hâcer'in su arayışını hatırlatır",
+    "Bakara Suresi, 158. ayet; TDV İslâm Ansiklopedisi, \"Sa'y\""
+   ]
+  ],
+  "merak": "İnsanlar için kurulan ilk ibadet evi neresi?",
+  "rozet": "6 MEKÂN"
+ },
+ {
+  "ust": "Ayet ve hadislerle",
+  "baslik": "Ramazan, oruç ve bereket",
+  "kapak": "Ramazan ve orucun bereketi",
+  "soru": "Neler?",
+  "acilis": "🌙 Ramazan ve orucun bereketine dair 6 ayet ve hadis.",
+  "yorum": "Ramazan'da en çok neyi özlüyorsun? Yorumlara yaz 👇",
+  "etiket": [
+   "#ramazan",
+   "#oruç",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim bizi Ramazan'a ulaştırsın, oruçlarımızı kabul eylesin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "Oruç, **takvaya ulaşmanız** için farz kılındı",
+    "Bakara Suresi, 183. ayet"
+   ],
+   [
+    "**Sahur** yemeği yiyin; sahurda bereket vardır",
+    "Riyâzü's-Sâlihîn, 1234 (Buhârî, Müslim)"
+   ],
+   [
+    "Oruçlunun iki sevinci vardır: biri **iftar ederken**, diğeri Rabbine kavuşunca",
+    "Riyâzü's-Sâlihîn, 1220 (Buhârî, Müslim)"
+   ],
+   [
+    "**Kadir Gecesi** bin aydan hayırlıdır",
+    "Kadr Suresi, 3. ayet"
+   ],
+   [
+    "Ramazan gecelerini **inanarak ve sevabını umarak** ihya edenin geçmiş günahları bağışlanır",
+    "Riyâzü's-Sâlihîn, 1192 (Buhârî, Müslim)"
+   ],
+   [
+    "Bir **oruçluya iftar ettiren**, onun sevabı kadar sevap kazanır",
+    "Riyâzü's-Sâlihîn, 1270 (Tirmizî)"
+   ]
+  ],
+  "merak": "Hangi yemekte bereket olduğu bildirildi?",
+  "rozet": "6 BEREKET"
+ },
+ {
+  "ust": "Ayet ve hadislerle",
+  "baslik": "Aile, ebeveyn ve toplum için 6 öğüt",
+  "kapak": "Aile ve toplum için öğütler",
+  "soru": "Neler?",
+  "acilis": "🏡 Aile, anne-baba ve toplum hayatı için 6 öğüt, ayet ve hadisleriyle.",
+  "yorum": "Bugün kimin gönlünü alacaksın? Yorumlara yaz 👇",
+  "etiket": [
+   "#aile",
+   "#anne",
+   "#hadis"
+  ],
+  "dipnot": "Rabbim ailemize huzur, gönüllerimize yakınlık versin. Âmin.",
+  "kademeli": true,
+  "maddeler": [
+   [
+    "İyiliğe en layık kimdir sorusuna **üç kez \"annen\"**, sonra \"baban\" cevabı verildi",
+    "Riyâzü's-Sâlihîn, 314 (Buhârî, Müslim)"
+   ],
+   [
+    "Rızkının bol, ömrünün uzun olmasını isteyen **akrabalık bağlarını** gözetsin",
+    "Riyâzü's-Sâlihîn, 317 (Buhârî, Müslim)"
+   ],
+   [
+    "**İsim bir müjdedir**: Hz. Yahya'nın adını bizzat Allah müjdeledi",
+    "Meryem Suresi, 7. ayet"
+   ],
+   [
+    "En hayırlınız **hanımlarına en güzel davrananınızdır**",
+    "Riyâzü's-Sâlihîn, 276 (Tirmizî)"
+   ],
+   [
+    "Birinin hakkına girdiysen, o gün gelmeden **bugün helalleş**",
+    "Riyâzü's-Sâlihîn, 208 (Buhârî)"
+   ],
+   [
+    "Birbirinizi sevmeniz için **aranızda selamı yayın**",
+    "Riyâzü's-Sâlihîn, 851 (Müslim)"
+   ]
+  ],
+  "merak": "İyiliğe en layık kişi sorulunca kaç kez \"annen\" denildi?",
+  "rozet": "6 ÖĞÜT"
+ },
+ {
   "baslik": "Sabahı bereketli kılan 6 sünnet",
   "ust": "Güne başlarken",
   "kapak": "Sabah bunları yap",

@@ -1,0 +1,46 @@
+name: 2027 takvim Reels (12 Aralik 15:00 TR, tek sefer)
+on:
+  push:
+    branches: [ornek-video]
+    paths: [takvim2027/paylas.py]
+permissions:
+  contents: write
+concurrency:
+  group: takvim2027
+  cancel-in-progress: false
+jobs:
+  bekle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: 09:00 UTC'ye kadar bekle
+        run: |
+          h=$(( $(date -u -d '2026-12-12 09:00:00' +%s) - $(date -u +%s) ))
+          echo "bekleme: $h sn"; [ $h -gt 0 ] && sleep $h || true
+  paylas:
+    needs: bekle
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: 12:00 UTC (15:00 TR) bekle
+        run: |
+          h=$(( $(date -u -d '2026-12-12 12:00:00' +%s) - $(date -u +%s) ))
+          echo "bekleme: $h sn"; [ $h -gt 0 ] && sleep $h || true
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -r requirements.txt
+      - name: Reels paylas
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          IMGBB_API_KEY: ${{ secrets.IMGBB_API_KEY }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: |
+          python takvim2027/paylas.py 2>&1 | sed -E 's/(access_token=)[^& ]+/\1***/g' > takvim2027/paylas_log.txt || true
+          cat takvim2027/paylas_log.txt
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git pull -q --rebase || true
+          git add takvim2027/paylas_log.txt; git commit -m "takvim2027 paylas log [skip ci]"; git push

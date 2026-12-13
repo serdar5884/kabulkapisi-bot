@@ -1,28 +1,41 @@
 """Kabul Kapısı: aynı duayla duaya uygun ses örnekleri (paylaşım yok, sadece mp3 üretir).
 GitHub Actions'ta elle çalıştırılmak için. Google sesleri GOOGLE_TTS_API_KEY ister; yoksa yalnız Edge örnekleri çıkar."""
-import asyncio, base64, html, json, os, re, subprocess, sys, urllib.request
+import asyncio, base64, html, json, os, re, subprocess, sys, urllib.error, urllib.request
 
 METIN = os.environ.get("METIN", "").strip() or json.load(open("dualar.json", encoding="utf-8"))["ozel"][2]["metin"]
 MUZIK, CIKTI = "ses/muzik.mp3", "ses_ornekleri"
-GOOGLE = [("1-google-wavenet-b-erkek", "tr-TR-Wavenet-B", 0.85, -2.0),
-          ("2-google-wavenet-e-erkek", "tr-TR-Wavenet-E", 0.85, -3.0),
-          ("3-google-wavenet-b-cok-agir", "tr-TR-Wavenet-B", 0.78, -4.5)]
-EDGE = [("4-edge-ahmet-erkek", "tr-TR-AhmetNeural", "-15%", "-4Hz")]
+# (ad, ses, hız, perde) — Chirp 3 HD sesleri perde ve SSML almaz, düz metinle okunur
+GOOGLE = [("2b-wavenet-e-son-yavas", "tr-TR-Wavenet-E", 0.85, -3.0),
+          ("5-chirp-charon", "tr-TR-Chirp3-HD-Charon", 0.88, None),
+          ("6-chirp-orus", "tr-TR-Chirp3-HD-Orus", 0.88, None),
+          ("7-chirp-algenib", "tr-TR-Chirp3-HD-Algenib", 0.88, None),
+          ("8-chirp-iapetus", "tr-TR-Chirp3-HD-Iapetus", 0.88, None)]
+EDGE = []
 
 
-def ssml(m):   # cümle sonlarında kısa, ağırbaşlı duraklar
-    m = html.escape(m)
+def ssml(m):   # cümle sonlarında ağırbaşlı duraklar; duanın son iki kelimesi ("ihsan eyle") uzatılarak, yavaş okunur
+    m = html.escape(m.strip())
+    son = re.search(r"(\S+\s+\S+?)([.!?]*)$", m)
+    if son:
+        m = m[:son.start()] + '<break time="200ms"/><prosody rate="68%">' + son.group(1) + "</prosody>" + son.group(2)
     m = re.sub(r"([.!?])\s+", r'\1 <break time="650ms"/> ', m)
     return "<speak>" + re.sub(r",\s+", ', <break time="250ms"/> ', m) + "</speak>"
 
 
 def google(ses, hiz, perde, yol):
-    g = {"input": {"ssml": ssml(METIN)}, "voice": {"languageCode": "tr-TR", "name": ses},
-         "audioConfig": {"audioEncoding": "MP3", "speakingRate": hiz, "pitch": perde}}
+    ac = {"audioEncoding": "MP3", "speakingRate": hiz}
+    if perde is None:
+        g = {"input": {"text": METIN}}
+    else:
+        g, ac["pitch"] = {"input": {"ssml": ssml(METIN)}}, perde
+    g.update({"voice": {"languageCode": "tr-TR", "name": ses}, "audioConfig": ac})
     r = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize?key=" + os.environ["GOOGLE_TTS_API_KEY"],
                                data=json.dumps(g).encode(), headers={"Content-Type": "application/json"})
     with open(yol, "wb") as f:
-        f.write(base64.b64decode(json.load(urllib.request.urlopen(r, timeout=60))["audioContent"]))
+        try:
+            f.write(base64.b64decode(json.load(urllib.request.urlopen(r, timeout=60))["audioContent"]))
+        except urllib.error.HTTPError as e:   # anahtarlı adres yazdırılmaz, yalnız hata gövdesi
+            raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='ignore')[:200]}")
 
 
 def edge(ses, hiz, ton, yol):
@@ -56,4 +69,4 @@ for ad, yap in isler:
         karistir(ham, ad)
         os.remove(ham)
     except Exception as e:
-        print(ad, "olmadı:", type(e).__name__)
+        print(ad, "olmadı:", type(e).__name__, str(e)[:200])

@@ -1,0 +1,21 @@
+name: Ses ornekleri (paylasmaz)
+on:
+  workflow_dispatch:
+    inputs:
+      metin:
+        description: "Okunacak dua (bos = havuzdaki ornek dua)"
+        default: ""
+jobs:
+  ornek:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install edge-tts && (which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg))
+      - run: python ses_ornek.py
+        env:
+          METIN: ${{ inputs.metin }}
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with: {name: ses-ornekleri, path: ses_ornekleri/}

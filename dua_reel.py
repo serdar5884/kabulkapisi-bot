@@ -96,7 +96,12 @@ def reel(sayfa, out, sure=8, muzik_bas=47):
 def sabit(dua, tur, zemin, klasor, out, vakit=None, date=None, muzik_bas=47, parca=3, sure=4.0):
     """Animasyonsuz: aynı dua sayfası 3 parça x 4 sn (duasensin/şablon düzeni). Başa sarınca da aynısı görünür."""
     import subprocess
-    if os.getenv("TAM_EKRAN", "1") == "1":   # bulanık bantsız tam ekran sayfa + konu/kanca kapağı
+    if os.getenv("DUA_RENKLI", "1") == "1":   # her paylaşımda farklı renk + desen, merak sorulu kapak
+        import dua_tema
+        konu = konu_bul(dua, tur, vakit)
+        sira = (date.toordinal() if date else 0) * 2 + (0 if vakit == "ogle" else 1)
+        kapak, sayfa, _, _ = dua_tema.uret(dua, tur, konu, sira, klasor)
+    elif os.getenv("TAM_EKRAN", "1") == "1":   # bulanık bantsız tam ekran sayfa + konu/kanca kapağı
         os.makedirs(klasor, exist_ok=True)
         konu = konu_bul(dua, tur, vakit)
         sayfa = tam_ekran_sayfa(dua, zemin, os.path.join(klasor, "sayfa.jpg"), konu)
@@ -111,9 +116,15 @@ def sabit(dua, tur, zemin, klasor, out, vakit=None, date=None, muzik_bas=47, par
         girdiler += ["-loop", "1", "-framerate", "30", "-t", str(sure), "-i", sayfa]
         filtre += f"[{i}:v]scale=1080:1920,format=yuv420p,setsar=1[v{i}];"
     filtre += "".join(f"[v{i}]" for i in range(parca)) + f"concat=n={parca}:v=1:a=0[v]"
+    if os.getenv("DUA_RENKLI", "1") == "1":   # tek parça, yavaş yakınlaşma
+        n = int(toplam * 30)
+        girdiler = ["-loop", "1", "-framerate", "30", "-t", str(toplam), "-i", sayfa]
+        filtre = (f"[0:v]scale=1188:2112,zoompan=z='1+0.04*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
+                  f":d=1:s=1080x1920:fps=30,format=yuv420p,setsar=1[v]")
+        parca = 1
     cmd = ["ffmpeg", "-loglevel", "error", "-y", *girdiler, "-ss", str(muzik_bas), "-t", str(toplam), "-i", muzik,
            "-filter_complex", filtre, "-map", "[v]", "-map", f"{parca}:a", "-t", str(toplam),
-           "-c:v", "libx264", "-preset", "veryfast", "-tune", "stillimage", "-crf", "20",
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
            "-force_key_frames", ",".join(str(i * sure) for i in range(parca)),
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True)

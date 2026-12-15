@@ -268,6 +268,7 @@ LISTE_GUNLER_ESKI = {0, 2, 4}                     # 10 Aralık 2026'ya kadar: Pz
 LISTE_DEGISIM = date(2026, 12, 10)                 # bu günden itibaren haftada 5 gün
 LISTE_GUNLER = {int(x) for x in os.getenv("LISTE_GUNLER", "0,1,2,3,4").split(",") if x.strip()}   # Pzt–Cum
 LISTE_HERGUN = date(2026, 12, 12)                  # bu günden itibaren hafta sonu dahil her gün
+LISTE_SABAH = date(2026, 12, 16)                   # bu günden itibaren 07:00'de de liste (Cuma sabahı ve özel gün sabahı hariç)
 
 
 def dua_reel_sabit_video(gorsel, out, gun, parca=3, sure=4.0):
@@ -297,24 +298,36 @@ def liste_gunu(gun):
     return gun.weekday() in _gunler(gun) and gun >= LISTE_BASLANGIC
 
 
-def liste_sirasi(gun):
-    """Başlangıçtan bu güne kadar kaçıncı liste günü (sıra her liste gününde bir ilerler; plan değişince sıra kopmaz)."""
-    return sum(1 for i in range((gun - LISTE_BASLANGIC).days)
-               if (LISTE_BASLANGIC + timedelta(days=i)).weekday() in _gunler(LISTE_BASLANGIC + timedelta(days=i)))
+def sabah_liste_gunu(gun):
+    """07:00'de dua yerine liste çıkar mı: 16 Aralık 2026'dan itibaren; Cuma sabahı (Cuma kartı) ve özel gün sabahı hariç."""
+    if os.getenv("SABAH_LISTE", "1") != "1" or gun < LISTE_SABAH or gun.weekday() == 4:
+        return False
+    return not DB.get("ozel_gunler", {}).get(gun.isoformat(), {}).get("sabah")
 
 
-def liste_gonderi(gun, secim=None):
+def liste_sirasi(gun, vakit="ikindi"):
+    """Başlangıçtan bu ana kadar kaçıncı liste (her paylaşılan listede bir ilerler; plan değişince sıra kopmaz)."""
+    n = 0
+    for i in range((gun - LISTE_BASLANGIC).days):
+        g = LISTE_BASLANGIC + timedelta(days=i)
+        n += (g.weekday() in _gunler(g)) + sabah_liste_gunu(g)
+    if vakit == "ikindi" and sabah_liste_gunu(gun):
+        n += 1
+    return n
+
+
+def liste_gonderi(gun, secim=None, vakit="ikindi"):
     """Liste Reels'i: merak kapağı + tek uzun kaynaklı liste görseli. secim: başlıktan bir parça."""
     import liste_kart
     with open(os.path.join(HERE, "listeler.json"), encoding="utf-8") as f:
         posts = json.load(f)
-    p = posts[liste_sirasi(gun) % len(posts)]
+    p = posts[liste_sirasi(gun, vakit) % len(posts)]
     if secim:
         uy = [x for x in posts if secim.lower() in x["baslik"].lower()]
         if not uy:
             raise SystemExit(f"Liste bulunamadı: {secim}")
         p = uy[0]
-    k = os.path.join(brand.OUT_DIR, f"liste_{gun}")
+    k = os.path.join(brand.OUT_DIR, f"liste_{gun}_{vakit}")
     os.makedirs(k, exist_ok=True)
     lst = liste_kart.liste(os.path.join(k, "liste.jpg"), p["ust"], p["baslik"], p["maddeler"], p.get("dipnot"))
     if p.get("kademeli"):   # merak sorulu kapak + maddelerin birer birer açıldığı Reels
@@ -559,8 +572,9 @@ def main():
         with open(HISTORY_FILE, "w", encoding="utf-8") as f:
             json.dump({"paylasilanlar": son}, f)
         return
-    if vakit == "ikindi" and os.getenv("LISTE", "1") == "1" and liste_gunu(gun) and os.path.exists(os.path.join(HERE, "listeler.json")):
-        kap, lst, mp4, cap = liste_gonderi(gun)   # 17:00: kapak + liste Reels'i
+    sabah_lst = vakit == "sabah" and sabah_liste_gunu(gun)
+    if (vakit == "ikindi" and liste_gunu(gun) or sabah_lst) and os.getenv("LISTE", "1") == "1" and os.path.exists(os.path.join(HERE, "listeler.json")):
+        kap, lst, mp4, cap = liste_gonderi(gun, vakit=vakit)   # 07:00 ve 17:00: kapak + liste Reels'i
         print(f"--- {gun} {vakit} [liste] ---\n{cap}\n---")
         if DRY_RUN:
             print("DRY_RUN=1 -> paylaşılmadı:", mp4)

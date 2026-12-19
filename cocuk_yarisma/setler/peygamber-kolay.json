@@ -1,0 +1,28 @@
+{
+ "konu": "Peygamberimiz",
+ "seviye": "Kolay",
+ "giris": "Hazır mısın? Konumuz Peygamber Efendimiz! Kolay seviye, yirmi harf, yirmi soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Harf Harf Bilgi Yarışması'nın devamı için takip etmeyi unutma!",
+ "sorular": [
+  ["A", "A", "Peygamberimizin annesinin adı nedir?", "ÂMİNE", "Hazreti Âmine!"],
+  ["B", "Be", "Peygamberimizin müezzini, güzel sesiyle ezan okuyan sahabe kimdir?", "BİLÂL", "Hazreti Bilâl!"],
+  ["C", "Ce", "Peygamberimize Allah'tan vahiy getiren melek kimdir?", "CEBRÂİL", "Cebrâil!"],
+  ["E", "E", "Dürüstlüğü için Mekkeliler Peygamberimize hangi lakabı vermişti?", "EMÎN", "Emîn! Yani güvenilir kişi."],
+  ["F", "Fe", "Peygamberimizin soyunu devam ettiren, Hazreti Ali'nin eşi olan kızı kimdir?", "FÂTIMA", "Hazreti Fâtıma!"],
+  ["H", "He", "Peygamberimizin ilk eşi ve ona ilk iman eden kişi kimdir?", "HATİCE", "Hazreti Hatice!"],
+  ["İ", "İ", "Peygamberimizin insanlara tebliğ ettiği dinin adı nedir?", "İSLÂM", "İslâm!"],
+  ["K", "Ke", "Peygamberimize indirilen kutsal kitabın adı nedir?", "KUR'AN", "Kur'an-ı Kerim!"],
+  ["M", "Me", "Peygamberimizin hicret ettiği ve kabrinin bulunduğu şehir hangisidir?", "MEDİNE", "Medine!"],
+  ["N", "Ne", "Miraçta farz kılınan, günde beş vakit kıldığımız ibadet nedir?", "NAMAZ", "Namaz!"],
+  ["O", "O", "Hira Mağarası'nda inen ilk ayet hangi emirle başlar?", "OKU", "Oku!"],
+  ["P", "Pe", "Peygamberimiz haftanın hangi gününde doğdu?", "PAZARTESİ", "Pazartesi!"],
+  ["R", "Re", "Kur'an-ı Kerim hangi ayda inmeye başladı?", "RAMAZAN", "Ramazan ayında!"],
+  ["S", "Se", "Peygamberimizin sözlerine, davranışlarına ve yoluna ne denir?", "SÜNNET", "Sünnet!"],
+  ["Ş", "Şe", "Kıyamet günü Peygamberimizin müminler için Allah'tan af dilemesine ne denir?", "ŞEFAAT", "Şefaat!"],
+  ["T", "Te", "Peygamberimizin İslâm'a davet için gittiği ve taşlandığı şehir hangisidir?", "TÂİF", "Tâif!"],
+  ["U", "U", "Adını bir dağdan alan, Peygamberimizin yaralandığı savaş hangisidir?", "UHUD", "Uhud Savaşı!"],
+  ["V", "Ve", "Peygamberimizin hayatındaki son haccına ne ad verilir?", "VEDÂ HACCI", "Vedâ Haccı!"],
+  ["Y", "Ye", "Babası, o doğmadan vefat etti. Böyle doğan çocuğa ne denir?", "YETİM", "Yetim!"],
+  ["Z", "Ze", "Peygamberimizin ilk doğan kızı kimdir?", "ZEYNEB", "Hazreti Zeyneb!"]
+ ]
+}

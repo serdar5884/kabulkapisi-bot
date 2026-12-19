@@ -2,7 +2,7 @@ name: Cocuk yarisma sesleri (paylasmaz)
 on:
   push:
     branches: [cocuk-yarisma-ses]
-    paths: [cocuk_yarisma/metin.json, cocuk_yarisma/tts.py]
+    paths: [cocuk_yarisma/setler/**, cocuk_yarisma/tts.py]
 permissions:
   contents: write
 jobs:
@@ -16,5 +16,5 @@ jobs:
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add cocuk_yarisma/ses
+          git add cocuk_yarisma/ses_setler
           git commit -m "Cocuk yarisma ses ornekleri" && git push

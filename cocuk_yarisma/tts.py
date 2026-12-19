@@ -1,7 +1,7 @@
 """Kabul Kapısı çocuk bilgi yarışması: her satırı birkaç coşkulu erkek sesiyle okur (paylaşım yok)."""
 import base64, json, os, urllib.request, urllib.error
 M = json.load(open("cocuk_yarisma/metin.json", encoding="utf-8"))
-SATIR = {"giris": M["giris"], "cikis": M["cikis"]}
+SATIR = {"giris": M["giris"], "cikis": M["cikis"], "giris_bolum": M.get("giris_bolum", M["giris"])}
 for i, (_, ad, soru, _, cevap) in enumerate(M["sorular"], 1):
     SATIR[f"s{i:02d}"] = f"{ad}! {soru}"
     SATIR[f"c{i:02d}"] = cevap

@@ -1,0 +1,20 @@
+name: Cocuk yarisma sesleri (paylasmaz)
+on:
+  push:
+    branches: [cocuk-yarisma-ses]
+    paths: [cocuk_yarisma/metin.json, cocuk_yarisma/tts.py]
+permissions:
+  contents: write
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 cocuk_yarisma/tts.py
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add cocuk_yarisma/ses
+          git commit -m "Cocuk yarisma ses ornekleri" && git push

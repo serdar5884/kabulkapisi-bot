@@ -1,0 +1,120 @@
+{
+ "konu": "Peygamberimiz",
+ "seviye": "Orta",
+ "giris": "Hazır mısın? Bilgi Kapısı'na hoş geldin! Konumuz Peygamber Efendimiz, orta seviye! On altı harf, on altı soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Bilgi Kapısı'nın yeni bölümleri için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "A",
+   "A",
+   "Peygamberimizin babasının adı nedir?",
+   "ABDULLAH",
+   "Abdullah!"
+  ],
+  [
+   "B",
+   "Be",
+   "Müslümanların Mekkeli müşriklerle yaptığı ilk büyük savaş hangisidir?",
+   "BEDİR",
+   "Bedir Savaşı!"
+  ],
+  [
+   "C",
+   "Ce",
+   "Peygamberimizin hicret yolunda, Medine'ye varmadan önce kıldırdığı ilk haftalık namaz hangisidir?",
+   "CUMA",
+   "Cuma namazı!"
+  ],
+  [
+   "D",
+   "De",
+   "Mekke'de Müslümanların gizlice toplanıp Peygamberimizden ders aldığı ev hangisidir?",
+   "DÂRÜLERKAM",
+   "Dârülerkam! Yani Erkam'ın evi."
+  ],
+  [
+   "E",
+   "E",
+   "Müslüman olmadığı hâlde Peygamberimizi hep koruyan amcası kimdir?",
+   "EBÛ TÂLİB",
+   "Ebû Tâlib!"
+  ],
+  [
+   "F",
+   "Fe",
+   "Hicretin sekizinci yılında Mekke'nin Müslümanlarca alınmasına ne denir?",
+   "FETİH",
+   "Mekke'nin Fethi!"
+  ],
+  [
+   "G",
+   "Ge",
+   "Peygamberimizin bizzat katıldığı savaşlara ne ad verilir?",
+   "GAZVE",
+   "Gazve!"
+  ],
+  [
+   "H",
+   "He",
+   "Peygamberimizin Mekkelilerle yaptığı, sonunda büyük bir kazanca dönüşen barış antlaşması hangisidir?",
+   "HUDEYBİYE",
+   "Hudeybiye Antlaşması!"
+  ],
+  [
+   "İ",
+   "İ",
+   "Peygamberimizin küçük yaşta vefat eden oğlunun adı nedir?",
+   "İBRAHİM",
+   "İbrahim!"
+  ],
+  [
+   "K",
+   "Ke",
+   "Peygamberimizin hicrette Medine'ye varmadan yaptırdığı ilk mescit hangisidir?",
+   "KUBÂ",
+   "Kubâ Mescidi!"
+  ],
+  [
+   "M",
+   "Me",
+   "Peygamberimizin göklere yükseltildiği mucizevi yolculuğa ne denir?",
+   "MİRAÇ",
+   "Miraç!"
+  ],
+  [
+   "N",
+   "Ne",
+   "Müslümanlar Habeşistan'a hicret edince onları koruyan hükümdar kimdir?",
+   "NECÂŞÎ",
+   "Necâşî!"
+  ],
+  [
+   "R",
+   "Re",
+   "Peygamberimiz hangi ayda doğdu?",
+   "REBÎÜLEVVEL",
+   "Rebîülevvel ayında!"
+  ],
+  [
+   "S",
+   "Se",
+   "Hicrette Peygamberimizin Hazreti Ebû Bekir'le üç gün saklandığı mağara hangisidir?",
+   "SEVR",
+   "Sevr Mağarası!"
+  ],
+  [
+   "V",
+   "Ve",
+   "Allah'ın, peygamberlerine mesajını bildirmesine ne denir?",
+   "VAHİY",
+   "Vahiy!"
+  ],
+  [
+   "Y",
+   "Ye",
+   "Peygamberimiz hicret etmeden önce Medine'nin adı neydi?",
+   "YESRİB",
+   "Yesrib!"
+  ]
+ ]
+}

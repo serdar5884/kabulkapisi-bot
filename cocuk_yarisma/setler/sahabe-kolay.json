@@ -1,0 +1,85 @@
+{
+ "konu": "Sahabeler",
+ "seviye": "Kolay",
+ "giris": "Hazır mısın? Bilgi Kapısı'na hoş geldin! Konumuz Peygamberimizin sahabeleri, kolay seviye! On bir harf, on bir soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Bilgi Kapısı'nın yeni bölümleri için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "A",
+   "A",
+   "Peygamberimizin amcasının oğlu, ilk Müslüman olan çocuk kimdir?",
+   "ALİ",
+   "Hazreti Ali!"
+  ],
+  [
+   "B",
+   "Be",
+   "İşkence altında bile Allah birdir anlamında Ehad, Ehad diyen sahabe kimdir?",
+   "BİLÂL",
+   "Hazreti Bilâl!"
+  ],
+  [
+   "E",
+   "E",
+   "İlk halife ve hicrette Peygamberimizin yol arkadaşı kimdir?",
+   "EBÛ BEKİR",
+   "Hazreti Ebû Bekir!"
+  ],
+  [
+   "F",
+   "Fe",
+   "Hazreti Ömer'e verilen, hakla batılı ayıran anlamındaki lakap nedir?",
+   "FÂRÛK",
+   "Fârûk!"
+  ],
+  [
+   "H",
+   "He",
+   "Peygamberimizin amcası olan, şehitlerin efendisi denen sahabe kimdir?",
+   "HAMZA",
+   "Hazreti Hamza!"
+  ],
+  [
+   "M",
+   "Me",
+   "Mekke'den Medine'ye göç eden Müslümanlara ne denir?",
+   "MUHÂCİR",
+   "Muhâcir!"
+  ],
+  [
+   "O",
+   "O",
+   "Kur'an-ı Kerim'i çoğaltıp şehirlere gönderen üçüncü halife kimdir?",
+   "OSMAN",
+   "Hazreti Osman!"
+  ],
+  [
+   "Ö",
+   "Ö",
+   "Adaletiyle tanınan ikinci halife kimdir?",
+   "ÖMER",
+   "Hazreti Ömer!"
+  ],
+  [
+   "S",
+   "Se",
+   "Peygamberimizi görüp ona iman eden arkadaşlarına ne denir?",
+   "SAHABE",
+   "Sahabe!"
+  ],
+  [
+   "Ş",
+   "Şe",
+   "Allah yolunda canını veren kişiye ne denir?",
+   "ŞEHİT",
+   "Şehit!"
+  ],
+  [
+   "Z",
+   "Ze",
+   "Peygamberimizin evlatlığı olan, adı Kur'an'da geçen sahabe kimdir?",
+   "ZEYD",
+   "Hazreti Zeyd!"
+  ]
+ ]
+}

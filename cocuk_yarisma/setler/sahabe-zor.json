@@ -1,0 +1,85 @@
+{
+ "konu": "Sahabeler",
+ "seviye": "Zor",
+ "giris": "Hazır mısın? Bilgi Kapısı'na hoş geldin! Konumuz Peygamberimizin sahabeleri, zor seviye! On bir harf, on bir soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Bilgi Kapısı'nın yeni bölümleri için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "A",
+   "A",
+   "Mekke'de Kur'an'ı Kâbe'nin yanında açıkça ilk okuyan sahabe kimdir?",
+   "ABDULLAH",
+   "Abdullah bin Mes'ûd!"
+  ],
+  [
+   "B",
+   "Be",
+   "Bedir Savaşı'na katılan sahabelere ne denir?",
+   "BEDRÎ",
+   "Bedrîler!"
+  ],
+  [
+   "D",
+   "De",
+   "Peygamberimizin mektubunu Bizans imparatoruna götüren sahabe kimdir?",
+   "DİHYE",
+   "Dihye el-Kelbî!"
+  ],
+  [
+   "E",
+   "E",
+   "Peygamberimizin Medine'de evinde misafir kaldığı, kabri İstanbul'da olan sahabe kimdir?",
+   "EBÛ EYYÛB",
+   "Ebû Eyyûb el-Ensârî!"
+  ],
+  [
+   "H",
+   "He",
+   "Peygamberimizin sırlarını bilen, sır sahibi denen sahabe kimdir?",
+   "HUZEYFE",
+   "Huzeyfe bin Yemân!"
+  ],
+  [
+   "K",
+   "Ke",
+   "Tebük'e katılmadığı için pişman olan, tövbesi Kur'an'da bildirilen sahabe kimdir?",
+   "KA'B",
+   "Kâ'b bin Mâlik!"
+  ],
+  [
+   "M",
+   "Me",
+   "Peygamberimizin öğretmen ve kadı olarak Yemen'e gönderdiği sahabe kimdir?",
+   "MUÂZ",
+   "Muâz bin Cebel!"
+  ],
+  [
+   "S",
+   "Se",
+   "Allah yolunda ilk ok atan sahabe kimdir?",
+   "SA'D",
+   "Sa'd bin Ebû Vakkâs!"
+  ],
+  [
+   "Ş",
+   "Şe",
+   "Hazreti Hafsa'ya yazı öğreten okuma yazma bilen kadın sahabe kimdir?",
+   "ŞİFÂ",
+   "Şifâ binti Abdullah!"
+  ],
+  [
+   "T",
+   "Te",
+   "Uhud'da Peygamberimizi korurken eli sakat kalan sahabe kimdir?",
+   "TALHA",
+   "Talha bin Ubeydullah!"
+  ],
+  [
+   "Z",
+   "Ze",
+   "İki nur sahibi anlamında Hazreti Osman'a verilen lakap nedir?",
+   "ZİNNÛREYN",
+   "Zinnûreyn!"
+  ]
+ ]
+}

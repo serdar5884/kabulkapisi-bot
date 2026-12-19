@@ -1,0 +1,92 @@
+{
+ "konu": "Sahabeler",
+ "seviye": "Orta",
+ "giris": "Hazır mısın? Bilgi Kapısı'na hoş geldin! Konumuz Peygamberimizin sahabeleri, orta seviye! On iki harf, on iki soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Bilgi Kapısı'nın yeni bölümleri için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "A",
+   "A",
+   "Peygamberimizin hanımlarından, en çok hadis rivayet eden kadın sahabe kimdir?",
+   "ÂİŞE",
+   "Hazreti Âişe!"
+  ],
+  [
+   "C",
+   "Ce",
+   "Habeşistan'da Necâşî'nin huzurunda Müslümanlar adına konuşan sahabe kimdir?",
+   "CA'FER",
+   "Hazreti Ca'fer!"
+  ],
+  [
+   "E",
+   "E",
+   "En çok hadis rivayet eden sahabe kimdir?",
+   "EBÛ HÜREYRE",
+   "Ebû Hüreyre!"
+  ],
+  [
+   "H",
+   "He",
+   "Allah'ın kılıcı anlamında Seyfullah lakabıyla anılan komutan kimdir?",
+   "HÂLİD",
+   "Hâlid bin Velîd!"
+  ],
+  [
+   "İ",
+   "İ",
+   "Kur'an'ın tercümanı denen, Peygamberimizin amcasının oğlu kimdir?",
+   "İBN ABBÂS",
+   "Abdullah ibn Abbâs!"
+  ],
+  [
+   "M",
+   "Me",
+   "Medine'ye ilk öğretmen olarak gönderilen genç sahabe kimdir?",
+   "MUS'AB",
+   "Mus'ab bin Umeyr!"
+  ],
+  [
+   "N",
+   "Ne",
+   "Uhud'da Peygamberimizi kılıcıyla koruyan kadın sahabe kimdir?",
+   "NESÎBE",
+   "Nesîbe binti Kâ'b!"
+  ],
+  [
+   "R",
+   "Re",
+   "Peygamberimizin kızı, Hazreti Osman'ın ilk eşi kimdir?",
+   "RUKIYYE",
+   "Hazreti Rukıyye!"
+  ],
+  [
+   "S",
+   "Se",
+   "Medine'nin etrafına hendek kazılmasını öneren sahabe kimdir?",
+   "SELMÂN",
+   "Selmân-ı Fârisî!"
+  ],
+  [
+   "Ü",
+   "Ü",
+   "Peygamberimizin genç yaşta ordu komutanı yaptığı, Zeyd'in oğlu kimdir?",
+   "ÜSÂME",
+   "Üsâme bin Zeyd!"
+  ],
+  [
+   "Y",
+   "Ye",
+   "İslâm'ın ilk şehitlerinden, Ammâr'ın babası kimdir?",
+   "YÂSİR",
+   "Yâsir!"
+  ],
+  [
+   "Z",
+   "Ze",
+   "Kur'an'ın kitap hâlinde toplanmasını yürüten vahiy kâtibi kimdir?",
+   "ZEYD",
+   "Zeyd bin Sâbit!"
+  ]
+ ]
+}

@@ -1,26 +1,146 @@
 {
- "giris": "Hazır mısınız çocuklar? Yirmi harf, yirmi soru! Haydi başlayalım!",
- "cikis": "Tebrikler! Peki sen kaç harf bildin? Puanını hemen yorumlara yaz!",
+ "giris": "Hazır mısın? Yirmi harf, yirmi soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Harf Harf Bilgi Yarışması'nın devamı için takip etmeyi unutma!",
  "sorular": [
-  ["A", "A", "İlk insan ve ilk peygamber kimdir?", "ÂDEM", "Hazreti Âdem!"],
-  ["B", "Be", "Ramazan'ın sonunda kutladığımız, şeker dağıttığımız güne ne denir?", "BAYRAM", "Bayram!"],
-  ["C", "Ce", "Müslümanların birlikte namaz kıldığı yere ne denir?", "CAMİ", "Cami!"],
-  ["D", "De", "Ellerimizi açıp Allah'tan bir şey istemeye ne denir?", "DUA", "Dua!"],
-  ["E", "E", "Namaz vaktinin geldiğini minareden haber veren çağrıya ne denir?", "EZAN", "Ezan!"],
-  ["F", "Fe", "Kur'an-ı Kerim'in ilk suresi hangisidir?", "FÂTİHA", "Fâtiha suresi!"],
-  ["H", "He", "Kâbe'yi ziyaret ederek yapılan büyük ibadete ne denir?", "HAC", "Hac!"],
-  ["İ", "İ", "Kâbe'yi oğlu İsmail ile birlikte inşa eden peygamber kimdir?", "İBRAHİM", "Hazreti İbrahim!"],
-  ["K", "Ke", "Namaz kılarken yöneldiğimiz, Mekke'deki mübarek yapı hangisidir?", "KÂBE", "Kâbe!"],
-  ["L", "Le", "Kur'an'da oğluna güzel öğütler verdiği anlatılan bilge kişi kimdir?", "LOKMAN", "Hazreti Lokman!"],
-  ["M", "Me", "Peygamber Efendimiz hangi şehirde doğdu?", "MEKKE", "Mekke!"],
-  ["N", "Ne", "Allah'ın emriyle büyük bir gemi yapan peygamber kimdir?", "NUH", "Hazreti Nuh!"],
-  ["O", "O", "Ramazan ayında tuttuğumuz ibadete ne denir?", "ORUÇ", "Oruç!"],
-  ["P", "Pe", "Allah'ın mesajını insanlara ulaştıran seçilmiş kişilere ne denir?", "PEYGAMBER", "Peygamber!"],
-  ["R", "Re", "On bir ayın sultanı denen, oruç tuttuğumuz ay hangisidir?", "RAMAZAN", "Ramazan!"],
-  ["S", "Se", "İhtiyacı olana gönülden yapılan yardıma ne denir?", "SADAKA", "Sadaka!"],
-  ["Ş", "Şe", "Allah'a verdiği nimetler için teşekkür etmeye ne denir?", "ŞÜKÜR", "Şükür!"],
-  ["T", "Te", "Ramazan gecelerinde yatsıdan sonra kılınan namaza ne denir?", "TERÂVİH", "Terâvih namazı!"],
-  ["Y", "Ye", "Balığın karnında Allah'a dua eden peygamber kimdir?", "YUNUS", "Hazreti Yunus!"],
-  ["Z", "Ze", "Kâbe'nin yakınından çıkan mübarek suya ne denir?", "ZEMZEM", "Zemzem suyu!"]
+  [
+   "A",
+   "A",
+   "İlk insan ve ilk peygamber kimdir?",
+   "ÂDEM",
+   "Hazreti Âdem!"
+  ],
+  [
+   "B",
+   "Be",
+   "Ramazan'ın sonunda kutladığımız, şeker dağıttığımız güne ne denir?",
+   "BAYRAM",
+   "Bayram!"
+  ],
+  [
+   "C",
+   "Ce",
+   "Müslümanların birlikte namaz kıldığı yere ne denir?",
+   "CAMİ",
+   "Cami!"
+  ],
+  [
+   "D",
+   "De",
+   "Ellerimizi açıp Allah'tan bir şey istemeye ne denir?",
+   "DUA",
+   "Dua!"
+  ],
+  [
+   "E",
+   "E",
+   "Namaz vaktinin geldiğini minareden haber veren çağrıya ne denir?",
+   "EZAN",
+   "Ezan!"
+  ],
+  [
+   "F",
+   "Fe",
+   "Kur'an-ı Kerim'in ilk suresi hangisidir?",
+   "FÂTİHA",
+   "Fâtiha suresi!"
+  ],
+  [
+   "H",
+   "He",
+   "Kâbe'yi ziyaret ederek yapılan büyük ibadete ne denir?",
+   "HAC",
+   "Hac!"
+  ],
+  [
+   "İ",
+   "İ",
+   "Kâbe'yi oğlu İsmail ile birlikte inşa eden peygamber kimdir?",
+   "İBRAHİM",
+   "Hazreti İbrahim!"
+  ],
+  [
+   "K",
+   "Ke",
+   "Namaz kılarken yöneldiğimiz, Mekke'deki mübarek yapı hangisidir?",
+   "KÂBE",
+   "Kâbe!"
+  ],
+  [
+   "L",
+   "Le",
+   "Kur'an'da oğluna güzel öğütler verdiği anlatılan bilge kişi kimdir?",
+   "LOKMAN",
+   "Hazreti Lokman!"
+  ],
+  [
+   "M",
+   "Me",
+   "Peygamber Efendimiz hangi şehirde doğdu?",
+   "MEKKE",
+   "Mekke!"
+  ],
+  [
+   "N",
+   "Ne",
+   "Allah'ın emriyle büyük bir gemi yapan peygamber kimdir?",
+   "NUH",
+   "Hazreti Nuh!"
+  ],
+  [
+   "O",
+   "O",
+   "Ramazan ayında tuttuğumuz ibadete ne denir?",
+   "ORUÇ",
+   "Oruç!"
+  ],
+  [
+   "P",
+   "Pe",
+   "Allah'ın mesajını insanlara ulaştıran seçilmiş kişilere ne denir?",
+   "PEYGAMBER",
+   "Peygamber!"
+  ],
+  [
+   "R",
+   "Re",
+   "On bir ayın sultanı denen, oruç tuttuğumuz ay hangisidir?",
+   "RAMAZAN",
+   "Ramazan!"
+  ],
+  [
+   "S",
+   "Se",
+   "İhtiyacı olana gönülden yapılan yardıma ne denir?",
+   "SADAKA",
+   "Sadaka!"
+  ],
+  [
+   "Ş",
+   "Şe",
+   "Allah'a verdiği nimetler için teşekkür etmeye ne denir?",
+   "ŞÜKÜR",
+   "Şükür!"
+  ],
+  [
+   "T",
+   "Te",
+   "Ramazan gecelerinde yatsıdan sonra kılınan namaza ne denir?",
+   "TERÂVİH",
+   "Terâvih namazı!"
+  ],
+  [
+   "Y",
+   "Ye",
+   "Balığın karnında Allah'a dua eden peygamber kimdir?",
+   "YUNUS",
+   "Hazreti Yunus!"
+  ],
+  [
+   "Z",
+   "Ze",
+   "Kâbe'nin yakınından çıkan mübarek suya ne denir?",
+   "ZEMZEM",
+   "Zemzem suyu!"
+  ]
  ]
 }

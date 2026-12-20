@@ -218,6 +218,124 @@ def cevap_yaz(metin, seed=None):
     return metin_c[0].upper() + metin_c[1:]
 
 
+# ------------------------------------------------------------ bilgi yarışması puan yorumları
+# Yarışma gönderisi açıklamasından tanınır ("Puanını yorumlara yaz", "Bilgi Kapısı", "Bilgi Yarışması").
+# Soru sayısı açıklamadaki "20 soru" kalıbından alınır, yoksa 20 sayılır.
+YARISMA_IZ = re.compile(r"puan[ıi]n[ıi] yorumlara yaz|bilgi ?kap[ıi]s[ıi]|bilgi ?yar[ıi][şs]mas[ıi]", re.I)
+TAM_KELIME = re.compile(r"\bhepsi|\btamam[ıi]n?[ıi]?\b|\btamamen\b|\bfull\b|tam puan|hi[çc] (yanl[ıi][şs]|hata)|eksiksiz", re.I)
+NEREDEYSE = re.compile(r"neredeyse (hepsi|tamam)|biri hari[çc]|bir tane hari[çc]|birini bilemedim|bir tanesini bilemedim", re.I)
+SIFIR = re.compile(r"\bhi[çc]bir(i|ini|ine)?\b|\bhi[çc] bilemedim|\bhi[çc] bilmedim|\bs[ıi]f[ıi]r\b", re.I)
+YARISI = re.compile(r"\byar[ıi]s[ıi]n[ıi]?\b", re.I)
+BILDI = re.compile(r"bildim|biliyorum|bildik|bilmi[şs]|bildi\b|bildiler", re.I)
+SUKUR = re.compile(r"elhamd|əlhəmd|[əe]l+h[əe]md|hamdolsun|[çc]ok [şs][üu]k[üu]r|[şs][üu]k[üu]rler", re.I)
+COCUK_HEDEF = ["kızım", "oğlum", "çocuğum", "çocuklarım", "torunum", "torunlarım", "kardeşim", "yeğenim", "evladım"]
+
+
+def yarisma_mi(aciklama):
+    return bool(aciklama and YARISMA_IZ.search(aciklama))
+
+
+def soru_sayisi(aciklama):
+    m = re.search(r"(\d{1,2})\s*soru", aciklama or "", re.I)
+    return int(m.group(1)) if m and 5 <= int(m.group(1)) <= 50 else 20
+
+
+def puan_bul(metin, toplam):
+    """(tur, puan, toplam) döndürür. tur: tam, neredeyse, sayi, sifir, bildi, coklu; puan yoksa (None, ...)."""
+    t = metin.lower().replace("ə", "e")
+    m = re.search(r"(\d{1,2})\s*/\s*(\d{1,2})", t)                       # 17/20
+    if m and int(m.group(2)) >= int(m.group(1)):
+        return "sayi", int(m.group(1)), int(m.group(2))
+    m = re.search(r"(\d{1,2})\s*'?\s*(?:de|da|te|ta)n?\s+(\d{1,2})\b", t)   # 20'de 17, 20 den 17
+    if m and int(m.group(1)) >= int(m.group(2)) and int(m.group(1)) >= 5:
+        return "sayi", int(m.group(2)), int(m.group(1))
+    sayilar = [int(x) for x in re.findall(r"(?<![\d.:])\d{1,3}(?![\d.:])", t)]
+    gecerli = sorted({n for n in sayilar if 0 <= n <= toplam})
+    if len(gecerli) > 1:
+        return "coklu", None, toplam
+    if len(gecerli) == 1:
+        n = gecerli[0]
+        return ("sifir" if n == 0 else "sayi"), n, toplam
+    if sayilar:                       # açıklamadaki soru sayısından büyük: tam bildiğini söylüyor sayılır
+        return "bildi", None, toplam
+    if SIFIR.search(t):
+        return "sifir", 0, toplam
+    if NEREDEYSE.search(t):
+        return "neredeyse", None, toplam
+    if TAM_KELIME.search(t):
+        return "tam", toplam, toplam
+    if YARISI.search(t) and BILDI.search(t) or re.search(r"yar[ıi]s[ıi]n[ıi] bil", t):
+        return "sayi", toplam // 2, toplam
+    if BILDI.search(t):
+        return "bildi", None, toplam
+    return None, None, toplam
+
+
+YARISMA_CEVAP = {
+    "tam": ["Maşallah, çok iyisin! Tam puan 🏆 Rabbim ilmini artırsın 💛",
+            "Maşallah, hepsini bilmişsin, çok iyisin! 👏 Rabbim ilmini ziyade etsin 🤲",
+            "Tam puan, maşallah! 🌟 Sen bu işi biliyorsun, Rabbim ilmini artırsın 💛",
+            "Maşallah, maşallah! Hepsi doğru, çok iyisin 🏆 Yeni bölümlerde de bekliyoruz 💛"],
+    "yuksek": ["Maşallah, {p} çok güzel bir puan! 👏 Rabbim ilmini artırsın 💛",
+               "Maşallah, {p} harika! Bir dahakine tam puan inşallah 🌟",
+               "Tebrikler, {p} yapmışsın, maşallah! 💛 Yeni bölümlerde görüşmek üzere"],
+    "neredeyse": ["Maşallah, neredeyse hepsini bilmişsin, çok iyisin! 👏 Bir dahakine tam puan inşallah 🌟",
+                  "Maşallah, tam puana çok az kalmış! 💛 Rabbim ilmini artırsın"],
+    "orta": ["Güzel, {p} yapmışsın, tebrikler! 👏 Bir sonraki bölümde daha da iyisi inşallah 💪",
+             "Tebrikler, {p} güzel bir puan! Yeni bölümler için takipte kal 🌿",
+             "Tebrikler, {p} bildin! 👏 Her bölümde biraz daha artacak inşallah 💛"],
+    "dusuk": ["Tebrikler, {p} bildin! Önemli olan öğrenmek, bugün yeni şeyler öğrendin 🌿 Bir daha izle, daha çok bileceksin inşallah 💛",
+              "{p} güzel bir başlangıç! 💪 Her bölümde biraz daha öğreneceğiz inşallah, takipte kal 💛",
+              "Katıldığın için tebrikler, {p} bildin! 🌿 Videoyu bir daha izle, bir dahakine çok daha iyisi inşallah 💛"],
+    "sifir": ["Hiç dert etme, önemli olan öğrenmek 🌿 Videoyu bir daha izle, bir dahakine çok daha iyisi inşallah 💛",
+              "Olsun, bugün yeni şeyler öğrendin 🌿 Bir daha izleyince göreceksin, çok daha fazlasını bileceksin inşallah 💛"],
+    "bildi": ["Maşallah, tebrikler! 👏 Rabbim ilmini artırsın 💛",
+              "Maşallah, çok güzel! 🌟 Yeni bölümlerde de bekliyoruz 💛"],
+    "coklu": ["Maşallah, hepinize tebrikler! 👏 Birlikte oynamanız ne güzel 💛",
+              "Maşallah, hepsine tebrikler! 🌟 Ailece oynamak çok güzel, Rabbim ilminizi artırsın 💛"],
+}
+
+# çocuğu/kardeşi için puan yazana ("kızım 15 bildi")
+YARISMA_HEDEF = {
+    "tam": ["Maşallah, {k} çok iyi! Tam puan 🏆 {ky} tebrikler, Rabbim ilmini artırsın 💛"],
+    "yuksek": ["Maşallah, {p} çok güzel! 👏 {ky} tebrikler, Rabbim ilmini artırsın 💛"],
+    "neredeyse": ["Maşallah, neredeyse hepsini bilmiş! 👏 {ky} tebrikler 💛"],
+    "orta": ["{p} güzel bir puan, {ky} tebrikler! 👏 Bir sonraki bölümde daha da iyisi inşallah 💪"],
+    "dusuk": ["{p} güzel bir başlangıç, {ky} tebrikler! 🌿 Birlikte bir daha izleyin, daha çok bilecek inşallah 💛"],
+    "sifir": ["Olsun, önemli olan öğrenmek 🌿 Birlikte bir daha izleyin, bir dahakine çok daha iyisi inşallah 💛"],
+    "bildi": ["Maşallah, {ky} tebrikler! 👏 Rabbim ilmini artırsın 💛"],
+}
+
+
+def yarisma_cevap(metin, toplam=20, seed=None):
+    """Yarışma gönderisine gelen puan yorumuna cevap. Puan yorumu değilse None (normal cevap kullanılır)."""
+    t = metin.lower()
+    if any(a in t for a in ATLA) or REKLAM.search(metin):
+        return None
+    tur, puan, toplam = puan_bul(metin, toplam)
+    if not tur:
+        return None
+    if tur == "sayi":
+        if puan >= toplam:
+            tur = "tam"
+        elif puan == 0:
+            tur = "sifir"
+        else:
+            oran = puan / toplam
+            tur = "yuksek" if oran >= 0.75 else "orta" if oran >= 0.5 else "dusuk"
+    r = random.Random(seed)
+    hedef = next((y for y in COCUK_HEDEF if re.search(rf"\b{y}{EKLER}\b", t)), None)
+    if hedef and tur in YARISMA_HEDEF:
+        ad, ad_y = hedef_bul(metin)
+        sablon = r.choice(YARISMA_HEDEF[tur])
+        cevap = sablon.format(p=f"{puan}/{toplam}", k=ad, ky=ad_y[0].upper() + ad_y[1:])
+    else:
+        cevap = r.choice(YARISMA_CEVAP[tur]).format(p=f"{puan}/{toplam}")
+    if SUKUR.search(metin) and tur in ("tam", "yuksek", "neredeyse", "bildi"):
+        cevap = "Elhamdülillah! " + cevap
+    return cevap[0].upper() + cevap[1:]
+
+
 # ------------------------------------------------------------ Instagram
 def _get(path, **params):
     params["access_token"] = insta.IG_TOKEN
@@ -233,12 +351,14 @@ def calistir(dry_run=False):
         return 0
     uid = insta._user_id()
     sinir = datetime.now(timezone.utc) - timedelta(days=GUN)
-    medya = _get(f"{uid}/media", fields="id,timestamp,comments_count", limit=25).get("data", [])
+    medya = _get(f"{uid}/media", fields="id,timestamp,comments_count,caption", limit=25).get("data", [])
     adaylar = []
     for m in medya:
         ts = datetime.strptime(m["timestamp"][:19], "%Y-%m-%dT%H:%M:%S").replace(tzinfo=timezone.utc)
         if ts < sinir or not m.get("comments_count"):
             continue
+        yarisma = yarisma_mi(m.get("caption"))
+        toplam = soru_sayisi(m.get("caption")) if yarisma else 20
         yorumlar = _get(f"{m['id']}/comments", fields="id,text,username,timestamp,replies{username}", limit=50).get("data", [])
         for y in yorumlar:
             if (y.get("username") or "").lower() == HESAP:
@@ -247,7 +367,7 @@ def calistir(dry_run=False):
             if any((c.get("username") or "").lower() == HESAP for c in cevaplar):
                 continue
             metin = y.get("text") or ""
-            cevap = cevap_yaz(metin, seed=y["id"])
+            cevap = (yarisma_cevap(metin, toplam, seed=y["id"]) if yarisma else None) or cevap_yaz(metin, seed=y["id"])
             if not cevap:
                 print(f"[yorum] atlandı: {metin[:60]!r}")
                 continue

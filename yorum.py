@@ -186,9 +186,16 @@ def konu_bul(metin):
     return None
 
 
+def sadece_emoji(metin):
+    """Harf ya da rakam yok: yalnızca emoji, işaret veya noktalama (👏👏, 🤲, ❤️🌹, !!!)."""
+    return not re.search(r"[^\W_]", metin or "")
+
+
 def cevap_yaz(metin, seed=None):
     r = random.Random(seed)
     t = metin.lower()
+    if sadece_emoji(metin):
+        return None
     if any(a in t for a in ATLA) or REKLAM.search(metin):
         return None
     if amin_mi(metin):
@@ -310,7 +317,7 @@ YARISMA_HEDEF = {
 def yarisma_cevap(metin, toplam=20, seed=None):
     """Yarışma gönderisine gelen puan yorumuna cevap. Puan yorumu değilse None (normal cevap kullanılır)."""
     t = metin.lower()
-    if any(a in t for a in ATLA) or REKLAM.search(metin):
+    if sadece_emoji(metin) or any(a in t for a in ATLA) or REKLAM.search(metin):
         return None
     tur, puan, toplam = puan_bul(metin, toplam)
     if not tur:

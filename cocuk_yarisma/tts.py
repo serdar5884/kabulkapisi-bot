@@ -10,7 +10,7 @@ for yol in sorted(glob.glob("cocuk_yarisma/setler/*.json")):
     for ad, metin in SATIR.items():
         if os.path.exists(f"{d}/{ad}.mp3"): continue
         g = {"input": {"text": metin}, "voice": {"languageCode": "tr-TR", "name": "tr-TR-Wavenet-E"},
-             "audioConfig": {"audioEncoding": "MP3", "speakingRate": 1.12, "pitch": 2.0}}
+             "audioConfig": {"audioEncoding": "MP3", "speakingRate": 1.18 if ad == "giris" else 1.12, "pitch": 3.5 if ad == "giris" else 2.0}}
         r = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize?key=" + KEY,
                                    data=json.dumps(g).encode(), headers={"Content-Type": "application/json"})
         try:

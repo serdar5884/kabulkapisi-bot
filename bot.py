@@ -451,6 +451,8 @@ def main():
         if DRY_RUN:
             print("DRY_RUN=1 -> sabit gönderi paylaşılmadı"); return
         insta.publish_reel(os.path.join(d, "sabit_reels.mp4"), cap, os.path.join(d, "sabit_kart.jpg"))
+        if os.path.exists(os.path.join(d, "hikaye_yok")):   # hikâyeyi kullanıcı kendisi paylaşıyor
+            print("hikaye_yok -> IG hikâyesi paylaşılmadı"); return
         try:
             insta.publish_story(video.dikey_kare(os.path.join(d, "sabit_kart.jpg"), None, os.path.join(d, "story.jpg")))
         except Exception as e:

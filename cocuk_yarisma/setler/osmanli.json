@@ -1,0 +1,113 @@
+{
+ "konu": "Osmanlı",
+ "seviye": "",
+ "giris": "Bakalım kaçını bileceksin! Hazır mısın? On beş harf, on beş soru!",
+ "cikis": "Peki sen kaç harf bildin? Puanını yorumlara yaz! Sıradaki bölüm için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "A",
+   "A",
+   "Düşman topraklarına akın eden hafif süvarilere ne denir?",
+   "AKINCI",
+   "Akıncı!"
+  ],
+  [
+   "B",
+   "Be",
+   "Osmanlı'nın ilk başkenti olarak kabul edilen şehir hangisidir?",
+   "BURSA",
+   "Bursa!"
+  ],
+  [
+   "C",
+   "Ce",
+   "İkinci Bayezid'le tahtı paylaşamayan kardeşi olan şehzade kimdir?",
+   "CEM SULTAN",
+   "Cem Sultan!"
+  ],
+  [
+   "Ç",
+   "Çe",
+   "Osmanlı'nın Rumeli'de ele geçirdiği ilk kale hangisidir?",
+   "ÇİMPE KALESİ",
+   "Çimpe Kalesi!"
+  ],
+  [
+   "D",
+   "De",
+   "Gayrimüslim çocukların alınıp yetiştirilmesine dayanan sisteme ne denir?",
+   "DEVŞİRME",
+   "Devşirme!"
+  ],
+  [
+   "E",
+   "E",
+   "Osman Bey'in babası olan, Söğüt'te yaşamış Kayı beyi kimdir?",
+   "ERTUĞRUL GAZİ",
+   "Ertuğrul Gazi!"
+  ],
+  [
+   "F",
+   "Fe",
+   "Bin dört yüz elli üçte İstanbul'u fetheden padişah kimdir?",
+   "FATİH SULTAN MEHMED",
+   "Fatih Sultan Mehmed!"
+  ],
+  [
+   "K",
+   "Ke",
+   "Fetihten önce İstanbul'un Bizans'taki adı neydi?",
+   "KONSTANTİNOPOLİS",
+   "Konstantinopolis!"
+  ],
+  [
+   "M",
+   "Me",
+   "Osmanlı ordusunda marşlar çalan müzik takımına ne denir?",
+   "MEHTER",
+   "Mehter!"
+  ],
+  [
+   "O",
+   "O",
+   "Osmanlı Devleti'ne adını veren kurucu kimdir?",
+   "OSMAN BEY",
+   "Osman Bey!"
+  ],
+  [
+   "R",
+   "Re",
+   "Osmanlı'da Balkan topraklarına verilen genel ad nedir?",
+   "RUMELİ",
+   "Rumeli!"
+  ],
+  [
+   "S",
+   "Se",
+   "Mimar Sinan'ın kalfalık eseri olan İstanbul'daki cami hangisidir?",
+   "SÜLEYMANİYE",
+   "Süleymaniye Camii!"
+  ],
+  [
+   "Ş",
+   "Şe",
+   "Osman Bey'e yol gösteren, manevi önderi bilinen âlim kimdir?",
+   "ŞEYH EDEBALİ",
+   "Şeyh Edebali!"
+  ],
+  [
+   "T",
+   "Te",
+   "Padişahın imzası sayılan süslü işarete ne denir?",
+   "TUĞRA",
+   "Tuğra!"
+  ],
+  [
+   "Y",
+   "Ye",
+   "Hızlı hareket ettiği için bu lakapla anılan padişah kimdir?",
+   "YILDIRIM BAYEZİD",
+   "Yıldırım Bayezid!"
+  ]
+ ]
+}

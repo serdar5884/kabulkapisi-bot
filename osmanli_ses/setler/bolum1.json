@@ -1,0 +1,96 @@
+{
+ "giris": "Hazır mısın? On beş harf, on beş soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Sıradaki bölümler için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "E",
+   "E",
+   "Osman Bey'in babası olan, Söğüt'te yaşamış Kayı beyi kimdir?",
+   "Ertuğrul Gazi"
+  ],
+  [
+   "O",
+   "O",
+   "Osmanlı Devleti'ne adını veren kurucu kimdir?",
+   "Osman Bey"
+  ],
+  [
+   "B",
+   "Be",
+   "Osmanlı'nın ilk başkenti olarak kabul edilen şehir hangisidir?",
+   "Bursa"
+  ],
+  [
+   "Ş",
+   "Şe",
+   "Osman Bey'e yol gösteren, manevi önderi bilinen âlim kimdir?",
+   "Şeyh Edebali"
+  ],
+  [
+   "Ç",
+   "Çe",
+   "Osmanlı'nın Rumeli'de ele geçirdiği ilk kale hangisidir?",
+   "Çimpe Kalesi"
+  ],
+  [
+   "Y",
+   "Ye",
+   "Hızlı hareket ettiği için bu lakapla anılan padişah kimdir?",
+   "Yıldırım Bayezid"
+  ],
+  [
+   "F",
+   "Fe",
+   "1453'te İstanbul'u fetheden padişah kimdir?",
+   "Fatih Sultan Mehmed"
+  ],
+  [
+   "S",
+   "Se",
+   "Mimar Sinan'ın kalfalık eseri olan İstanbul'daki cami hangisidir?",
+   "Süleymaniye"
+  ],
+  [
+   "M",
+   "Me",
+   "Osmanlı ordusunda marşlar çalan müzik takımına ne denir?",
+   "Mehter"
+  ],
+  [
+   "T",
+   "Te",
+   "Padişahın imzası sayılan süslü işarete ne denir?",
+   "Tuğra"
+  ],
+  [
+   "A",
+   "A",
+   "Düşman topraklarına akın eden hafif süvarilere ne denir?",
+   "Akıncı"
+  ],
+  [
+   "K",
+   "Ke",
+   "Fetihten önce İstanbul'un Bizans'taki adı neydi?",
+   "Konstantinopolis"
+  ],
+  [
+   "D",
+   "De",
+   "Gayrimüslim çocukların alınıp yetiştirilmesine dayanan sisteme ne denir?",
+   "Devşirme"
+  ],
+  [
+   "R",
+   "Re",
+   "Osmanlı'da Balkan topraklarına verilen genel ad nedir?",
+   "Rumeli"
+  ],
+  [
+   "C",
+   "Ce",
+   "II. Bayezid'le tahtı paylaşamayan kardeşi olan şehzade kimdir?",
+   "Cem Sultan"
+  ]
+ ]
+}

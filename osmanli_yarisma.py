@@ -171,10 +171,11 @@ def kart(path, bolum, alt, harfler, mod="giris", aktif=-1, durum=None, soru=None
         y0 = cy - 20 - (len(sat) - 1) * adim / 2
         for i, s in enumerate(sat):
             d.text((cx * S, (y0 + i * adim) * S), s, font=f, fill=KREM, anchor="mm")
-        d.text((cx * S, (cy + 200) * S), str(say), font=F("Montserrat-800.ttf", 84), fill=ALTIN_A, anchor="mm")
+        if say:   # say=None: soru okunuyor, sayaç henüz başlamadı (yay tam, rakam yok)
+            d.text((cx * S, (cy + 200) * S), str(say), font=F("Montserrat-800.ttf", 84), fill=ALTIN_A, anchor="mm")
         # geri sayım yayı
         R = 308
-        d.arc([(cx - R) * S, (cy - R) * S, (cx + R) * S, (cy + R) * S], start=-90, end=-90 + 360 * say / 3, fill=ALTIN_A, width=9 * S)
+        d.arc([(cx - R) * S, (cy - R) * S, (cx + R) * S, (cy + R) * S], start=-90, end=-90 + 360 * (say or 3) / 3, fill=ALTIN_A, width=9 * S)
     elif mod == "cevap":
         d.text((cx * S, (cy - 110) * S), "Doğru cevap", font=F("CormorantGaramond-600-normal.ttf", 40), fill=(214, 200, 168), anchor="mm")
         f = F("Montserrat-800.ttf", 58 if len(cevap) < 14 else 46)

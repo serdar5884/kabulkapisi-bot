@@ -1,0 +1,96 @@
+{
+ "giris": "Hazır mısın? On beş harf, on beş soru! Haydi başlayalım!",
+ "cikis": "Peki sen kaç harf bildin? Puanını hemen yorumlara yaz! Sıradaki bölümler için takip etmeyi unutma!",
+ "sorular": [
+  [
+   "A",
+   "A",
+   "Fetihten sonra camiye çevrilen, İstanbul'un simge yapısı hangisidir?",
+   "Ayasofya"
+  ],
+  [
+   "B",
+   "Be",
+   "Yeni padişaha devlet büyüklerinin bağlılık sözü vermesine ne denir?",
+   "Biat"
+  ],
+  [
+   "C",
+   "Ce",
+   "Padişahın her hafta camiye gidişinde yapılan törene ne denir?",
+   "Cuma Selamlığı"
+  ],
+  [
+   "D",
+   "De",
+   "Devlet işlerinin görüşüldüğü kurula ne denir?",
+   "Divan"
+  ],
+  [
+   "E",
+   "E",
+   "Topkapı Sarayı'nda devlet adamı yetiştiren saray okuluna ne denir?",
+   "Enderun"
+  ],
+  [
+   "H",
+   "He",
+   "Sarayda padişahın ailesinin yaşadığı bölüme ne denir?",
+   "Harem"
+  ],
+  [
+   "K",
+   "Ke",
+   "Adaletli kanunlar yaptığı için Süleyman'a verilen lakap nedir?",
+   "Kanuni"
+  ],
+  [
+   "L",
+   "Le",
+   "Şehzadelerin eğitimiyle ilgilenen görevliye ne denir?",
+   "Lala"
+  ],
+  [
+   "M",
+   "Me",
+   "Medrese hocasına ne ad verilirdi?",
+   "Müderris"
+  ],
+  [
+   "N",
+   "Ne",
+   "Padişah fermanlarına tuğra çeken görevliye ne denir?",
+   "Nişancı"
+  ],
+  [
+   "S",
+   "Se",
+   "Padişahın en yetkili yardımcısı olan devlet adamına ne denir?",
+   "Sadrazam"
+  ],
+  [
+   "Ş",
+   "Şe",
+   "Padişahın oğluna ne denir?",
+   "Şehzade"
+  ],
+  [
+   "T",
+   "Te",
+   "Osmanlı padişahlarının uzun yıllar yaşadığı İstanbul'daki saray hangisidir?",
+   "Topkapı Sarayı"
+  ],
+  [
+   "V",
+   "Ve",
+   "Padişahın devlet işlerindeki yardımcısı olan üst düzey görevliye ne denir?",
+   "Vezir"
+  ],
+  [
+   "Y",
+   "Ye",
+   "Osmanlı'nın seçkin piyade askerlerine ne denir?",
+   "Yeniçeri"
+  ]
+ ]
+}

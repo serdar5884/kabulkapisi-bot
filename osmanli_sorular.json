@@ -85,44 +85,9 @@
   "alt": "Saray ve Devlet Düzeni",
   "sorular": [
    [
-    "T",
-    "Osmanlı padişahlarının uzun yıllar yaşadığı İstanbul'daki saray hangisidir?",
-    "Topkapı Sarayı"
-   ],
-   [
-    "H",
-    "Sarayda padişahın ailesinin yaşadığı bölüme ne denir?",
-    "Harem"
-   ],
-   [
-    "D",
-    "Devlet işlerinin görüşüldüğü kurula ne denir?",
-    "Divan"
-   ],
-   [
-    "S",
-    "Padişahın en yetkili yardımcısı olan devlet adamına ne denir?",
-    "Sadrazam"
-   ],
-   [
-    "Y",
-    "Osmanlı'nın seçkin piyade askerlerine ne denir?",
-    "Yeniçeri"
-   ],
-   [
-    "K",
-    "Adaletli kanunlar yaptığı için Süleyman'a verilen lakap nedir?",
-    "Kanuni"
-   ],
-   [
-    "Ş",
-    "Padişahın oğluna ne denir?",
-    "Şehzade"
-   ],
-   [
-    "L",
-    "Şehzadelerin eğitimiyle ilgilenen görevliye ne denir?",
-    "Lala"
+    "A",
+    "Fetihten sonra camiye çevrilen, İstanbul'un simge yapısı hangisidir?",
+    "Ayasofya"
    ],
    [
     "B",
@@ -135,14 +100,9 @@
     "Cuma Selamlığı"
    ],
    [
-    "V",
-    "Padişahın devlet işlerindeki yardımcısı olan üst düzey görevliye ne denir?",
-    "Vezir"
-   ],
-   [
-    "M",
-    "Medrese hocasına ne ad verilirdi?",
-    "Müderris"
+    "D",
+    "Devlet işlerinin görüşüldüğü kurula ne denir?",
+    "Divan"
    ],
    [
     "E",
@@ -150,14 +110,54 @@
     "Enderun"
    ],
    [
+    "H",
+    "Sarayda padişahın ailesinin yaşadığı bölüme ne denir?",
+    "Harem"
+   ],
+   [
+    "K",
+    "Adaletli kanunlar yaptığı için Süleyman'a verilen lakap nedir?",
+    "Kanuni"
+   ],
+   [
+    "L",
+    "Şehzadelerin eğitimiyle ilgilenen görevliye ne denir?",
+    "Lala"
+   ],
+   [
+    "M",
+    "Medrese hocasına ne ad verilirdi?",
+    "Müderris"
+   ],
+   [
     "N",
     "Padişah fermanlarına tuğra çeken görevliye ne denir?",
     "Nişancı"
    ],
    [
-    "A",
-    "Fetihten sonra camiye çevrilen, İstanbul'un simge yapısı hangisidir?",
-    "Ayasofya"
+    "S",
+    "Padişahın en yetkili yardımcısı olan devlet adamına ne denir?",
+    "Sadrazam"
+   ],
+   [
+    "Ş",
+    "Padişahın oğluna ne denir?",
+    "Şehzade"
+   ],
+   [
+    "T",
+    "Osmanlı padişahlarının uzun yıllar yaşadığı İstanbul'daki saray hangisidir?",
+    "Topkapı Sarayı"
+   ],
+   [
+    "V",
+    "Padişahın devlet işlerindeki yardımcısı olan üst düzey görevliye ne denir?",
+    "Vezir"
+   ],
+   [
+    "Y",
+    "Osmanlı'nın seçkin piyade askerlerine ne denir?",
+    "Yeniçeri"
    ]
   ]
  },

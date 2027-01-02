@@ -1,0 +1,18 @@
+name: Osmanli video dinle (paylasmaz)
+on:
+  push:
+    branches: [osmanli-yarisma-ses]
+    paths: [osmanli_yarisma_2_sesli/**, .github/workflows/osmanli-dinle.yml]
+jobs:
+  dinle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q faster-whisper && (which ffmpeg || sudo apt-get install -y -qq ffmpeg)
+      - run: |
+          python3 - <<'P'
+          from faster_whisper import WhisperModel
+          m = WhisperModel("medium", compute_type="int8")
+          seg, _ = m.transcribe("osmanli_yarisma_2_sesli/sabit_reels.mp4", language="tr", vad_filter=False)
+          for s in seg: print(f"DINLE {s.start:6.1f}-{s.end:6.1f}  {s.text.strip()}")
+          P

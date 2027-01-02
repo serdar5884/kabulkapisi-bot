@@ -2,7 +2,7 @@ name: Osmanli yarisma sesleri (paylasmaz)
 on:
   push:
     branches: [osmanli-yarisma-ses]
-    paths: [osmanli_ses/setler/**, osmanli_ses/tts.py]
+    paths: [osmanli_ses/setler/**, osmanli_ses/tts.py, .github/workflows/osmanli-ses.yml]
 permissions:
   contents: write
 jobs:
@@ -13,8 +13,24 @@ jobs:
       - run: python3 osmanli_ses/tts.py
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+      - run: pip install -q faster-whisper
+      - run: |
+          python3 - <<'P'
+          import glob
+          from faster_whisper import WhisperModel
+          m = WhisperModel("medium", compute_type="int8")
+          out = []
+          for f in sorted(glob.glob("osmanli_ses/ses/bolum2/*.mp3") + glob.glob("osmanli_ses/ses/deneme/c*.mp3")):
+              seg, _ = m.transcribe(f, language="tr", vad_filter=False, word_timestamps=True)
+              seg = list(seg)
+              txt = " ".join(s.text.strip() for s in seg)
+              w = [x for s in seg for x in (s.words or [])]
+              bas = w[0].start if w else -1; son = w[-1].end if w else -1
+              out.append(f"{f}\t{bas:.2f}\t{son:.2f}\t{txt}")
+          open("osmanli_ses/kontrol.txt", "w").write("\n".join(out) + "\n")
+          P
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add osmanli_ses/ses
-          git commit -m "Osmanli yarisma ses ornekleri" && git push
+          git add osmanli_ses/ses osmanli_ses/kontrol.txt
+          git commit -m "Osmanli sesler + whisper kontrol" && git push

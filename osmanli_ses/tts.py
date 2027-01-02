@@ -5,7 +5,7 @@ for yol in sorted(glob.glob("osmanli_ses/setler/*.json")):
     ad_set = os.path.basename(yol)[:-5]; M = json.load(open(yol, encoding="utf-8"))
     SATIR = {"giris": M["giris"], "cikis": M["cikis"]}
     for i, (_, ad, soru, cevap) in enumerate(M["sorular"], 1):
-        SATIR[f"s{i:02d}"] = f"{ad}! {soru}"; SATIR[f"c{i:02d}"] = cevap + "!"
+        SATIR[f"s{i:02d}"] = f"{ad} harfi. {soru}"; SATIR[f"c{i:02d}"] = cevap + "!"
     d = f"osmanli_ses/ses/{ad_set}"; os.makedirs(d, exist_ok=True)
     for ad, metin in SATIR.items():
         if os.path.exists(f"{d}/{ad}.mp3"): continue
